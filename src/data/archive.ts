@@ -121,9 +121,5 @@ export const ABOUT_CONTENT = {
   biography:
     'Dr. Shashanka Rajendrachari is a Professor of Chemistry in Bengaluru. His research spans powder metallurgy, nanomaterials and electrochemistry.',
   cvLabel: 'Download CV',
-  /**
-   * Set to '/documents/shashanka-rajendrachari-cv.pdf' once the professor-approved
-   * public CV is placed in public/documents/. Null prevents serving a fake or broken PDF.
-   */
-  cvHref: null as string | null,
+  cvHref: assetUrl('/documents/Dr-Shashanka-Rajendrachari-CV.pdf') as string | null,
 } as const
