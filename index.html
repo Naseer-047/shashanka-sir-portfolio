@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      (function () {
+        try {
+          var hasHash = Boolean(window.location.hash && window.location.hash !== '#top');
+          var isPubRoute = /\/publications\/?$/.test(window.location.pathname);
+          var navEntries = performance.getEntriesByType ? performance.getEntriesByType('navigation') : [];
+          var isBackForward = navEntries[0] && navEntries[0].type === 'back_forward';
+          if (!hasHash && !isPubRoute && !isBackForward) {
+            if ('scrollRestoration' in history) {
+              history.scrollRestoration = 'manual';
+            }
+            window.scrollTo(0, 0);
+            document.documentElement.classList.add('intro-pending');
+            window.setTimeout(function () {
+              document.documentElement.classList.remove('intro-pending');
+            }, 4000);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>html,body{background-color:#f7f6f4;margin:0}html.intro-pending #root{opacity:0!important;visibility:hidden!important;pointer-events:none!important}</style>
+    <noscript>
+      <style>html.intro-pending #root{opacity:1!important;visibility:visible!important;pointer-events:auto!important}</style>
+    </noscript>
+    <title>Dr. Shashanka Rajendrachari | Professor of Chemistry</title>
+    <meta
+      name="description"
+      content="Academic portfolio of Prof. Dr. Shashanka Rajendrachari, Professor of Chemistry at Global Academy of Technology, Bengaluru."
+    />
+    <meta name="author" content="Prof. Dr. Shashanka Rajendrachari" />
+    <meta name="theme-color" content="#F7F6F4" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dr. Shashanka Rajendrachari | Professor of Chemistry" />
+    <meta
+      property="og:description"
+      content="Academic portfolio of Prof. Dr. Shashanka Rajendrachari, Professor of Chemistry at Global Academy of Technology, Bengaluru."
+    />
+    <link rel="icon" type="image/svg+xml" href="/shashanka-sir-portfolio/icons/favicon.svg" />
+    <link
+      rel="preload"
+      href="/shashanka-sir-portfolio/fonts/anton-latin-400.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/shashanka-sir-portfolio/fonts/geist-latin-400.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/shashanka-sir-portfolio/fonts/geist-latin-600.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/shashanka-sir-portfolio/images/portraits/shashanka-hero.webp"
+      as="image"
+      type="image/webp"
+      fetchpriority="high"
+    />
+    <script type="module" crossorigin src="/shashanka-sir-portfolio/assets/index-SeB7Lg35.js"></script>
+    <link rel="stylesheet" crossorigin href="/shashanka-sir-portfolio/assets/index-0lvt_TO_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
