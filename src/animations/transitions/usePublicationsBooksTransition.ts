@@ -207,11 +207,11 @@ export function useBooksContactTransition({
         thumbSlots.forEach((thumb) => {
           gsap.set(thumb, {
             x: 0,
-            y: 0,
-            yPercent: 105,
+            y: 44,
             scale: 0.97,
             rotation: 1.5,
             opacity: 0,
+            clipPath: 'inset(0% 0% 100% 0%)',
           })
         })
         if (editorialItems.length > 0) gsap.set(editorialItems, { yPercent: 105, opacity: 0 })
@@ -371,10 +371,11 @@ export function useBooksContactTransition({
           matchCutTl.to(
             thumbSlots,
             {
-              yPercent: 0,
+              y: 0,
               scale: 1,
               rotation: 0,
               opacity: 1,
+              clipPath: 'inset(-24px -24px -40px -24px)',
               duration: 0.2,
               stagger: 0.055,
               ease: 'power3.out',

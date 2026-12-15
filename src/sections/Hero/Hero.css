@@ -349,20 +349,6 @@
   display: inline-flex;
 }
 
-/* Prevent flash of resting content before GSAP initializes on first session load */
-html[data-identity-reveal='pending'] [data-nav-reveal],
-html[data-identity-reveal='pending'] .hero-portrait__entrance-wrapper,
-html[data-identity-reveal='pending'] .hero-surname__entrance-wrapper,
-html[data-identity-reveal='pending'] [data-hero-info-line],
-html[data-identity-reveal='pending'] [data-hero-link-item] {
-  opacity: 0;
-  visibility: hidden;
-}
-
-html[data-identity-reveal='pending'] .hero-heading__char {
-  transform: translate3d(0, 110%, 0);
-}
-
 /* ==========================================================================
    LAYER 2 — Centered Monochrome Portrait (z-index: 20)
    ========================================================================== */

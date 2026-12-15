@@ -1,8 +1,6 @@
-import { useEffect, useRef, type RefObject } from 'react'
+import { useLayoutEffect, useRef, type RefObject } from 'react'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { gsap } from '../../animations/gsap'
-
-const SESSION_KEY = 'sr_identity_reveal_seen'
 
 export interface HeroAnimationRefs {
   rootRef: RefObject<HTMLElement | null>
@@ -26,20 +24,52 @@ function shouldSkipIdentityReveal(): boolean {
   return false
 }
 
+function waitForPortraitBounded(portraitEl: HTMLElement | null, timeoutMs = 450): Promise<void> {
+  const img = portraitEl?.querySelector<HTMLImageElement>('img')
+  if (!img) return Promise.resolve()
+
+  const decodePromise =
+    img.complete && img.naturalWidth > 0
+      ? typeof img.decode === 'function'
+        ? img.decode().catch(() => undefined)
+        : Promise.resolve()
+      : new Promise<void>((resolve) => {
+          const done = () => {
+            img.removeEventListener('load', done)
+            img.removeEventListener('error', done)
+            if (typeof img.decode === 'function') {
+              img.decode().catch(() => undefined).finally(resolve)
+            } else {
+              resolve()
+            }
+          }
+          img.addEventListener('load', done, { once: true })
+          img.addEventListener('error', done, { once: true })
+        })
+
+  const timeoutPromise = new Promise<void>((resolve) => {
+    window.setTimeout(resolve, timeoutMs)
+  })
+
+  return Promise.race([decodePromise, timeoutPromise])
+}
+
 export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boolean) {
   const completedRef = useRef(false)
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!isTypographyReady) return
-    if (completedRef.current) return
+    if (completedRef.current) {
+      document.documentElement.classList.remove('intro-pending')
+      return
+    }
 
     const root = refs.rootRef.current
     if (!root) return
 
-    // Skip immediately on repeat session visits, hash deep links, restored scroll, back/forward, or reduced motion
     if (shouldSkipIdentityReveal()) {
       completedRef.current = true
-      delete document.documentElement.dataset.identityReveal
+      document.documentElement.classList.remove('intro-pending')
       return
     }
 
@@ -90,15 +120,12 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
     ].filter(Boolean) as HTMLElement[]
 
     let activeTl: gsap.core.Timeline | null = null
+    let cancelled = false
+    let rafId = 0
 
     const finishReveal = () => {
       completedRef.current = true
-      try {
-        sessionStorage.setItem(SESSION_KEY, '1')
-      } catch {
-        // ignore
-      }
-      delete document.documentElement.dataset.identityReveal
+      document.documentElement.classList.remove('intro-pending')
       gsap.set(allAnimatedTargets, { clearProps: 'transform,opacity,visibility,willChange' })
       ScrollTrigger.refresh()
     }
@@ -108,7 +135,8 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
         const key = (event as KeyboardEvent).key
         if (![' ', 'ArrowDown', 'PageDown', 'Escape', 'Enter'].includes(key)) return
       }
-      if (activeTl && activeTl.isActive()) {
+      if (activeTl) {
+        document.documentElement.classList.remove('intro-pending')
         activeTl.progress(1)
       }
     }
@@ -118,10 +146,7 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
     window.addEventListener('keydown', onUserSkip)
 
     const ctx = gsap.context(() => {
-      // Transition from CSS pre-paint hold to GSAP-owned initial states
-      document.documentElement.dataset.identityReveal = 'playing'
-
-      // 0.00s: Empty off-white canvas — every element positioned in its exact masked starting state
+      // Step 7: Initialize ALL GSAP hidden starting states synchronously before paint
       if (headingChars.length > 0) {
         gsap.set(headingChars, { yPercent: 110, opacity: 1, rotation: 0, scale: 1 })
       }
@@ -130,33 +155,31 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
           y: portraitFromY,
           scale: 1.04,
           opacity: 1,
-          visibility: 'visible',
           transformOrigin: '50% 100%',
         })
-      }
-      if (surnameEl) {
-        gsap.set(surnameEl, { opacity: 1, visibility: 'visible' })
       }
       if (surnameChars.length > 0) {
         gsap.set(surnameChars, { yPercent: 100, opacity: 0 })
       }
       if (navItems.length > 0) {
-        gsap.set(navItems, { yPercent: -110, opacity: 0, visibility: 'visible' })
+        gsap.set(navItems, { yPercent: -110, opacity: 0 })
       }
       if (navContactArrow) {
         gsap.set(navContactArrow, { x: -5, y: 5, opacity: 0 })
       }
       if (infoLines.length > 0) {
-        gsap.set(infoLines, { yPercent: 110, opacity: 0, visibility: 'visible' })
+        gsap.set(infoLines, { yPercent: 110, opacity: 0 })
       }
       if (linkItems.length > 0) {
-        gsap.set(linkItems, { yPercent: 110, opacity: 0, visibility: 'visible' })
+        gsap.set(linkItems, { yPercent: 110, opacity: 0 })
       }
       if (linkArrows.length > 0) {
         gsap.set(linkArrows, { x: -5, y: 5, opacity: 0 })
       }
 
+      // Step 8: Create complete PAUSED master timeline
       const tl = gsap.timeline({
+        paused: true,
         defaults: { overwrite: 'auto' },
         onComplete: finishReveal,
       })
@@ -191,7 +214,7 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
         )
       }
 
-      // 1.65s – 2.25s: Navigation reveals from above (SR logo -> About -> Research -> Publications -> Books -> Contact)
+      // 1.65s – 2.25s: Navigation reveals from above
       if (navItems.length > 0) {
         tl.to(
           navItems,
@@ -251,7 +274,7 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
         )
       }
 
-      // 2.10s – 2.40s: Blue diagonal SVG arrows (bottom-left -> top-right)
+      // 2.10s – 2.40s: Blue diagonal SVG arrows
       const allArrows = [navContactArrow, ...linkArrows].filter(Boolean) as HTMLElement[]
       if (allArrows.length > 0) {
         tl.to(
@@ -268,24 +291,32 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
         )
       }
 
-      // Mobile: tighten total duration to ~1.9s while preserving exact wave & hold proportions
       if (isMobile) {
         tl.timeScale(1.25)
       }
 
       activeTl = tl
+
+      // Step 9–10: Wait for portrait decode (bounded), then remove intro-pending & start timeline in the SAME frame
+      waitForPortraitBounded(portraitEl, 450).then(() => {
+        if (cancelled) return
+        rafId = requestAnimationFrame(() => {
+          if (cancelled) return
+          document.documentElement.classList.remove('intro-pending')
+          tl.play(0)
+        })
+      })
     }, root)
 
     return () => {
+      cancelled = true
+      cancelAnimationFrame(rafId)
       window.removeEventListener('wheel', onUserSkip)
       window.removeEventListener('touchstart', onUserSkip)
       window.removeEventListener('keydown', onUserSkip)
       activeTl = null
       ctx.revert()
-      // Under React StrictMode double-mount, ensure pre-paint flag doesn't stay stuck
-      if (completedRef.current) {
-        delete document.documentElement.dataset.identityReveal
-      }
+      // Under React StrictMode double-mount, keep intro-pending until the second mount completes
     }
   }, [isTypographyReady, refs])
 }

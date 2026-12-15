@@ -140,7 +140,7 @@
 
 .about-heading-wrap {
   position: absolute;
-  top: 21.8svh;
+  top: 19.8svh;
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
@@ -193,14 +193,14 @@
 
 .about-bio {
   position: absolute;
-  top: 51.2svh;
+  top: 52.8svh;
   left: 50%;
   transform: translateX(-50%);
   width: min(35.2vw, 600px);
   margin: 0;
   text-align: center;
   font-family: var(--font-sans);
-  font-size: clamp(16px, 1.66vw, 29px);
+  font-size: clamp(15px, 1.55vw, 28px);
   font-weight: 400;
   line-height: 1.32;
   letter-spacing: -0.015em;
@@ -218,7 +218,7 @@
 
 .about-cv-wrap {
   position: absolute;
-  top: 70.6svh;
+  top: 72.5svh;
   left: 50%;
   transform: translateX(-50%);
   display: flex;

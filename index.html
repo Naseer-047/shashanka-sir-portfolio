@@ -3,6 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      (function () {
+        try {
+          var hasHash = Boolean(window.location.hash && window.location.hash !== '#top');
+          var isPubRoute = /\/publications\/?$/.test(window.location.pathname);
+          var navEntries = performance.getEntriesByType ? performance.getEntriesByType('navigation') : [];
+          var isBackForward = navEntries[0] && navEntries[0].type === 'back_forward';
+          var isScrolled = (window.scrollY || 0) > 10;
+          if (!hasHash && !isPubRoute && !isBackForward && !isScrolled) {
+            document.documentElement.classList.add('intro-pending');
+            window.setTimeout(function () {
+              document.documentElement.classList.remove('intro-pending');
+            }, 4000);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      html,
+      body {
+        background-color: #f7f6f4;
+        margin: 0;
+      }
+
+      html.intro-pending #root {
+        visibility: hidden !important;
+      }
+    </style>
+    <noscript>
+      <style>
+        html.intro-pending #root {
+          visibility: visible !important;
+        }
+      </style>
+    </noscript>
     <title>Dr. Shashanka Rajendrachari | Professor of Chemistry</title>
     <meta
       name="description"
@@ -45,25 +80,6 @@
       type="image/webp"
       fetchpriority="high"
     />
-    <script>
-      (function () {
-        try {
-          var hasHash = Boolean(window.location.hash && window.location.hash !== '#top');
-          var isPubRoute = /\/publications\/?$/.test(window.location.pathname);
-          var navEntries = performance.getEntriesByType ? performance.getEntriesByType('navigation') : [];
-          var isBackForward = navEntries[0] && navEntries[0].type === 'back_forward';
-          var isScrolled = (window.scrollY || 0) > 10;
-          if (!hasHash && !isPubRoute && !isBackForward && !isScrolled) {
-            document.documentElement.dataset.identityReveal = 'pending';
-            window.setTimeout(function () {
-              if (document.documentElement.dataset.identityReveal === 'pending') {
-                delete document.documentElement.dataset.identityReveal;
-              }
-            }, 4000);
-          }
-        } catch (e) {}
-      })();
-    </script>
   </head>
   <body>
     <div id="root"></div>

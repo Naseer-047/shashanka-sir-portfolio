@@ -23,9 +23,11 @@ export function AboutContent() {
       if (measureWidth <= 0) return
 
       const vw = window.innerWidth
+      const vh = window.innerHeight
       const targetRatio = vw < 768 ? 0.64 : vw <= 1024 ? 0.44 : 0.332
       const targetWidth = vw * targetRatio
-      const fontSize = (targetWidth / measureWidth) * 100
+      const widthFontSize = (targetWidth / measureWidth) * 100
+      const fontSize = vw >= 960 ? Math.min(widthFontSize, vh * 0.255) : widthFontSize
 
       if (!cancelled) {
         mask.style.fontSize = `${fontSize}px`
