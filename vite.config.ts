@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/shashanka-sir-portfolio/',
+  base: process.env.DEPLOY_TARGET === 'gh-pages' ? '/shashanka-sir-portfolio/' : '/',
   plugins: [react(), tailwindcss()],
 })
