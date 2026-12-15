@@ -6,6 +6,7 @@ import { HeroTypography } from './HeroTypography'
 import { useHeroAnimation } from './useHeroAnimation'
 import { useHeroParallax } from './useHeroParallax'
 import './Hero.css'
+import './HeroMobile.css'
 
 interface HeroProps {
   navRef: RefObject<HTMLElement | null>

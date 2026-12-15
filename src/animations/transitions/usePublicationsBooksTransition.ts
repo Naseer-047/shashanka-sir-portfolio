@@ -775,6 +775,66 @@ export function useBooksContactTransition({
             },
           }),
         )
+
+        // Mobile-only (< 768px) Books -> Contact entrance choreography
+        if (window.innerWidth < 768 && !reduced) {
+          const cChars = contactSection.querySelectorAll<HTMLElement>('[data-contact-char]')
+          const cEmail = contactSection.querySelector<HTMLElement>('[data-contact-email]')
+          const cAddr = contactSection.querySelectorAll<HTMLElement>('[data-contact-address-line]')
+          const cProfiles = contactSection.querySelectorAll<HTMLElement>('[data-contact-profile-item]')
+          const cFooter = contactSection.querySelectorAll<HTMLElement>('[data-contact-footer-item]')
+
+          const contactMobileTl = gsap.timeline({
+            scrollTrigger: {
+              id: 'contact-reveal-mobile',
+              trigger: contactSection,
+              start: 'top 82%',
+              once: true,
+            },
+          })
+
+          if (cChars.length > 0) {
+            contactMobileTl.fromTo(
+              cChars,
+              { yPercent: 105, opacity: 0 },
+              { yPercent: 0, opacity: 1, duration: 0.55, stagger: 0.035, ease: 'power3.out' },
+              0,
+            )
+          }
+          if (cEmail) {
+            contactMobileTl.fromTo(
+              cEmail,
+              { yPercent: 95, opacity: 0 },
+              { yPercent: 0, opacity: 1, duration: 0.45, ease: 'power3.out' },
+              0.18,
+            )
+          }
+          if (cAddr.length > 0) {
+            contactMobileTl.fromTo(
+              cAddr,
+              { yPercent: 95, opacity: 0 },
+              { yPercent: 0, opacity: 1, duration: 0.42, stagger: 0.05, ease: 'power3.out' },
+              0.24,
+            )
+          }
+          if (cProfiles.length > 0) {
+            contactMobileTl.fromTo(
+              cProfiles,
+              { y: 18, opacity: 0 },
+              { y: 0, opacity: 1, duration: 0.42, stagger: 0.06, ease: 'power3.out' },
+              0.32,
+            )
+          }
+          if (cFooter.length > 0) {
+            contactMobileTl.fromTo(
+              cFooter,
+              { y: 14, opacity: 0 },
+              { y: 0, opacity: 1, duration: 0.38, stagger: 0.06, ease: 'power2.out' },
+              0.46,
+            )
+          }
+          if (contactMobileTl.scrollTrigger) triggers.push(contactMobileTl.scrollTrigger)
+        }
       }
 
       return () => {

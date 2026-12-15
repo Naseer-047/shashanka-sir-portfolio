@@ -48,6 +48,39 @@ export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformati
                 </span>
               ))}
             </nav>
+
+            <button
+              type="button"
+              className="hero-mobile-down-btn"
+              data-hero-down-arrow
+              aria-label="Scroll to About section"
+              onClick={() => onNavigate?.('#about')}
+            >
+              <svg
+                className="hero-mobile-down-svg"
+                viewBox="0 0 22 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <line
+                  x1="11"
+                  y1="2"
+                  x2="11"
+                  y2="26"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="square"
+                />
+                <polyline
+                  points="4,19 11,26 18,19"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="square"
+                  strokeLinejoin="miter"
+                />
+              </svg>
+            </button>
           </div>
         </div>
       </div>

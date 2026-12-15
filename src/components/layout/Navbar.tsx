@@ -61,17 +61,22 @@ export const Navbar = forwardRef<HTMLElement, NavbarProps>(function Navbar({ onN
               </span>
             </span>
 
-            <button
-              type="button"
-              className="site-navbar__menu-toggle"
-              aria-expanded={mobileMenuOpen}
-              aria-controls="mobile-navigation-drawer"
-              aria-label="Open navigation menu"
-              onClick={() => setMobileMenuOpen(true)}
-            >
-              <span className="site-navbar__menu-line" />
-              <span className="site-navbar__menu-line" />
-            </button>
+            <span className="nav-reveal-mask nav-reveal-mask--hamburger">
+              <span className="nav-reveal-item" data-nav-reveal>
+                <button
+                  type="button"
+                  className="site-navbar__menu-toggle"
+                  data-open={mobileMenuOpen ? 'true' : 'false'}
+                  aria-expanded={mobileMenuOpen}
+                  aria-controls="mobile-navigation-drawer"
+                  aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                  onClick={() => setMobileMenuOpen((prev) => !prev)}
+                >
+                  <span className="site-navbar__menu-line site-navbar__menu-line--top" />
+                  <span className="site-navbar__menu-line site-navbar__menu-line--bottom" />
+                </button>
+              </span>
+            </span>
           </div>
         </div>
       </header>

@@ -32,9 +32,17 @@ export function HeroTypography({ parallaxRef, charsRef, onReady }: HeroTypograph
       if (measuredWidth <= 0) return
 
       const viewportWidth = window.innerWidth
-      const targetRatio = viewportWidth < 768 ? 0.915 : viewportWidth <= 1024 ? 0.928 : 0.935
-      const targetWidth = containerWidth * targetRatio
-      const computed = (targetWidth / measuredWidth) * 100
+      let computed: number
+      if (viewportWidth < 768) {
+        // Mobile Vertical Identity: fit rotated -90deg SHASHANKA to ~94% of stage height
+        const stageHeight = container.clientHeight || Math.round(window.innerHeight * 0.68)
+        const targetSpan = Math.min(stageHeight * 0.96, window.innerHeight * 0.7)
+        computed = (targetSpan / measuredWidth) * 100
+      } else {
+        const targetRatio = viewportWidth <= 1024 ? 0.928 : 0.935
+        const targetWidth = containerWidth * targetRatio
+        computed = (targetWidth / measuredWidth) * 100
+      }
 
       if (!isCancelled) {
         setFontSizePx(computed)

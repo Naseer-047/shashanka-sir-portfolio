@@ -284,6 +284,43 @@ export function useHeroAboutTransition({
           })
         }
 
+        // Mobile-only (< 768px) reversible Hero -> About outgoing scroll choreography
+        if (heroSection && window.innerWidth < 768) {
+          const heroInfoScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="information"]')
+          const heroLinksScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="links"]')
+          const heroHeadingScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="heading"]')
+          const heroSurnameScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="surname"]')
+          const heroPortraitScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="portrait"]')
+
+          const heroOutTl = gsap.timeline({
+            scrollTrigger: {
+              id: 'hero-about-mobile-out',
+              trigger: heroSection,
+              start: 'top top',
+              end: 'bottom top',
+              scrub: 0.45,
+            },
+          })
+
+          const metaOut = [heroInfoScroll, heroLinksScroll].filter(Boolean) as HTMLElement[]
+          if (metaOut.length > 0) {
+            heroOutTl.to(metaOut, { y: -24, opacity: 0, duration: 0.25, ease: 'none' }, 0)
+          }
+          if (heroHeadingScroll) {
+            heroOutTl.to(heroHeadingScroll, { y: -64, opacity: 0.2, duration: 0.4, ease: 'none' }, 0.18)
+          }
+          if (heroSurnameScroll) {
+            heroOutTl.to(heroSurnameScroll, { y: -18, opacity: 0, duration: 0.28, ease: 'none' }, 0.18)
+          }
+          if (heroPortraitScroll) {
+            heroOutTl.to(
+              heroPortraitScroll,
+              { scale: 0.9, y: -36, opacity: 0.15, duration: 0.55, ease: 'none' },
+              0.3,
+            )
+          }
+        }
+
         if (researchSection) {
           ScrollTrigger.create({
             id: 'research-nav-mobile',

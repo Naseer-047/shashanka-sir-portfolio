@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { ArrowIcon } from '../../components/common/ArrowIcon'
 import { CONTACT_DATA } from '../../data/contactData'
 import './Contact.css'
+import './ContactMobile.css'
 
 const HEADING_CHARS = Array.from(CONTACT_DATA.heading)
 const CURRENT_YEAR = new Date().getFullYear()
@@ -29,8 +30,14 @@ export function Contact({ onBackToTop }: ContactProps) {
       if (measuredWidth <= 0) return
 
       const vw = window.innerWidth
-      const targetRatio = vw < 768 ? 0.92 : 0.928
-      const fontSize = ((vw * targetRatio) / measuredWidth) * 100
+      let targetWidth: number
+      if (vw < 768) {
+        const horizPad = vw <= 360 ? 36 : 44
+        targetWidth = Math.min(vw - horizPad, vw * 0.89)
+      } else {
+        targetWidth = vw * 0.928
+      }
+      const fontSize = (targetWidth / measuredWidth) * 100
 
       if (!cancelled) {
         mask.style.fontSize = `${fontSize}px`

@@ -1,0 +1,185 @@
+/* ==========================================================================
+   MOBILE-ONLY CONTACT + FOOTER — ACADEMIC DIRECTORY (@media (max-width: 767px))
+   Desktop & tablet (>= 768px) are 100% untouched.
+   ========================================================================== */
+@media (max-width: 767px) {
+  .contact-section {
+    min-height: 100svh;
+    height: auto;
+    overflow: visible;
+    background-color: var(--background);
+  }
+
+  .contact-inner {
+    min-height: 100svh;
+    height: auto;
+    justify-content: flex-start;
+    padding: calc(68px + 12px) 22px calc(env(safe-area-inset-bottom, 0px) + 34px);
+    gap: 0;
+  }
+
+  /* CONTACT heading — single unclipped horizontal line immediately below mobile navbar */
+  .contact-heading-layer {
+    justify-content: flex-start;
+    margin-bottom: 18px;
+  }
+
+  .contact-heading__mask {
+    overflow: visible;
+    padding-inline: 0;
+    padding-top: 0.04em;
+    padding-bottom: 0.04em;
+  }
+
+  .contact-heading {
+    line-height: 0.96;
+    letter-spacing: -0.016em;
+  }
+
+  /* Email + Institution + Full-Width Academic Directory */
+  .contact-info-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+    margin-top: 0;
+    margin-bottom: 32px;
+  }
+
+  .contact-left {
+    gap: 14px;
+  }
+
+  /* Prominent cobalt blue email link, no resting underline */
+  .contact-email-link {
+    min-height: 44px;
+    font-size: clamp(24px, 7.2vw, 31px);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: var(--accent);
+    gap: 0.24em;
+  }
+
+  .contact-email-underline {
+    display: none;
+  }
+
+  .contact-email-arrow {
+    color: var(--accent);
+    width: 0.78em;
+    height: 0.78em;
+  }
+
+  .contact-address {
+    gap: 3px;
+  }
+
+  .contact-address-line {
+    font-size: clamp(16.5px, 4.6vw, 19px);
+    font-weight: 400;
+    line-height: 1.38;
+    color: var(--foreground);
+  }
+
+  /* 4 Full-Width Interactive Profile Directory Rows */
+  .contact-links-grid {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 0;
+    gap: 0;
+  }
+
+  .contact-links-grid > .contact-mask {
+    width: 100%;
+    border-top: 1px solid rgba(5, 5, 5, 0.16);
+  }
+
+  .contact-links-grid > .contact-mask:last-child {
+    border-bottom: 1px solid rgba(5, 5, 5, 0.16);
+  }
+
+  .contact-profile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 54px;
+    padding: 12px 0;
+    font-size: clamp(19px, 5vw, 22px);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    color: var(--foreground);
+    opacity: 1;
+  }
+
+  .contact-profile-link--unlinked {
+    color: var(--foreground);
+    opacity: 1;
+  }
+
+  .contact-profile-arrow {
+    width: 0.85em;
+    height: 0.85em;
+    color: var(--accent);
+  }
+
+  /* Mobile Left-Aligned Vertical Footer */
+  .contact-footer {
+    margin-top: auto;
+    padding-top: 4px;
+  }
+
+  .contact-footer-divider {
+    display: none;
+  }
+
+  .contact-footer-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding-top: 0;
+    font-size: clamp(14.5px, 3.9vw, 16px);
+    color: var(--foreground);
+  }
+
+  .contact-credit-link {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .contact-credit-name {
+    color: var(--accent);
+  }
+
+  .contact-top-wrap {
+    justify-self: start;
+  }
+
+  .contact-top-btn {
+    min-height: 44px;
+    padding: 0;
+    font-size: clamp(15px, 4vw, 16.5px);
+    font-weight: 400;
+    color: var(--foreground);
+  }
+
+  .contact-top-arrow {
+    color: var(--accent);
+  }
+}
+
+@media (max-width: 360px) {
+  .contact-inner {
+    padding: calc(68px + 10px) 18px calc(env(safe-area-inset-bottom, 0px) + 28px);
+  }
+
+  .contact-email-link {
+    font-size: clamp(21px, 6.8vw, 25px);
+  }
+
+  .contact-profile-link {
+    min-height: 50px;
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,351 @@
+/* ==========================================================================
+   MOBILE-ONLY HERO — THE VERTICAL IDENTITY (@media (max-width: 767px) ONLY)
+   Desktop & tablet (>= 768px) are 100% untouched.
+   ========================================================================== */
+
+/* Desktop/Tablet: hide mobile-only Hero controls completely */
+.hero-mobile-down-btn,
+.hero-links__mobile-label {
+  display: none;
+}
+
+.mobile-menu__item-mask {
+  overflow: hidden;
+}
+
+.mobile-menu__item-inner {
+  display: block;
+}
+
+@media (max-width: 767px) {
+  /* Mobile Navigation Bar (64–74px, clean transparent off-white, 44px touch targets) */
+  .site-navbar {
+    height: 68px;
+    padding-inline: 20px;
+    background-color: var(--background);
+  }
+
+  .site-navbar__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .site-navbar__center,
+  .site-navbar__contact,
+  .nav-reveal-mask:not(.nav-reveal-mask--hamburger) .site-navbar__contact {
+    display: none;
+  }
+
+  .sr-logo-link {
+    width: 46px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  /* Minimal two-line asymmetric hamburger with smooth morph to X */
+  .site-navbar__menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 7px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    margin-right: -4px;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .site-navbar__menu-line {
+    display: block;
+    height: 2px;
+    background-color: var(--foreground);
+    border-radius: 0;
+    transform-origin: center center;
+    transition:
+      transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+      width 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .site-navbar__menu-line--top {
+    width: 28px;
+  }
+
+  .site-navbar__menu-line--bottom {
+    width: 20px;
+  }
+
+  .site-navbar__menu-toggle[data-open='true'] .site-navbar__menu-line--top {
+    width: 24px;
+    transform: translateY(4.5px) rotate(45deg);
+  }
+
+  .site-navbar__menu-toggle[data-open='true'] .site-navbar__menu-line--bottom {
+    width: 24px;
+    transform: translateY(-4.5px) rotate(-45deg);
+  }
+
+  /* Full-viewport mobile Hero: Vertical Identity composition */
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto;
+    min-height: 100svh;
+    padding-top: calc(68px + env(safe-area-inset-top, 0px));
+    background-color: var(--background);
+    overflow-x: clip;
+  }
+
+  /* Visual Stage (~72svh): Vertical SHASHANKA on left + Large Portrait on right */
+  .hero-stage {
+    position: relative;
+    flex: 1 0 auto;
+    width: 100%;
+    height: clamp(410px, 70svh, 640px);
+    min-height: clamp(390px, 68svh, 620px);
+    overflow: hidden;
+  }
+
+  /* Vertical SHASHANKA along the left edge (bottom-to-top, -90deg rotation) */
+  .hero-heading-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 27vw;
+    height: 100%;
+    z-index: 10;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .hero-heading__scroll-wrapper,
+  .hero-heading__parallax-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+  }
+
+  /* Dedicated rotated wrapper: bottom-left origin rotated -90deg reads S (bottom) -> A (top) */
+  .hero-heading__mask {
+    position: absolute;
+    left: 2vw;
+    bottom: 0;
+    transform-origin: left bottom;
+    transform: translateX(1.04em) rotate(-90deg);
+    overflow: hidden;
+    padding-inline: 0.01em;
+    padding-top: 0.04em;
+    padding-bottom: 0.04em;
+  }
+
+  .hero-heading__text {
+    display: inline-flex;
+    align-items: baseline;
+    white-space: nowrap;
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.92;
+    letter-spacing: -0.012em;
+    color: var(--foreground);
+    text-transform: uppercase;
+  }
+
+  /* Right-aligned dominant monochrome portrait */
+  .hero-portrait-layer {
+    position: absolute;
+    inset: 0;
+    left: 0;
+    right: 0;
+    transform: none;
+    z-index: 20;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    pointer-events: none;
+  }
+
+  .hero-portrait__scroll-wrapper,
+  .hero-portrait__parallax-wrapper,
+  .hero-portrait__entrance-wrapper {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    height: 100%;
+  }
+
+  .hero-portrait__image {
+    display: block;
+    width: auto;
+    height: min(74svh, 134vw);
+    max-width: none;
+    object-fit: contain;
+    object-position: bottom right;
+    transform: translateX(31vw);
+  }
+
+  /* White RAJENDRACHARI centered within visible dark blazer area */
+  .hero-surname-layer {
+    position: absolute;
+    left: 22vw;
+    right: 3vw;
+    bottom: clamp(18px, 3.8svh, 36px);
+    transform: none;
+    z-index: 30;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+  }
+
+  .hero-surname__scroll-wrapper,
+  .hero-surname__parallax-wrapper,
+  .hero-surname__entrance-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-surname__text {
+    font-family: var(--font-sans);
+    font-size: clamp(14.5px, 4.5vw, 22px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.19em;
+    padding-left: 0.19em;
+    color: var(--white);
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.28);
+  }
+
+  /* Clean off-white information area below portrait */
+  .hero-meta-layer {
+    position: relative;
+    inset: auto;
+    z-index: 35;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 20px calc(env(safe-area-inset-bottom, 0px) + 20px);
+    background-color: var(--background);
+  }
+
+  .hero-info-block,
+  .hero-links-block {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    max-width: none;
+    width: 100%;
+  }
+
+  .hero-info__designation {
+    margin: 0 0 4px;
+    font-size: clamp(23px, 6.4vw, 28px);
+    font-weight: 700;
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    color: var(--foreground);
+  }
+
+  .hero-info__institution {
+    margin: 0;
+    font-size: clamp(14.5px, 4vw, 17px);
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--secondary-text);
+  }
+
+  .hero-links__entrance-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-links__nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(18px, 6vw, 28px);
+  }
+
+  .hero-line-mask--link {
+    justify-content: flex-start;
+  }
+
+  .hero-links__item {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    font-size: clamp(16.5px, 4.4vw, 19px);
+    font-weight: 500;
+    color: var(--foreground);
+  }
+
+  .hero-links__desktop-label {
+    display: none;
+  }
+
+  .hero-links__mobile-label {
+    display: inline;
+  }
+
+  /* Long thin black downward SVG arrow on the right */
+  .hero-mobile-down-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin-right: -10px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    color: var(--foreground);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .hero-mobile-down-svg {
+    width: 22px;
+    height: 30px;
+    display: block;
+  }
+}
+
+/* Very small phones (320×568, 360×640) */
+@media (max-width: 360px) {
+  .hero-stage {
+    height: clamp(330px, 64svh, 460px);
+    min-height: 330px;
+  }
+
+  .hero-portrait__image {
+    height: min(62svh, 112vw);
+    transform: translateX(14vw);
+  }
+
+  .hero-surname__text {
+    font-size: clamp(13px, 4.1vw, 16px);
+    letter-spacing: 0.14em;
+  }
+
+  .hero-meta-layer {
+    padding: 16px 16px calc(env(safe-area-inset-bottom, 0px) + 16px);
+    gap: 12px;
+  }
+}
