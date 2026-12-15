@@ -109,14 +109,22 @@ export function Research({ settledRef, onOpenRelatedPublications }: ResearchProp
     }
   }, [])
 
-  // Preload first research photograph on mount; decode others on demand
+  // Preload all 8 research micrographs on mount so topic switches are instant with zero blank frame
   useEffect(() => {
-    const first = new Image()
-    first.src = RESEARCH_TOPICS[0].image
+    RESEARCH_TOPICS.forEach((topic) => {
+      const img = new Image()
+      img.src = topic.image
+    })
   }, [])
 
   const transitionToTopic = useCallback((targetIndex: number) => {
-    if (targetIndex === activeIndexRef.current) return
+    if (targetIndex === activeIndexRef.current) {
+      activeSlideTlRef.current?.kill()
+      activeTextTlRef.current?.kill()
+      setIncomingIndex(null)
+      setDisplayIndex(targetIndex)
+      return
+    }
 
     const reqId = ++requestIdRef.current
     const targetTopic = RESEARCH_TOPICS[targetIndex]
