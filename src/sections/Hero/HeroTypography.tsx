@@ -7,15 +7,14 @@ interface HeroTypographyProps {
   onReady: () => void
 }
 
-const CHARACTERS = Array.from(PROFESSOR.firstNameDisplay)
-const SURNAME_CHARACTERS = Array.from(PROFESSOR.surnameDisplay)
+const FIRST_NAME_CHARS = Array.from(PROFESSOR.firstNameDisplay)
+const SURNAME_CHARS = Array.from(PROFESSOR.surnameDisplay)
 
 export function HeroTypography({ parallaxRef, charsRef, onReady }: HeroTypographyProps) {
   const containerRef = useRef<HTMLDivElement | null>(null)
-  const measureRef = useRef<HTMLSpanElement | null>(null)
+  const firstNameMeasureRef = useRef<HTMLSpanElement | null>(null)
   const surnameMeasureRef = useRef<HTMLSpanElement | null>(null)
-  const [fontSizePx, setFontSizePx] = useState<number | null>(null)
-  const [mobileSurnameFontSizePx, setMobileSurnameFontSizePx] = useState<number | null>(null)
+  const [sharedFontSizePx, setSharedFontSizePx] = useState<number | null>(null)
   const readyNotifiedRef = useRef(false)
 
   useEffect(() => {
@@ -24,32 +23,36 @@ export function HeroTypography({ parallaxRef, charsRef, onReady }: HeroTypograph
 
     const computeSize = () => {
       const container = containerRef.current
-      const measure = measureRef.current
-      if (!container || !measure) return
+      const firstMeasure = firstNameMeasureRef.current
+      const surnameMeasure = surnameMeasureRef.current
+      if (!container || !firstMeasure || !surnameMeasure) return
 
       const containerWidth = container.clientWidth
       if (containerWidth <= 0) return
 
-      // Measure natural width at 100px reference size without layout thrashing
-      const measuredWidth = measure.getBoundingClientRect().width
-      if (measuredWidth <= 0) return
+      const vw = window.innerWidth
+      const vh = window.innerHeight
 
-      const viewportWidth = window.innerWidth
-      const targetRatio = viewportWidth < 768 ? 0.935 : viewportWidth <= 1024 ? 0.928 : 0.935
-      const targetWidth = containerWidth * targetRatio
-      const computed = (targetWidth / measuredWidth) * 100
-
-      let computedMobileSurname: number | null = null
-      if (viewportWidth < 768 && surnameMeasureRef.current) {
-        const surnameMeasuredWidth = surnameMeasureRef.current.getBoundingClientRect().width
-        if (surnameMeasuredWidth > 0) {
-          computedMobileSurname = (targetWidth / surnameMeasuredWidth) * 100
-        }
+      let computed: number
+      if (vw >= 1024) {
+        // Desktop (>= 1024px): fit single-line SHASHANKA to ~94% viewport width
+        const firstMeasuredWidth = firstMeasure.getBoundingClientRect().width
+        if (firstMeasuredWidth <= 0) return
+        const targetWidth = containerWidth * 0.94
+        const widthBased = (targetWidth / firstMeasuredWidth) * 100
+        computed = Math.min(widthBased, vh * 0.56)
+      } else {
+        // Mobile & Tablet (< 1024px): preserve exact approved equal-size SHASHANKA + RAJENDRACHARI
+        const measuredWidth = surnameMeasure.getBoundingClientRect().width
+        if (measuredWidth <= 0) return
+        const targetRatio = vw < 768 ? 0.925 : 0.915
+        const targetWidth = containerWidth * targetRatio
+        const widthBased = (targetWidth / measuredWidth) * 100
+        computed = vw >= 768 ? Math.min(widthBased, vh * 0.255) : Math.min(widthBased, vh * 0.145)
       }
 
       if (!isCancelled) {
-        setFontSizePx(computed)
-        setMobileSurnameFontSizePx(computedMobileSurname)
+        setSharedFontSizePx(computed)
         if (!readyNotifiedRef.current) {
           readyNotifiedRef.current = true
           onReady()
@@ -89,10 +92,15 @@ export function HeroTypography({ parallaxRef, charsRef, onReady }: HeroTypograph
     }
   }
 
+  const lineStyle =
+    sharedFontSizePx !== null
+      ? { fontSize: `${sharedFontSizePx}px`, visibility: 'visible' as const }
+      : { visibility: 'hidden' as const }
+
   return (
     <div ref={containerRef} className="hero-heading-layer" data-hero-heading aria-hidden="true">
       {/* Off-flow rulers at 100px for accurate glyph-width fitting */}
-      <span ref={measureRef} className="hero-heading__ruler">
+      <span ref={firstNameMeasureRef} className="hero-heading__ruler">
         {PROFESSOR.firstNameDisplay}
       </span>
       <span ref={surnameMeasureRef} className="hero-heading__ruler">
@@ -102,20 +110,22 @@ export function HeroTypography({ parallaxRef, charsRef, onReady }: HeroTypograph
       <div className="hero-heading__scroll-wrapper" data-scroll-layer="heading">
         <div ref={parallaxRef} className="hero-heading__parallax-wrapper">
           <div className="hero-heading__stack">
-            <div
-              className="hero-heading__mask"
-              style={
-                fontSizePx !== null
-                  ? { fontSize: `${fontSizePx}px`, visibility: 'visible' }
-                  : { visibility: 'hidden' }
-              }
-            >
+            {/* Professional Prefix: Prof. Dr. */}
+            <div className="hero-prefix__mask">
+              <span className="hero-prefix__text" data-hero-prefix>
+                Prof. Dr.
+              </span>
+            </div>
+
+            {/* Line 1: SHASHANKA (exact same computed font-size as RAJENDRACHARI) */}
+            <div className="hero-heading__mask hero-heading__mask--first" style={lineStyle}>
               <div className="hero-heading__text" data-hero-first-line>
-                {CHARACTERS.map((char, index) => (
+                {FIRST_NAME_CHARS.map((char, index) => (
                   <span
-                    key={`${char}-${index}`}
+                    key={`f-${char}-${index}`}
                     ref={setCharRef(index)}
                     className="hero-heading__char"
+                    data-hero-first-char
                   >
                     {char}
                   </span>
@@ -123,22 +133,14 @@ export function HeroTypography({ parallaxRef, charsRef, onReady }: HeroTypograph
               </div>
             </div>
 
-            {/* Mobile-only horizontal condensed RAJENDRACHARI matching SHASHANKA width */}
-            <div
-              className="hero-mobile-surname__mask"
-              data-hero-mobile-surname-wrap
-              style={
-                mobileSurnameFontSizePx !== null
-                  ? { fontSize: `${mobileSurnameFontSizePx}px`, visibility: 'visible' }
-                  : { visibility: 'hidden' }
-              }
-            >
-              <div className="hero-mobile-surname__text">
-                {SURNAME_CHARACTERS.map((char, index) => (
+            {/* Line 2: RAJENDRACHARI (exact same computed font-size as SHASHANKA) */}
+            <div className="hero-heading__mask hero-heading__mask--second" style={lineStyle}>
+              <div className="hero-heading__text" data-hero-second-line>
+                {SURNAME_CHARS.map((char, index) => (
                   <span
-                    key={`m-${char}-${index}`}
-                    className="hero-mobile-surname__char"
-                    data-mobile-surname-char
+                    key={`s-${char}-${index}`}
+                    className="hero-heading__char"
+                    data-hero-second-char
                   >
                     {char}
                   </span>

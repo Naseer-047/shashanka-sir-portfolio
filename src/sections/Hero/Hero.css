@@ -256,7 +256,7 @@
    ========================================================================== */
 .hero-heading-layer {
   position: absolute;
-  top: 7.4svh;
+  top: clamp(64px, 7.2svh, 86px);
   left: 0;
   width: 100%;
   z-index: var(--z-heading);
@@ -287,11 +287,40 @@
   width: 100%;
 }
 
-.hero-heading__mask {
+.hero-heading__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-prefix__mask {
   overflow: hidden;
+  margin-bottom: clamp(2px, 0.5svh, 8px);
+}
+
+.hero-prefix__text {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: clamp(28px, 2vw, 36px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--foreground);
+}
+
+.hero-heading__mask {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  line-height: 0.88;
   padding-inline: 0.02em;
-  padding-top: 0.04em;
-  padding-bottom: 0.04em;
+  padding-top: 0.03em;
+  padding-bottom: 0.02em;
+}
+
+.hero-heading__mask--second {
+  margin-top: 0.01em;
 }
 
 .hero-heading__text {
@@ -300,7 +329,7 @@
   white-space: nowrap;
   font-family: var(--font-display);
   font-weight: 400;
-  line-height: 1.02;
+  line-height: 0.88;
   letter-spacing: -0.008em;
   color: var(--foreground);
   text-transform: uppercase;
@@ -376,7 +405,7 @@
 .hero-portrait__image {
   display: block;
   width: auto;
-  height: min(77.5svh, 44.2vw);
+  height: min(54svh, 34vw);
   max-width: none;
   object-fit: contain;
   object-position: center bottom;
@@ -384,12 +413,13 @@
 }
 
 /* ==========================================================================
-   LAYER 3 — Foreground White RAJENDRACHARI (z-index: 30)
+   LAYER 3 — Foreground White RAJENDRACHARI (Desktop >= 1024px only, z-index: 30)
    ========================================================================== */
 .hero-surname-layer {
+  display: none;
   position: absolute;
   left: 50%;
-  bottom: min(11.4svh, 6.5vw);
+  bottom: min(10.8svh, 6.2vw);
   transform: translateX(-50%);
   z-index: var(--z-surname);
   pointer-events: none;
@@ -476,19 +506,81 @@
 }
 
 /* ==========================================================================
-   TABLET RESPONSIVE (768px – 1024px)
+   DESKTOP HERO (>= 1024px) — Single-line SHASHANKA + left-aligned Prof. Dr.
+   + large centered portrait + white RAJENDRACHARI over blazer.
+   Mobile & tablet (< 1024px) remain strictly untouched.
    ========================================================================== */
-@media (max-width: 1024px) and (min-width: 768px) {
+@media (min-width: 1024px) {
+  .hero-heading-layer {
+    top: clamp(76px, 11svh, 152px);
+  }
+
+  .hero-heading-layer .hero-heading__stack {
+    align-items: flex-start;
+    width: fit-content;
+    margin-inline: auto;
+  }
+
+  .hero-prefix__mask {
+    margin-bottom: clamp(4px, 0.9svh, 16px);
+    padding-left: 0.04em;
+  }
+
+  .hero-prefix__text {
+    font-size: clamp(24px, 2.2vw, 40px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+  }
+
+  .hero-heading__mask--first {
+    padding-inline: 0.015em;
+    padding-top: 0.02em;
+    padding-bottom: 0.02em;
+    line-height: 0.9;
+  }
+
+  .hero-heading__mask--second {
+    display: none;
+  }
+
+  .hero-heading__text {
+    line-height: 0.9;
+  }
+
+  .hero-portrait__image {
+    height: min(77.5svh, 44.5vw);
+  }
+
+  .hero-surname-layer {
+    display: block;
+    bottom: min(10.2svh, 5.8vw);
+  }
+
+  .hero-surname__text {
+    font-size: clamp(28px, 3.05vw, 76px);
+    font-weight: 700;
+    letter-spacing: 0.23em;
+    padding-left: 0.23em;
+    color: var(--white);
+    text-shadow: none;
+  }
+}
+
+/* ==========================================================================
+   TABLET RESPONSIVE (768px – 1023px)
+   ========================================================================== */
+@media (max-width: 1023px) and (min-width: 768px) {
   .site-navbar__list {
     gap: clamp(18px, 2.8vw, 32px);
   }
 
   .hero-heading-layer {
-    top: 17svh;
+    top: clamp(72px, 8.5svh, 100px);
   }
 
   .hero-portrait__image {
-    height: min(64svh, 58vw);
+    height: min(54svh, 54vw);
   }
 
   .hero-surname-layer {
@@ -507,7 +599,7 @@
 }
 
 /* Portrait tablet (e.g. 768 x 1024) — keep bottom meta clear of shoulders */
-@media (max-width: 1024px) and (min-width: 768px) and (orientation: portrait) {
+@media (max-width: 1023px) and (min-width: 768px) and (orientation: portrait) {
   .hero-section {
     display: flex;
     flex-direction: column;
@@ -523,11 +615,11 @@
   }
 
   .hero-heading-layer {
-    top: 23svh;
+    top: 10svh;
   }
 
   .hero-portrait__image {
-    height: min(56svh, 76vw);
+    height: min(50svh, 70vw);
   }
 
   .hero-surname-layer {

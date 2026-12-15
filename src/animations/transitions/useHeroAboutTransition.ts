@@ -288,10 +288,9 @@ export function useHeroAboutTransition({
         if (heroSection && window.innerWidth < 768) {
           const heroInfoScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="information"]')
           const heroLinksScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="links"]')
+          const heroPrefix = heroSection.querySelector<HTMLElement>('[data-hero-prefix]')
           const heroFirstLine = heroSection.querySelector<HTMLElement>('[data-hero-first-line]')
-          const heroSecondLine = heroSection.querySelector<HTMLElement>(
-            '[data-hero-mobile-surname-wrap] .hero-mobile-surname__text',
-          )
+          const heroSecondLine = heroSection.querySelector<HTMLElement>('[data-hero-second-line]')
           const heroPortraitScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="portrait"]')
 
           const heroOutTl = gsap.timeline({
@@ -309,7 +308,10 @@ export function useHeroAboutTransition({
           if (metaOut.length > 0) {
             heroOutTl.to(metaOut, { y: -22, opacity: 0, duration: 0.2, ease: 'none' }, 0)
           }
-          // 15–45%: SHASHANKA moves upward through its clipping mask
+          // 12–40%: Prof. Dr. and SHASHANKA move upward through their clipping masks
+          if (heroPrefix) {
+            heroOutTl.to(heroPrefix, { yPercent: -110, opacity: 0, duration: 0.22, ease: 'none' }, 0.12)
+          }
           if (heroFirstLine) {
             heroOutTl.to(heroFirstLine, { yPercent: -105, duration: 0.3, ease: 'none' }, 0.15)
           }

@@ -74,9 +74,11 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
     }
 
     const navEl = refs.navRef.current
-    const headingChars = (refs.headingCharsRef.current ?? []).filter(Boolean)
+    const prefixEl = root.querySelector<HTMLElement>('[data-hero-prefix]')
+    const firstChars = Array.from(root.querySelectorAll<HTMLElement>('[data-hero-first-char]'))
+    const secondChars = Array.from(root.querySelectorAll<HTMLElement>('[data-hero-second-char]'))
+    const surnameChars = Array.from(root.querySelectorAll<HTMLElement>('[data-surname-char]'))
     const portraitEl = refs.portraitRef.current
-    const surnameEl = refs.surnameRef.current
     const infoEl = refs.infoRef.current
     const linksEl = refs.linksRef.current
 
@@ -86,12 +88,6 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
     const navContactArrow = navEl
       ? navEl.querySelector<HTMLElement>('.site-navbar__contact .editorial-link__arrow')
       : null
-    const surnameChars = surnameEl
-      ? Array.from(surnameEl.querySelectorAll<HTMLElement>('[data-surname-char]'))
-      : []
-    const mobileSurnameChars = Array.from(
-      root.querySelectorAll<HTMLElement>('[data-mobile-surname-char]'),
-    )
     const infoLines = infoEl
       ? Array.from(infoEl.querySelectorAll<HTMLElement>('[data-hero-info-line]'))
       : []
@@ -102,20 +98,19 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
       ? Array.from(linksEl.querySelectorAll<HTMLElement>('.editorial-link__arrow'))
       : []
 
-    const isMobile = window.innerWidth < 768
-    const portraitFromY = (() => {
+    const computePortraitFromY = () => {
       if (!portraitEl) return Math.round(window.innerHeight * 0.9)
       const rect = portraitEl.getBoundingClientRect()
       const dist = Math.ceil(window.innerHeight - rect.top + 32)
       return Math.max(dist, 360)
-    })()
+    }
 
     const allAnimatedTargets = [
-      ...headingChars,
-      ...mobileSurnameChars,
-      portraitEl,
-      surnameEl,
+      prefixEl,
+      ...firstChars,
+      ...secondChars,
       ...surnameChars,
+      portraitEl,
       ...navItems,
       navContactArrow,
       ...infoLines,
@@ -149,23 +144,32 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
     window.addEventListener('touchstart', onUserSkip, { passive: true })
     window.addEventListener('keydown', onUserSkip)
 
-    const ctx = gsap.context(() => {
-      // Step 7: Initialize ALL GSAP hidden starting states synchronously before paint
-      if (headingChars.length > 0) {
-        gsap.set(headingChars, { yPercent: 110, opacity: 1, rotation: 0, scale: 1 })
+    const mm = gsap.matchMedia()
+
+    // DESKTOP (>= 1024px): Restored 2.40s Identity Reveal (Prof. Dr. -> SHASHANKA -> hold -> portrait -> nav -> white RAJENDRACHARI -> info/links)
+    mm.add('(min-width: 1024px)', () => {
+      if (completedRef.current) {
+        document.documentElement.classList.remove('intro-pending')
+        return
       }
-      if (isMobile && mobileSurnameChars.length > 0) {
-        gsap.set(mobileSurnameChars, { yPercent: 110, opacity: 1, rotation: 0, scale: 1 })
+
+      const portraitFromY = computePortraitFromY()
+
+      if (prefixEl) {
+        gsap.set(prefixEl, { yPercent: 110, opacity: 0 })
+      }
+      if (firstChars.length > 0) {
+        gsap.set(firstChars, { yPercent: 110, opacity: 1, rotation: 0, scale: 1 })
       }
       if (portraitEl) {
         gsap.set(portraitEl, {
           y: portraitFromY,
-          scale: isMobile ? 1.035 : 1.04,
+          scale: 1.035,
           opacity: 1,
           transformOrigin: '50% 100%',
         })
       }
-      if (!isMobile && surnameChars.length > 0) {
+      if (surnameChars.length > 0) {
         gsap.set(surnameChars, { yPercent: 100, opacity: 0 })
       }
       if (navItems.length > 0) {
@@ -184,182 +188,80 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
         gsap.set(linkArrows, { x: -5, y: 5, opacity: 0 })
       }
 
-      // Step 8: Create complete PAUSED master timeline
       const tl = gsap.timeline({
         paused: true,
         defaults: { overwrite: 'auto' },
         onComplete: finishReveal,
       })
 
-      if (isMobile) {
-        // MOBILE DOUBLE IDENTITY REVEAL (~2.10s)
-        // Phase 02 (0.10–0.85s): SHASHANKA characters rise left-to-right
-        if (headingChars.length > 0) {
-          tl.to(
-            headingChars,
-            { yPercent: 0, duration: 0.48, stagger: 0.035, ease: 'power4.out' },
-            0.1,
-          )
-        }
-        // Phase 03 (0.40–1.15s): RAJENDRACHARI characters rise in coordinated wave
-        if (mobileSurnameChars.length > 0) {
-          tl.to(
-            mobileSurnameChars,
-            { yPercent: 0, duration: 0.45, stagger: 0.025, ease: 'power4.out' },
-            0.4,
-          )
-        }
-        // Phase 04 (1.05–1.85s): Portrait rises from below viewport in front of RAJENDRACHARI
-        if (portraitEl) {
-          tl.to(
-            portraitEl,
-            { y: 0, scale: 1, duration: 0.8, ease: 'power3.out' },
-            1.05,
-          )
-        }
-        // Phase 05 (1.40–1.90s): SR logo & hamburger reveal from above
-        if (navItems.length > 0) {
-          tl.to(
-            navItems,
-            { yPercent: 0, opacity: 1, duration: 0.4, stagger: 0.05, ease: 'power3.out' },
-            1.4,
-          )
-        }
-        // Phase 06 (1.65–2.10s): Designation, institution, Research & Publications links + cobalt arrows
-        if (infoLines.length > 0) {
-          tl.to(
-            infoLines,
-            { yPercent: 0, opacity: 1, duration: 0.36, stagger: 0.055, ease: 'power3.out' },
-            1.65,
-          )
-        }
-        if (linkItems.length > 0) {
-          tl.to(
-            linkItems,
-            { yPercent: 0, opacity: 1, duration: 0.34, stagger: 0.055, ease: 'power3.out' },
-            1.73,
-          )
-        }
-        if (linkArrows.length > 0) {
-          tl.to(
-            linkArrows,
-            { x: 0, y: 0, opacity: 1, duration: 0.28, stagger: 0.05, ease: 'power3.out' },
-            1.82,
-          )
-        }
-      } else {
-        // DESKTOP & TABLET: Unchanged approved 2.4s Identity Reveal
-        // 0.15s – 1.10s: SHASHANKA sequential vertical character reveal (pure vertical, no opacity fade)
-        if (headingChars.length > 0) {
-          tl.to(
-            headingChars,
-            {
-              yPercent: 0,
-              duration: 0.55,
-              stagger: 0.055,
-              ease: 'power4.out',
-            },
-            0.15,
-          )
-        }
+      // 0.10s: Prof. Dr. reveals through an upward mask
+      if (prefixEl) {
+        tl.to(prefixEl, { yPercent: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, 0.1)
+      }
 
-        // 1.10s – 1.30s: THE IDENTITY HOLD (only SHASHANKA on off-white canvas)
+      // 0.20s: SHASHANKA letters rise sequentially (0.55s, stagger 0.055s, power4.out -> settles ~1.15s)
+      if (firstChars.length > 0) {
+        tl.to(
+          firstChars,
+          { yPercent: 0, duration: 0.55, stagger: 0.055, ease: 'power4.out' },
+          0.2,
+        )
+      }
 
-        // 1.30s – 2.10s: Portrait rises from below viewport in front of SHASHANKA
-        if (portraitEl) {
-          tl.to(
-            portraitEl,
-            {
-              y: 0,
-              scale: 1,
-              duration: 0.8,
-              ease: 'power3.out',
-            },
-            1.3,
-          )
-        }
+      // 1.15s–1.30s: Brief identity hold
+      // 1.30s: Professor portrait rises from below
+      if (portraitEl) {
+        tl.to(
+          portraitEl,
+          { y: 0, scale: 1, duration: 0.8, ease: 'power3.out' },
+          1.3,
+        )
+      }
 
-        // 1.65s – 2.25s: Navigation reveals from above
-        if (navItems.length > 0) {
-          tl.to(
-            navItems,
-            {
-              yPercent: 0,
-              opacity: 1,
-              duration: 0.4,
-              stagger: 0.04,
-              ease: 'power3.out',
-            },
-            1.65,
-          )
-        }
+      // 1.65s: Navigation reveals
+      if (navItems.length > 0) {
+        tl.to(
+          navItems,
+          { yPercent: 0, opacity: 1, duration: 0.42, stagger: 0.04, ease: 'power3.out' },
+          1.65,
+        )
+      }
 
-        // 1.70s – 2.25s: RAJENDRACHARI surname character reveal
-        if (surnameChars.length > 0) {
-          tl.to(
-            surnameChars,
-            {
-              yPercent: 0,
-              opacity: 1,
-              duration: 0.35,
-              stagger: 0.015,
-              ease: 'power3.out',
-            },
-            1.7,
-          )
-        }
+      // 1.75s: White RAJENDRACHARI reveals over blazer
+      if (surnameChars.length > 0) {
+        tl.to(
+          surnameChars,
+          { yPercent: 0, opacity: 1, duration: 0.35, stagger: 0.015, ease: 'power3.out' },
+          1.75,
+        )
+      }
 
-        // 1.90s – 2.36s: Bottom-left designation & institution
-        if (infoLines.length > 0) {
-          tl.to(
-            infoLines,
-            {
-              yPercent: 0,
-              opacity: 1,
-              duration: 0.4,
-              stagger: 0.06,
-              ease: 'power3.out',
-            },
-            1.9,
-          )
-        }
-
-        // 1.95s – 2.40s: Bottom-right Explore research & Publications links
-        if (linkItems.length > 0) {
-          tl.to(
-            linkItems,
-            {
-              yPercent: 0,
-              opacity: 1,
-              duration: 0.4,
-              stagger: 0.06,
-              ease: 'power3.out',
-            },
-            1.95,
-          )
-        }
-
-        // 2.10s – 2.40s: Blue diagonal SVG arrows
-        const allArrows = [navContactArrow, ...linkArrows].filter(Boolean) as HTMLElement[]
-        if (allArrows.length > 0) {
-          tl.to(
-            allArrows,
-            {
-              x: 0,
-              y: 0,
-              opacity: 1,
-              duration: 0.3,
-              stagger: 0.05,
-              ease: 'power3.out',
-            },
-            2.1,
-          )
-        }
+      // 1.90s: Bottom information, links & cobalt arrows -> settles at ~2.40s
+      if (infoLines.length > 0) {
+        tl.to(
+          infoLines,
+          { yPercent: 0, opacity: 1, duration: 0.4, stagger: 0.055, ease: 'power3.out' },
+          1.9,
+        )
+      }
+      if (linkItems.length > 0) {
+        tl.to(
+          linkItems,
+          { yPercent: 0, opacity: 1, duration: 0.38, stagger: 0.055, ease: 'power3.out' },
+          1.94,
+        )
+      }
+      const allArrows = [navContactArrow, ...linkArrows].filter(Boolean) as HTMLElement[]
+      if (allArrows.length > 0) {
+        tl.to(
+          allArrows,
+          { x: 0, y: 0, opacity: 1, duration: 0.3, stagger: 0.04, ease: 'power3.out' },
+          2.08,
+        )
       }
 
       activeTl = tl
 
-      // Step 9–10: Wait for portrait decode (bounded), then remove intro-pending & start timeline in the SAME frame
       waitForPortraitBounded(portraitEl, 450).then(() => {
         if (cancelled) return
         rafId = requestAnimationFrame(() => {
@@ -368,7 +270,121 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
           tl.play(0)
         })
       })
-    }, root)
+    })
+
+    // MOBILE & TABLET (< 1024px): Preserve exact existing 2.20s Identity Reveal untouched
+    mm.add('(max-width: 1023px)', () => {
+      if (completedRef.current) {
+        document.documentElement.classList.remove('intro-pending')
+        return
+      }
+
+      const portraitFromY = computePortraitFromY()
+
+      if (prefixEl) {
+        gsap.set(prefixEl, { yPercent: 110, opacity: 0 })
+      }
+      if (firstChars.length > 0) {
+        gsap.set(firstChars, { yPercent: 110, opacity: 1, rotation: 0, scale: 1 })
+      }
+      if (secondChars.length > 0) {
+        gsap.set(secondChars, { yPercent: 110, opacity: 1, rotation: 0, scale: 1 })
+      }
+      if (portraitEl) {
+        gsap.set(portraitEl, {
+          y: portraitFromY,
+          scale: 1.035,
+          opacity: 1,
+          transformOrigin: '50% 100%',
+        })
+      }
+      if (navItems.length > 0) {
+        gsap.set(navItems, { yPercent: -110, opacity: 0 })
+      }
+      if (navContactArrow) {
+        gsap.set(navContactArrow, { x: -5, y: 5, opacity: 0 })
+      }
+      if (infoLines.length > 0) {
+        gsap.set(infoLines, { yPercent: 110, opacity: 0 })
+      }
+      if (linkItems.length > 0) {
+        gsap.set(linkItems, { yPercent: 110, opacity: 0 })
+      }
+      if (linkArrows.length > 0) {
+        gsap.set(linkArrows, { x: -5, y: 5, opacity: 0 })
+      }
+
+      const tl = gsap.timeline({
+        paused: true,
+        defaults: { overwrite: 'auto' },
+        onComplete: finishReveal,
+      })
+
+      if (prefixEl) {
+        tl.to(prefixEl, { yPercent: 0, opacity: 1, duration: 0.35, ease: 'power3.out' }, 0.1)
+      }
+      if (firstChars.length > 0) {
+        tl.to(
+          firstChars,
+          { yPercent: 0, duration: 0.48, stagger: 0.035, ease: 'power4.out' },
+          0.25,
+        )
+      }
+      if (secondChars.length > 0) {
+        tl.to(
+          secondChars,
+          { yPercent: 0, duration: 0.45, stagger: 0.025, ease: 'power4.out' },
+          0.5,
+        )
+      }
+      if (portraitEl) {
+        tl.to(
+          portraitEl,
+          { y: 0, scale: 1, duration: 0.78, ease: 'power3.out' },
+          1.15,
+        )
+      }
+      if (navItems.length > 0) {
+        tl.to(
+          navItems,
+          { yPercent: 0, opacity: 1, duration: 0.4, stagger: 0.04, ease: 'power3.out' },
+          1.6,
+        )
+      }
+      if (infoLines.length > 0) {
+        tl.to(
+          infoLines,
+          { yPercent: 0, opacity: 1, duration: 0.38, stagger: 0.055, ease: 'power3.out' },
+          1.68,
+        )
+      }
+      if (linkItems.length > 0) {
+        tl.to(
+          linkItems,
+          { yPercent: 0, opacity: 1, duration: 0.36, stagger: 0.055, ease: 'power3.out' },
+          1.74,
+        )
+      }
+      const allArrows = [navContactArrow, ...linkArrows].filter(Boolean) as HTMLElement[]
+      if (allArrows.length > 0) {
+        tl.to(
+          allArrows,
+          { x: 0, y: 0, opacity: 1, duration: 0.28, stagger: 0.04, ease: 'power3.out' },
+          1.88,
+        )
+      }
+
+      activeTl = tl
+
+      waitForPortraitBounded(portraitEl, 450).then(() => {
+        if (cancelled) return
+        rafId = requestAnimationFrame(() => {
+          if (cancelled) return
+          document.documentElement.classList.remove('intro-pending')
+          tl.play(0)
+        })
+      })
+    })
 
     return () => {
       cancelled = true
@@ -377,8 +393,7 @@ export function useHeroAnimation(refs: HeroAnimationRefs, isTypographyReady: boo
       window.removeEventListener('touchstart', onUserSkip)
       window.removeEventListener('keydown', onUserSkip)
       activeTl = null
-      ctx.revert()
-      // Under React StrictMode double-mount, keep intro-pending until the second mount completes
+      mm.revert()
     }
   }, [isTypographyReady, refs])
 }

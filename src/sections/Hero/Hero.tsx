@@ -79,7 +79,7 @@ export function Hero({ navRef, parallaxEnabledRef, onNavigate }: HeroProps) {
 
       {/* Visual Stage: Layers 1, 2, 3 */}
       <div className="hero-stage">
-        {/* Layer 1: Oversized SHASHANKA behind portrait */}
+        {/* Layer 1: Prof. Dr. + equal-size SHASHANKA / RAJENDRACHARI */}
         <HeroTypography
           parallaxRef={headingParallaxRef}
           charsRef={headingCharsRef}
@@ -89,7 +89,7 @@ export function Hero({ navRef, parallaxEnabledRef, onNavigate }: HeroProps) {
         {/* Layer 2: Centered monochrome portrait */}
         <HeroPortrait parallaxRef={portraitParallaxRef} entranceRef={portraitEntranceRef} />
 
-        {/* Layer 3: Foreground white RAJENDRACHARI */}
+        {/* Layer 3 (Desktop >= 1024px only): Foreground white RAJENDRACHARI over blazer */}
         <div className="hero-surname-layer" data-hero-surname aria-hidden="true">
           <div className="hero-surname__scroll-wrapper" data-scroll-layer="surname">
             <div ref={surnameParallaxRef} className="hero-surname__parallax-wrapper">

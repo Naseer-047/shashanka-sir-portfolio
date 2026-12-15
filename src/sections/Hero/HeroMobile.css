@@ -3,8 +3,7 @@
    Desktop & tablet (>= 768px) are 100% untouched.
    ========================================================================== */
 
-/* Desktop & Tablet (>= 768px): keep mobile-only elements completely hidden */
-.hero-mobile-surname__mask,
+/* Desktop & Tablet (>= 768px): keep mobile-only scrim hidden */
 .hero-mobile-scrim {
   display: none;
 }
@@ -119,10 +118,10 @@
     overflow: hidden;
   }
 
-  /* OVERSIZED HORIZONTAL TWO-LINE TYPOGRAPHY (10%–34% from viewport top) */
+  /* OVERSIZED HORIZONTAL TWO-LINE TYPOGRAPHY + PROF. DR. PREFIX */
   .hero-heading-layer {
     position: absolute;
-    top: calc(env(safe-area-inset-top, 0px) + 8.5svh);
+    top: calc(env(safe-area-inset-top, 0px) + 7.2svh);
     left: 0;
     right: 0;
     width: 100%;
@@ -145,8 +144,20 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: clamp(3px, 0.7svh, 7px);
+    gap: 0;
     width: 100%;
+  }
+
+  .hero-prefix__mask {
+    margin-bottom: clamp(0px, 0.3svh, 4px);
+  }
+
+  .hero-prefix__text {
+    font-size: clamp(18px, 5vw, 22px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--foreground);
   }
 
   .hero-heading__mask {
@@ -160,47 +171,20 @@
     padding-bottom: 0.02em;
   }
 
+  .hero-heading__mask--second {
+    margin-top: 0.02em;
+  }
+
   .hero-heading__text {
     display: inline-flex;
     align-items: baseline;
     white-space: nowrap;
     font-family: var(--font-display);
     font-weight: 400;
-    line-height: 0.88;
+    line-height: 0.92;
     letter-spacing: -0.008em;
     color: var(--foreground);
     text-transform: uppercase;
-  }
-
-  /* Second horizontal condensed line: RAJENDRACHARI matching SHASHANKA width */
-  .hero-mobile-surname__mask {
-    display: block;
-    overflow: hidden;
-    margin-top: -0.18em;
-    padding-inline: 0.015em;
-    padding-top: 0.03em;
-    padding-bottom: 0.02em;
-  }
-
-  .hero-mobile-surname__text {
-    display: inline-flex;
-    align-items: baseline;
-    white-space: nowrap;
-    font-family: var(--font-display);
-    font-weight: 400;
-    line-height: 0.88;
-    letter-spacing: -0.008em;
-    color: var(--foreground);
-    text-transform: uppercase;
-  }
-
-  .hero-mobile-surname__char {
-    display: inline-block;
-  }
-
-  /* Hide desktop white blazer surname on mobile (no duplicate surname) */
-  .hero-surname-layer {
-    display: none;
   }
 
   /* CENTERED MONOCHROME PORTRAIT (31%–100% height, in front of RAJENDRACHARI) */
@@ -232,7 +216,7 @@
   .hero-portrait__image {
     display: block;
     width: auto;
-    height: clamp(410px, 70svh, 660px);
+    height: clamp(390px, 68svh, 650px);
     min-width: 112vw;
     max-width: none;
     object-fit: cover;
