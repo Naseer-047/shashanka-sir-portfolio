@@ -1,12 +1,19 @@
 /* ==========================================================================
-   MOBILE-ONLY HERO — THE VERTICAL IDENTITY (@media (max-width: 767px) ONLY)
+   MOBILE-ONLY HERO — EDITORIAL MAGAZINE COVER (@media (max-width: 767px))
    Desktop & tablet (>= 768px) are 100% untouched.
    ========================================================================== */
 
-/* Desktop/Tablet: hide mobile-only Hero controls completely */
-.hero-mobile-down-btn,
-.hero-links__mobile-label {
+/* Desktop & Tablet (>= 768px): keep mobile-only elements completely hidden */
+.hero-mobile-surname__mask,
+.hero-mobile-scrim {
   display: none;
+}
+
+.hero-heading__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
 }
 
 .mobile-menu__item-mask {
@@ -18,11 +25,11 @@
 }
 
 @media (max-width: 767px) {
-  /* Mobile Navigation Bar (64–74px, clean transparent off-white, 44px touch targets) */
+  /* Mobile Navigation Bar (60–68px, transparent/off-white, 44px touch targets) */
   .site-navbar {
-    height: 68px;
+    height: 64px;
     padding-inline: 20px;
-    background-color: var(--background);
+    background-color: transparent;
   }
 
   .site-navbar__inner {
@@ -89,65 +96,68 @@
     transform: translateY(-4.5px) rotate(-45deg);
   }
 
-  /* Full-viewport mobile Hero: Vertical Identity composition */
+  /* ========================================================================
+     FULL-VIEWPORT 9:16 MOBILE HERO COMPOSITION
+     ======================================================================== */
   .hero-section {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    height: auto;
-    min-height: 100svh;
-    padding-top: calc(68px + env(safe-area-inset-top, 0px));
-    background-color: var(--background);
-    overflow-x: clip;
-  }
-
-  /* Visual Stage (~72svh): Vertical SHASHANKA on left + Large Portrait on right */
-  .hero-stage {
     position: relative;
-    flex: 1 0 auto;
+    display: block;
     width: 100%;
-    height: clamp(410px, 70svh, 640px);
-    min-height: clamp(390px, 68svh, 620px);
+    height: 100svh;
+    min-height: 100svh;
+    padding-top: 0;
+    background-color: var(--background);
     overflow: hidden;
   }
 
-  /* Vertical SHASHANKA along the left edge (bottom-to-top, -90deg rotation) */
+  .hero-stage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  /* OVERSIZED HORIZONTAL TWO-LINE TYPOGRAPHY (10%–34% from viewport top) */
   .hero-heading-layer {
     position: absolute;
-    top: 0;
+    top: calc(env(safe-area-inset-top, 0px) + 8.5svh);
     left: 0;
-    bottom: 0;
-    width: 27vw;
-    height: 100%;
+    right: 0;
+    width: 100%;
+    height: auto;
     z-index: 10;
     display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
+    justify-content: center;
     pointer-events: none;
     user-select: none;
   }
 
   .hero-heading__scroll-wrapper,
   .hero-heading__parallax-wrapper {
-    position: relative;
     width: 100%;
-    height: 100%;
     display: flex;
-    align-items: flex-end;
-    justify-content: flex-start;
+    justify-content: center;
   }
 
-  /* Dedicated rotated wrapper: bottom-left origin rotated -90deg reads S (bottom) -> A (top) */
+  .hero-heading__stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(3px, 0.7svh, 7px);
+    width: 100%;
+  }
+
   .hero-heading__mask {
-    position: absolute;
-    left: 2vw;
-    bottom: 0;
-    transform-origin: left bottom;
-    transform: translateX(1.04em) rotate(-90deg);
+    position: relative;
+    left: auto;
+    bottom: auto;
+    transform: none;
     overflow: hidden;
-    padding-inline: 0.01em;
+    padding-inline: 0.015em;
     padding-top: 0.04em;
-    padding-bottom: 0.04em;
+    padding-bottom: 0.02em;
   }
 
   .hero-heading__text {
@@ -156,23 +166,57 @@
     white-space: nowrap;
     font-family: var(--font-display);
     font-weight: 400;
-    line-height: 0.92;
-    letter-spacing: -0.012em;
+    line-height: 0.88;
+    letter-spacing: -0.008em;
     color: var(--foreground);
     text-transform: uppercase;
   }
 
-  /* Right-aligned dominant monochrome portrait */
+  /* Second horizontal condensed line: RAJENDRACHARI matching SHASHANKA width */
+  .hero-mobile-surname__mask {
+    display: block;
+    overflow: hidden;
+    margin-top: -0.18em;
+    padding-inline: 0.015em;
+    padding-top: 0.03em;
+    padding-bottom: 0.02em;
+  }
+
+  .hero-mobile-surname__text {
+    display: inline-flex;
+    align-items: baseline;
+    white-space: nowrap;
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 0.88;
+    letter-spacing: -0.008em;
+    color: var(--foreground);
+    text-transform: uppercase;
+  }
+
+  .hero-mobile-surname__char {
+    display: inline-block;
+  }
+
+  /* Hide desktop white blazer surname on mobile (no duplicate surname) */
+  .hero-surname-layer {
+    display: none;
+  }
+
+  /* CENTERED MONOCHROME PORTRAIT (31%–100% height, in front of RAJENDRACHARI) */
   .hero-portrait-layer {
     position: absolute;
-    inset: 0;
-    left: 0;
-    right: 0;
-    transform: none;
+    left: 50%;
+    bottom: -2px;
+    top: auto;
+    right: auto;
+    transform: translateX(-50%);
     z-index: 20;
+    width: 100%;
+    height: auto;
     display: flex;
     align-items: flex-end;
-    justify-content: flex-end;
+    justify-content: center;
     pointer-events: none;
   }
 
@@ -181,64 +225,52 @@
   .hero-portrait__entrance-wrapper {
     display: flex;
     align-items: flex-end;
-    justify-content: flex-end;
-    height: 100%;
+    justify-content: center;
+    width: 100%;
   }
 
   .hero-portrait__image {
     display: block;
     width: auto;
-    height: min(74svh, 134vw);
+    height: clamp(410px, 70svh, 660px);
+    min-width: 112vw;
     max-width: none;
-    object-fit: contain;
-    object-position: bottom right;
-    transform: translateX(31vw);
+    object-fit: cover;
+    object-position: center top;
+    transform: none;
   }
 
-  /* White RAJENDRACHARI centered within visible dark blazer area */
-  .hero-surname-layer {
+  /* SUBTLE DARK PHOTOGRAPHIC SCRIM OVER LOWER 34% OF PORTRAIT */
+  .hero-mobile-scrim {
+    display: block;
     position: absolute;
-    left: 22vw;
-    right: 3vw;
-    bottom: clamp(18px, 3.8svh, 36px);
-    transform: none;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 36svh;
+    z-index: 25;
+    pointer-events: none;
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.14) 32%,
+      rgba(0, 0, 0, 0.58) 72%,
+      rgba(0, 0, 0, 0.82) 100%
+    );
+  }
+
+  /* BOTTOM INFORMATION DIRECTLY OVER BLAZER */
+  .hero-meta-layer {
+    position: absolute;
+    inset: 0;
     z-index: 30;
     display: flex;
-    justify-content: center;
-    pointer-events: none;
-  }
-
-  .hero-surname__scroll-wrapper,
-  .hero-surname__parallax-wrapper,
-  .hero-surname__entrance-wrapper {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-  }
-
-  .hero-surname__text {
-    font-family: var(--font-sans);
-    font-size: clamp(14.5px, 4.5vw, 22px);
-    font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: 0.19em;
-    padding-left: 0.19em;
-    color: var(--white);
-    text-transform: uppercase;
-    white-space: nowrap;
-    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.28);
-  }
-
-  /* Clean off-white information area below portrait */
-  .hero-meta-layer {
-    position: relative;
-    inset: auto;
-    z-index: 35;
-    display: flex;
     flex-direction: column;
-    gap: 16px;
-    padding: 20px 20px calc(env(safe-area-inset-bottom, 0px) + 20px);
-    background-color: var(--background);
+    justify-content: flex-end;
+    gap: clamp(10px, 1.8svh, 18px);
+    padding: 0 5vw calc(env(safe-area-inset-bottom, 0px) + clamp(16px, 2.6svh, 26px));
+    background-color: transparent;
+    pointer-events: none;
   }
 
   .hero-info-block,
@@ -247,40 +279,42 @@
     left: auto;
     right: auto;
     bottom: auto;
+    z-index: 35;
     max-width: none;
     width: 100%;
+    pointer-events: auto;
   }
 
   .hero-info__designation {
     margin: 0 0 4px;
-    font-size: clamp(23px, 6.4vw, 28px);
+    font-family: var(--font-sans);
+    font-size: clamp(22px, 6.5vw, 30px);
     font-weight: 700;
-    line-height: 1.14;
+    line-height: 1.12;
     letter-spacing: -0.025em;
-    color: var(--foreground);
+    color: var(--white);
   }
 
   .hero-info__institution {
     margin: 0;
-    font-size: clamp(14.5px, 4vw, 17px);
+    font-family: var(--font-sans);
+    font-size: clamp(14px, 3.85vw, 17px);
     font-weight: 400;
-    line-height: 1.35;
-    color: var(--secondary-text);
+    line-height: 1.32;
+    color: rgba(255, 255, 255, 0.92);
   }
 
   .hero-links__entrance-wrapper {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     width: 100%;
-    gap: 12px;
   }
 
   .hero-links__nav {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: clamp(18px, 6vw, 28px);
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
   }
 
   .hero-line-mask--link {
@@ -291,61 +325,33 @@
     min-height: 44px;
     display: inline-flex;
     align-items: center;
-    font-size: clamp(16.5px, 4.4vw, 19px);
-    font-weight: 500;
-    color: var(--foreground);
-  }
-
-  .hero-links__desktop-label {
-    display: none;
-  }
-
-  .hero-links__mobile-label {
-    display: inline;
-  }
-
-  /* Long thin black downward SVG arrow on the right */
-  .hero-mobile-down-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 44px;
-    min-height: 44px;
-    margin-right: -10px;
-    padding: 0;
-    background: transparent;
-    border: 0;
-    color: var(--foreground);
-    cursor: pointer;
-    flex-shrink: 0;
-  }
-
-  .hero-mobile-down-svg {
-    width: 22px;
-    height: 30px;
-    display: block;
+    font-family: var(--font-sans);
+    font-size: clamp(18px, 4.9vw, 21px);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--white);
   }
 }
 
 /* Very small phones (320×568, 360×640) */
 @media (max-width: 360px) {
-  .hero-stage {
-    height: clamp(330px, 64svh, 460px);
-    min-height: 330px;
+  .hero-heading-layer {
+    top: calc(env(safe-area-inset-top, 0px) + 9.5svh);
   }
 
   .hero-portrait__image {
-    height: min(62svh, 112vw);
-    transform: translateX(14vw);
+    height: clamp(350px, 67svh, 460px);
   }
 
-  .hero-surname__text {
-    font-size: clamp(13px, 4.1vw, 16px);
-    letter-spacing: 0.14em;
+  .hero-info__designation {
+    font-size: clamp(20px, 6.2vw, 24px);
   }
 
-  .hero-meta-layer {
-    padding: 16px 16px calc(env(safe-area-inset-bottom, 0px) + 16px);
-    gap: 12px;
+  .hero-info__institution {
+    font-size: clamp(13px, 3.8vw, 15px);
+  }
+
+  .hero-links__item {
+    font-size: clamp(16px, 4.8vw, 18px);
   }
 }

@@ -1,6 +1,7 @@
 import type { RefObject } from 'react'
 import { HERO_QUICK_LINKS } from '../../data/navigation'
 import { PROFESSOR } from '../../data/professor'
+import { useMediaQuery } from '../../hooks/useMediaQuery'
 import { TextLink } from '../../components/common/TextLink'
 
 interface HeroInformationProps {
@@ -10,8 +11,16 @@ interface HeroInformationProps {
 }
 
 export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformationProps) {
+  const isMobile = useMediaQuery('(max-width: 767px)')
+  const institutionText = isMobile
+    ? PROFESSOR.institution.replace(/\.$/, '')
+    : PROFESSOR.institution
+
   return (
     <div className="hero-meta-layer">
+      {/* Mobile-only subtle dark photographic scrim over lower blazer for white text readability */}
+      <div className="hero-mobile-scrim" aria-hidden="true" />
+
       <div className="hero-info-block" data-hero-information>
         <div className="hero-info__scroll-wrapper" data-scroll-layer="information">
           <div ref={infoRef} className="hero-info__entrance-wrapper">
@@ -22,7 +31,7 @@ export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformati
             </span>
             <span className="hero-line-mask">
               <p className="hero-info__institution" data-hero-info-line>
-                {PROFESSOR.institution}
+                {institutionText}
               </p>
             </span>
           </div>
@@ -37,7 +46,7 @@ export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformati
                 <span key={item.id} className="hero-line-mask hero-line-mask--link">
                   <span className="hero-link-reveal" data-hero-link-item>
                     <TextLink
-                      label={item.label}
+                      label={isMobile && item.id === 'explore-research' ? 'Research' : item.label}
                       href={item.href}
                       available={item.available}
                       showArrow
@@ -48,39 +57,6 @@ export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformati
                 </span>
               ))}
             </nav>
-
-            <button
-              type="button"
-              className="hero-mobile-down-btn"
-              data-hero-down-arrow
-              aria-label="Scroll to About section"
-              onClick={() => onNavigate?.('#about')}
-            >
-              <svg
-                className="hero-mobile-down-svg"
-                viewBox="0 0 22 30"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <line
-                  x1="11"
-                  y1="2"
-                  x2="11"
-                  y2="26"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="square"
-                />
-                <polyline
-                  points="4,19 11,26 18,19"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="square"
-                  strokeLinejoin="miter"
-                />
-              </svg>
-            </button>
           </div>
         </div>
       </div>

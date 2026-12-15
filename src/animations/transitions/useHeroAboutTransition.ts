@@ -288,8 +288,10 @@ export function useHeroAboutTransition({
         if (heroSection && window.innerWidth < 768) {
           const heroInfoScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="information"]')
           const heroLinksScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="links"]')
-          const heroHeadingScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="heading"]')
-          const heroSurnameScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="surname"]')
+          const heroFirstLine = heroSection.querySelector<HTMLElement>('[data-hero-first-line]')
+          const heroSecondLine = heroSection.querySelector<HTMLElement>(
+            '[data-hero-mobile-surname-wrap] .hero-mobile-surname__text',
+          )
           const heroPortraitScroll = heroSection.querySelector<HTMLElement>('[data-scroll-layer="portrait"]')
 
           const heroOutTl = gsap.timeline({
@@ -302,21 +304,25 @@ export function useHeroAboutTransition({
             },
           })
 
+          // 0–20%: Bottom information and links retract
           const metaOut = [heroInfoScroll, heroLinksScroll].filter(Boolean) as HTMLElement[]
           if (metaOut.length > 0) {
-            heroOutTl.to(metaOut, { y: -24, opacity: 0, duration: 0.25, ease: 'none' }, 0)
+            heroOutTl.to(metaOut, { y: -22, opacity: 0, duration: 0.2, ease: 'none' }, 0)
           }
-          if (heroHeadingScroll) {
-            heroOutTl.to(heroHeadingScroll, { y: -64, opacity: 0.2, duration: 0.4, ease: 'none' }, 0.18)
+          // 15–45%: SHASHANKA moves upward through its clipping mask
+          if (heroFirstLine) {
+            heroOutTl.to(heroFirstLine, { yPercent: -105, duration: 0.3, ease: 'none' }, 0.15)
           }
-          if (heroSurnameScroll) {
-            heroOutTl.to(heroSurnameScroll, { y: -18, opacity: 0, duration: 0.28, ease: 'none' }, 0.18)
+          // 25–55%: RAJENDRACHARI follows with delayed upward motion
+          if (heroSecondLine) {
+            heroOutTl.to(heroSecondLine, { yPercent: -105, duration: 0.3, ease: 'none' }, 0.25)
           }
+          // 35–80%: Portrait smoothly scales down into About entrance
           if (heroPortraitScroll) {
             heroOutTl.to(
               heroPortraitScroll,
-              { scale: 0.9, y: -36, opacity: 0.15, duration: 0.55, ease: 'none' },
-              0.3,
+              { scale: 0.9, y: -36, opacity: 0.12, duration: 0.45, ease: 'none' },
+              0.35,
             )
           }
         }
