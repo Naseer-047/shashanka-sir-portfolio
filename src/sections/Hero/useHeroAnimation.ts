@@ -16,17 +16,9 @@ export interface HeroAnimationRefs {
 
 function shouldSkipIdentityReveal(): boolean {
   if (typeof window === 'undefined') return true
-  try {
-    if (sessionStorage.getItem(SESSION_KEY) === '1') return true
-  } catch {
-    // sessionStorage unavailable
-  }
   if (window.location.hash && window.location.hash !== '#top') return true
   if (/\/publications\/?$/.test(window.location.pathname)) return true
   if ((window.scrollY || 0) > 10) return true
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    return true
-  }
   const navEntries = performance.getEntriesByType?.('navigation') as
     | PerformanceNavigationTiming[]
     | undefined

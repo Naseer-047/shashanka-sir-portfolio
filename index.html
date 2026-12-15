@@ -48,14 +48,12 @@
     <script>
       (function () {
         try {
-          var seen = sessionStorage.getItem('sr_identity_reveal_seen') === '1';
           var hasHash = Boolean(window.location.hash && window.location.hash !== '#top');
           var isPubRoute = /\/publications\/?$/.test(window.location.pathname);
-          var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
           var navEntries = performance.getEntriesByType ? performance.getEntriesByType('navigation') : [];
           var isBackForward = navEntries[0] && navEntries[0].type === 'back_forward';
           var isScrolled = (window.scrollY || 0) > 10;
-          if (!seen && !hasHash && !isPubRoute && !reduced && !isBackForward && !isScrolled) {
+          if (!hasHash && !isPubRoute && !isBackForward && !isScrolled) {
             document.documentElement.dataset.identityReveal = 'pending';
             window.setTimeout(function () {
               if (document.documentElement.dataset.identityReveal === 'pending') {
