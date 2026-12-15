@@ -1,0 +1,3436 @@
+{
+  "updatedAt": "2026-12-15",
+  "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+  "importStats": {
+    "seedVerified": 5,
+    "seedFailed": [
+      {
+        "doi": "10.1016/j.powtec.2014.03.061",
+        "reason": "Author verification or metadata incomplete"
+      },
+      {
+        "doi": "10.1016/j.matchar.2014.11.030",
+        "reason": "Author verification or metadata incomplete"
+      }
+    ],
+    "crossrefAdded": 132,
+    "duplicatesSkipped": 50,
+    "totalVerified": 137
+  },
+  "publications": [
+    {
+      "id": "10.5599/jese.3157",
+      "title": "Poly(asparagine)-modified duplex stainless steel composite carbon paste electrode for selective electrochemical detection of dopamine",
+      "shortTitle": "Electrochemical Detection of Dopamine",
+      "authors": [
+        "S. Rajendrachari",
+        "H. Nagarajappa",
+        "V. Donnakatte Neelalochana",
+        "R. Gattavadipura Shivaraju",
+        "E. Demir",
+        "S. Antherjanam",
+        "K. Erden Karaoglanli"
+      ],
+      "year": 2026,
+      "journal": "Journal of Electrochemical Science and Engineering",
+      "volume": "16",
+      "issue": null,
+      "pages": null,
+      "doi": "10.5599/jese.3157",
+      "publisherUrl": "https://doi.org/10.5599/jese.3157",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 8,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "Dopamine (DA) is a vital neurotransmitter used in clinical diagnostics and neurochemical studies. In this article, a robust, accurate, and highly sensitive method for determining DA using a duplex stainless steel (DSS)-modified carbon paste electrode (MCPE) and cyclic voltammetry is reported. To improve the sensitivity of the DSS-MCPE, the electrode was polymerized via 10 potential cycles using asparagine, a non-essential amino acid, thereby forming poly(asparagine) on the electrode surface. This polymerized electrode surface acts as a selective barrier to DA and enables the DSS-MCPE to detect DA accurately, even in the presence of interfering molecules such as ascorbic and uric acids, which have overlapping oxidation potentials. Compared with the bare carbon paste electrode (BCPE) and DSS-MCPE, poly(asp)-DSS-MCPE exhibits excellent electrochemical behaviour, a higher oxidation peak current, and improved electron transfer kinetics. The effects of variations in scan rate, pH, and DA concentration on the electrocatalytic behaviour of poly(asp)-DSS-MCPE were investigated. Also, the electrode active surface area was calculated, and the limit of detection, limit of quantification, and number of electrons and protons involved in electro­chemical reactions were determined. The ease of fabrication, cost-effectiveness, and robust performance of poly(asp)-DSS-MCPE make it a promising electrocatalyst for detecting DA and other bioactive molecules, without interference from interfering molecules.",
+      "researchDomains": [
+        "powder-metallurgy",
+        "electrochemical-sensors",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.bioelechem.2025.109161",
+      "title": "Exploration and advances in enzymatic electrochemical biosensors for in vivo detection of brain glutamate",
+      "shortTitle": "Electrochemical Biosensors for Brain Glutamate",
+      "authors": [
+        "R. Divya Mohan",
+        "S. Rajendrachari",
+        "H. de Araujo Silva Neto",
+        "A. Santhy",
+        "R. Rejithamol"
+      ],
+      "year": 2026,
+      "journal": "Bioelectrochemistry",
+      "volume": "168",
+      "issue": null,
+      "pages": "109161",
+      "doi": "10.1016/j.bioelechem.2025.109161",
+      "publisherUrl": "https://doi.org/10.1016/j.bioelechem.2025.109161",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 5,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1149/1945-7111/ae4c07",
+      "title": "Recent Overview on Electrochemical Analysis of Toxic Organic Dyes Using Advanced High-Entropy Alloys and Carbon-Based Composite Materials",
+      "shortTitle": "Recent Overview on Electrochemical Analysis of Toxic Organic",
+      "authors": [
+        "S. Rajendrachari",
+        "P. J",
+        "V. R",
+        "R. Shrinivas Mahale",
+        "S. A",
+        "H. Nagarajappa"
+      ],
+      "year": 2026,
+      "journal": "Journal of The Electrochemical Society",
+      "volume": "173",
+      "issue": "5",
+      "pages": "057503",
+      "doi": "10.1149/1945-7111/ae4c07",
+      "publisherUrl": "https://doi.org/10.1149/1945-7111/ae4c07",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 4,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "Toxic organic dyes pose a significant ecological risk when released into the environment. Monitoring the concentration of these dyes in wastewater is crucial for preventing pollution and protecting the environment. One of the best electrochemical methods for identifying organic dyes is cyclic voltammetry (CV). Metal oxides, metal nanoparticles, nanocarbon materials, surfactants, and polymer-modified carbon paste electrodes (MCPE) have been reported to detect various organic dyes; nevertheless, their capacity to do so is limited by the specific redox potentials. Nowadays, various alloys are extensively used to determine different organic dyes, and among them, high entropy alloys (HEAs) stand out as the best modifiers. This is because HEAs are composed of at least five different elements, each of which has a unique redox potential; they have large and distinctive redox potentials. Thus, the use of HEA modified carbon paste electrodes (HEA-MCPE) is more advantageous than other MCPEs. The porosity and the surface area of the HEAs are further improved by the mechanical alloying process. The prepared electrode has shown significant electrocatalytic properties, and therefore, in the present article, we have discussed the benefits, challenges, and applications of HEA-MCPEs for the electrochemical detection of organic dyes.",
+      "researchDomains": [
+        "high-entropy-alloys",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1149/1945-7111/ae514d",
+      "title": "Electrochemical Detection of Methylene Blue Using Ore-Extracted Nb 2 O 5 Nanoparticles Modified Carbon Paste Electrode",
+      "shortTitle": "Electrochemical Detection of Methylene Blue Using",
+      "authors": [
+        "S. Rajendrachari",
+        "H. Arslanoglu",
+        "L. Mao",
+        "A. Yaras"
+      ],
+      "year": 2026,
+      "journal": "Journal of The Electrochemical Society",
+      "volume": "173",
+      "issue": "6",
+      "pages": "067502",
+      "doi": "10.1149/1945-7111/ae514d",
+      "publisherUrl": "https://doi.org/10.1149/1945-7111/ae514d",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "This study is about the easy and efficient determination of methylene blue (MB), a toxic and carcinogenic cationic dye in wastewater, with Nb 2 O 5 modified carbon paste electrode (NMCPE) using cyclic voltammetry. Firstly, high purity Nb 2 O 5 particles were extracted from the raw ore after a number of procedures. NMCPE was fabricated in phosphate buffer solution (PBS) of pH 6.8 for MB analysis. A maximum current response of 50 μA was recorded during the electro-oxidation of MB using 8 mg NMCPE. The effects of scan rate, pH, and MB concentration were investigated on the anodic current response using cyclic voltammetry. The calculated active surface area for bare and NMCPE is found to be 0.04768 and 0.3311 cm 2 respectively. The limit of detection (LOD) and limit of quantification (LOQ) of the NMCPE were determined to be 0.093 μM and 0.311 μM respectively. The effect of potential interfering species was evaluated like metal ions, dyes, and bioactive molecules and found that, these interferents do not affect the Ipa of MB and the percentage deviation of MB’s Ipa is ±5%. This confirms that, the fabricated NMCPE depicted an extra ordinary selectivity and stability at the same time. This study reports, for the first time, the use of ore-extracted Nb 2 O 5 nanoparticles as a carbon paste electrode modifier for methylene blue detection, offering a cost-effective and sustainable approach.",
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s11244-026-02328-8",
+      "title": "Recent Developments in Brain Dopamine Detection Using Nanomaterial-Modified Carbon Paste Electrodes",
+      "shortTitle": "Recent Developments in Brain Dopamine Detection Using",
+      "authors": [
+        "S. Rajendrachari",
+        "R. Boddula",
+        "V. Tambrallimath",
+        "V. D. Neelalochana",
+        "R. G. Shivaraju",
+        "H. Nagarajappa"
+      ],
+      "year": 2026,
+      "journal": "Topics in Catalysis",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.1007/s11244-026-02328-8",
+      "publisherUrl": "https://doi.org/10.1007/s11244-026-02328-8",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5599/jese.3677",
+      "title": "Synthesis and characterization of arecanut palm leaf sheath-derived porous carbon for supercapacitor applications: a comparative study of electrolytes",
+      "shortTitle": "Porous Carbon from Arecanut Leaf Sheaths for Supercapacitors",
+      "authors": [
+        "S. Meenakshy",
+        "L. K. Suresh",
+        "V. V. Palem",
+        "S. Rajendrachari",
+        "S. Appukuttan",
+        "S. Antherjanam"
+      ],
+      "year": 2026,
+      "journal": "Journal of Electrochemical Science and Engineering",
+      "volume": "16",
+      "issue": null,
+      "pages": null,
+      "doi": "10.5599/jese.3677",
+      "publisherUrl": "https://doi.org/10.5599/jese.3677",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "The rising demand for energy has accelerated the need for sustainable, clean, renewable energy sources. Research is underway to develop novel, environmentally friendly, low-cost materials for energy storage applications. Herein, we present the transformation of arecanut palm (Areca catechu) leaf sheath biomass into porous carbon via activation and carbonization and develop a novel electrode material for a supercapacitor. The electrode delivers a specific capacitance of 382.69 F g-1 at a current density of 1 A g-1, with an active mass of 3 mg in 1 M KOH electrolyte. This study presents a sustainable approach for converting agricultural biomass waste into value-added electrode materials for supercapacitor applications.",
+      "researchDomains": [
+        "high-entropy-alloys",
+        "energy-storage"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s11244-026-02370-6",
+      "title": "Bio-Derived Mesoporous Carbon Nanospheres (MCNs) for Enhanced Dopamine Sensing, Dye Degradation and Anticancer Applications",
+      "shortTitle": "Bio-Derived Mesoporous Carbon Nanospheres (MCNs) for Enhanced",
+      "authors": [
+        "Manjunatha",
+        "M. R. R",
+        "R. T. N",
+        "H. S",
+        "S. R. Kiran Kumar",
+        "K. Y. Kumar",
+        "B. K. Jayanna",
+        "S. Rajendrachari"
+      ],
+      "year": 2026,
+      "journal": "Topics in Catalysis",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.1007/s11244-026-02370-6",
+      "publisherUrl": "https://doi.org/10.1007/s11244-026-02370-6",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors",
+        "energy-storage"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.1015298",
+      "title": "Mechanically Alloyed Next-Generation High-Entropy Alloys",
+      "shortTitle": "Mechanically Alloyed Next-Generation High-Entropy Alloys",
+      "authors": [
+        "G. Kanaginahal",
+        "S. Rajendrachari",
+        "K. Shahpurkar",
+        "P. Kakkamari"
+      ],
+      "year": 2026,
+      "journal": "Advanced Heat Exchanger Technologies [Working Title]",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1015298",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1015298",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "Next-generation high-entropy alloys (HEAs) that are mechanically alloyed are a revolutionary class of cutting-edge materials designed to satisfy the exacting specifications of contemporary structural and functional applications. HEAs have several principal elements in nearly equal quantities, which promote high configurational entropy and stabilize simple solid solution phases, in contrast to traditional alloys that are based on a single principal element. HEAs can be fabricated by liquid-state processing, solid-state processing, thin-film deposition, etc.; these methods have provided precise HEAs for various applications. These complex alloys can be created by repeatedly cold welding, fracturing, and rewelding elemental powders using mechanical alloying (MA), a high-energy solid-state powder processing method. Improved elemental mixing, longer solid solubility, nanocrystalline grain refinement, and the creation of metastable or amorphous phases that are not possible with traditional casting methods are all made possible by this method. Mechanical strength, hardness, wear resistance, and thermal stability are all markedly enhanced by the finely tuned microstructures made possible by MA. Additionally, MA’s adaptability enables fine-grained composition control and microstructural customization for performance tailored to a given application. This book chapter focuses on the MA process and the applications of HEAs in detail.",
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.5772/intechopen.1017738",
+      "title": "Nanotechnology in Additive Manufacturing",
+      "shortTitle": "Nanotechnology in Additive Manufacturing",
+      "authors": [
+        "M. S. Pushya",
+        "M. N. Chandanaa",
+        "S. P. Yadav",
+        "S. Rajendrachari"
+      ],
+      "year": 2026,
+      "journal": "Advances in 3D Printing - Principles, Processes, and Applications [Working Title]",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1017738",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1017738",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "Combining nanotechnology with additive manufacturing has given rise to Nano 3D printing, a manufacturing method that allows the components to be built with better material properties and functionality than conventional 3D printing alone. One of its key strengths is the ability to produce parts with complex, fine-scale geometries that are otherwise difficult to achieve using standard fabrication techniques. When nanomaterials like carbon nanotubes, graphene, metal nanoparticles, and ceramic nanoparticles are added into the additive manufacturing process, the resulting components show noticeable improvements in mechanical strength, thermal stability, electrical conductivity, and wear resistance. These nanomaterials work either as reinforcing agents or functional additives, giving the printed parts properties that go beyond what regular 3D-printed materials can offer. Methods such as fused deposition modeling, stereolithography, inkjet printing, and direct ink writing have all been modified in various ways to handle these nanomaterials, allowing better control over how the material is deposited and structured at a very small scale. This combination of nanotechnology and additive manufacturing has widened what conventional 3D printing can do, making it useful for fields like aerospace, biomedical devices, electronics, and energy storage, where high-performance components are needed. That said, there are still practical issues to work through, including how well nanomaterials disperse within the printing material, difficulties in scaling up the process, cost concerns, and questions about long-term durability. As research continues to address these issues, Nano-3D printing is likely to become an increasingly important part of how advanced materials and devices are designed and manufactured going forward.",
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.5599/jese.3492",
+      "title": "A narrative review of machine learning integrated electrochemical sensors for smart environmental monitoring",
+      "shortTitle": "A narrative review of machine learning integrated",
+      "authors": [
+        "S. Rajendrachari",
+        "R. Boddula",
+        "H. Nagarajappa",
+        "E. Demir",
+        "A. Santhy",
+        "S. R. Kiran  Kumar"
+      ],
+      "year": 2026,
+      "journal": "Journal of Electrochemical Science and Engineering",
+      "volume": "16",
+      "issue": null,
+      "pages": null,
+      "doi": "10.5599/jese.3492",
+      "publisherUrl": "https://doi.org/10.5599/jese.3492",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "In the recent era, industrialization, urbanization, and unethical agricultural practices have caused environmental degradation and therefore, there is an utmost need for fast and efficient monitoring systems. The solution to the above is electrochemical sensors; these are one of the useful analytical tools used for environmental monitoring because of their high efficiency, sensitivity, less tedious, cost effective. However, these electrochemical sensors can experience signal noise, interference peaks from complex mixtures of analytes, and interpretation problems, especially with nonlinear electrochemical responses. In recent years, machine learning (ML) has become one of the most groundbreaking methods to improve the performance of electrochemical sensors by making it easy for complex signal processing, pattern recognition, and highly accurate modelling. Combining ML with electrochemical sensors enables advanced environmental monitoring with real-time analysis, simultaneous determination of multiple analytes, and improved selectivity and sensitivity. This review provides a detailed explanation of ML-based electrochemical sensors and their advantages and applications in environmental monitoring. This article also discusses the advantages of ML integration with nanomaterials and the Internet of Things for determining toxic dyes, pesticides, heavy metals, etc.",
+      "researchDomains": [
+        "electrochemical-sensors",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.1016366",
+      "title": "Introductory Chapter: Introduction to Advanced Nanocrystallines",
+      "shortTitle": "Introductory Chapter: Introduction to Advanced Nanocrystallines",
+      "authors": [
+        "S. Rajendrachari"
+      ],
+      "year": 2026,
+      "journal": "Nanotechnology and Nanomaterials",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1016366",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1016366",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.5772/intechopen.1013840",
+      "title": "Introductory Chapter: Introduction to Aluminum Alloys",
+      "shortTitle": "Introductory Chapter: Introduction to Aluminum Alloys",
+      "authors": [
+        "S. Rajendrachari"
+      ],
+      "year": 2026,
+      "journal": "Materials Science",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1013840",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1013840",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1007/s11665-026-13921-z",
+      "title": "Ternary Element Effects of Nb and V Additives on the Low-Temperature Wear Behavior of NiTi-Based Shape Memory Alloys",
+      "shortTitle": "Ternary Element Effects of Nb and V Additives on the",
+      "authors": [
+        "M. S. Gök",
+        "Y. Küçük",
+        "F. Khosravi",
+        "S. Rajendrachari",
+        "E. Altaş",
+        "K. M. Doleker",
+        "A. Erdoğan"
+      ],
+      "year": 2026,
+      "journal": "Journal of Materials Engineering and Performance",
+      "volume": "35",
+      "issue": "30",
+      "pages": "31364-31383",
+      "doi": "10.1007/s11665-026-13921-z",
+      "publisherUrl": "https://doi.org/10.1007/s11665-026-13921-z",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.1013382",
+      "title": "Corrosion Mechanisms and Protective Strategies in Aluminum Alloys",
+      "shortTitle": "Corrosion Mechanisms and Protective Strategies in Aluminum",
+      "authors": [
+        "A. Das",
+        "S. Rajendrachari"
+      ],
+      "year": 2026,
+      "journal": "Materials Science",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1013382",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1013382",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "While aluminum alloys are practically employed in aerospace, automotive, marine, and structural fields for their excellent strength-to-weight ratio and easy workability, corrosion generally occurs in them. Corrosion, particularly in these alloys, is caused by micro-galvanic interaction between local anodes and cathodes created by intermetallic particles and the surrounding matrix. This manifests in various forms of corrosion, such as pitting, intergranular corrosion, selective dissolution, trenching, exfoliation, and surface grain etch-out. The degradation progresses further in conjunction with alloy composition, thermomechanical history, the type of environment the alloy is exposed to, and grain energy linked with defect densities. Studies have primarily focused on understanding the electrochemical nature of corrosion and have indicated that the protective passive layer of aluminum oxide (AlO) is vital to resisting corrosion, although its efficacy can be undermined under harsh conditions like chloride-rich environments. Techniques to protect aluminum alloys include alloying modifications, surface treatments such as anodizing and conversion coatings, cathodic protection, and corrosion inhibitors. Still, there are issues regarding the balance of mechanical properties versus corrosion resistance, environmentally friendly protective coatings, and a detailed understanding of localized corrosion on the microscale. Therefore, multiscale modeling, advanced characterization procedures, and sustainable material solutions are underway to ensure aluminum alloy components exhibit enhanced durability and longer service life in harsh environments.",
+      "researchDomains": [
+        "corrosion-science"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1007/978-981-92-0252-2_18",
+      "title": "High-Entropy Oxides: Fundamentals, Functional Properties, and Emerging Applications",
+      "shortTitle": "High-Entropy Oxides: Fundamentals, Functional Properties, and",
+      "authors": [
+        "P. C. Sharath",
+        "V. Shamanth",
+        "H. R. Mahalingegowda",
+        "S. S. Naveen",
+        "R. Shashanka"
+      ],
+      "year": 2026,
+      "journal": "Engineering Materials",
+      "volume": null,
+      "issue": null,
+      "pages": "401-418",
+      "doi": "10.1007/978-981-92-0252-2_18",
+      "publisherUrl": "https://doi.org/10.1007/978-981-92-0252-2_18",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2139/ssrn.6863572",
+      "title": "Synthesis and Biological Evaluation of Benzoxazole-Linked Schiff Base Analogues: Spectroscopic Characterization and In Silico ADMET Analysis",
+      "shortTitle": "Synthesis and Biological Evaluation of Benzoxazole-Linked",
+      "authors": [
+        "R. Padidama",
+        "R. BODDULA",
+        "S. Rajendrachari",
+        "V. Singh",
+        "S. Madderla"
+      ],
+      "year": 2026,
+      "journal": "Peer-Reviewed Journal",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.2139/ssrn.6863572",
+      "publisherUrl": "https://doi.org/10.2139/ssrn.6863572",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "A novel series of twelve benzoxazole-linked imine (1.5a-l) analogues was synthesized via condensation of aromatic substituted aldehydes with various amine moieties and characterized using standard spectroscopic techniques. The biological effects of the synthesized products were examined through anticancer, antibacterial, and molecular docking investigations. In vitro anticancer activity against MCF-7 and PC-3 cell lines using MTT assay, identified compounds 1.5e, 1.5k, 1.5b, and 1.5h as most the potent candidates, exhibiting lowest cell viability at 100 µM. Antibacterial studies performed against B. subtilis, S. aureus, E. coli, and P. aeruginosa using the agar well diffusion method revealed notable activity for 1.5b and 1.5h. Molecular docking against the A3 adenosine receptor (A3AR) confirmed strong binding interactions for 1.5a, 1.5c, 1.5h, and 1.5k, comparable to those of standard ligands. ADMET studies indicated favorable drug-likeness and pharmacokinetic activity for 1.5d and promising metabolic safety activity for 1.5f. Findings support further development of benzoxazole-based drug candidates.",
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/978-981-92-0252-2_2",
+      "title": "Advancement of High Entropy Alloys from Few Decades",
+      "shortTitle": "Advancement of High Entropy Alloys from Few Decades",
+      "authors": [
+        "R. S. Mahale",
+        "R. S. Mahajan",
+        "A. M. Badadhe",
+        "R. S. Rai",
+        "S. Rajendrachari",
+        "S. S. Vyavahare",
+        "A. G. Kamble"
+      ],
+      "year": 2026,
+      "journal": "Engineering Materials",
+      "volume": null,
+      "issue": null,
+      "pages": "13-33",
+      "doi": "10.1007/978-981-92-0252-2_2",
+      "publisherUrl": "https://doi.org/10.1007/978-981-92-0252-2_2",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1007/978-981-92-0252-2_16",
+      "title": "The Future Aspects of High-Entropy Alloys",
+      "shortTitle": "The Future Aspects of High-Entropy Alloys",
+      "authors": [
+        "K. S. Anu",
+        "S. Rajendrachari"
+      ],
+      "year": 2026,
+      "journal": "Engineering Materials",
+      "volume": null,
+      "issue": null,
+      "pages": "341-363",
+      "doi": "10.1007/978-981-92-0252-2_16",
+      "publisherUrl": "https://doi.org/10.1007/978-981-92-0252-2_16",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.5772/intechopen.1014391",
+      "title": "Metallurgy for a Sustainable Future",
+      "shortTitle": "Metallurgy for a Sustainable Future",
+      "authors": [
+        "R. Shashanka"
+      ],
+      "year": 2026,
+      "journal": "IntechOpen eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1014391",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1014391",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.1012149",
+      "title": "Advanced Nanocrystallines - From Design to Devices",
+      "shortTitle": "Advanced Nanocrystallines - From Design to Devices",
+      "authors": [
+        "R. Shashanka"
+      ],
+      "year": 2026,
+      "journal": "Nanotechnology and Nanomaterials",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.1012149",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.1012149",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "aluminium-alloys",
+      "title": "Aluminium Alloys",
+      "shortTitle": "Aluminium Alloys",
+      "authors": [
+        "R. Shashanka",
+        "Adarsh Patil"
+      ],
+      "year": 2026,
+      "journal": "Directory of Open access Books (OAPEN Foundation)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "publisherUrl": "https://directory.doabooks.org/handle/20.500.12854/181153",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/acs.langmuir.5c04408",
+      "title": "Carbon-Based Electrochemical Sensors and Voltammetry for the Detection of Biologically Active Molecules: Fundamentals, Theoretical Aspects, and Emerging Perspectives",
+      "shortTitle": "Carbon-Based Electrochemical Sensors and Voltammetry for the",
+      "authors": [
+        "H. Nagarajappa",
+        "R. Gattavadipura Shivaraju",
+        "V. Donnakatte Neelalochana",
+        "B. G Mahadevappa",
+        "S. Rajendrachari",
+        "G. Honnu",
+        "T. H. Kim"
+      ],
+      "year": 2025,
+      "journal": "Langmuir",
+      "volume": "42",
+      "issue": "1",
+      "pages": "10-31",
+      "doi": "10.1021/acs.langmuir.5c04408",
+      "publisherUrl": "https://doi.org/10.1021/acs.langmuir.5c04408",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 34,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.inoche.2025.114360",
+      "title": "Electrochemical analysis of L-Tyrosine sensor using ball-milled duplex stainless steel alloy powder",
+      "shortTitle": "Electrochemical analysis of L-Tyrosine sensor using",
+      "authors": [
+        "R. Shashanka",
+        "Rayappa Shrinivas Mahale",
+        "Ramya Ramkumar",
+        "J. Puneetha",
+        "Gururaj Kudur Jayaprakash",
+        "Nagarajappa Hareesha"
+      ],
+      "year": 2025,
+      "journal": "Inorganic Chemistry Communications",
+      "volume": "177",
+      "issue": null,
+      "pages": "114360-114360",
+      "doi": "10.1016/j.inoche.2025.114360",
+      "publisherUrl": "https://doi.org/10.1016/j.inoche.2025.114360",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 17,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.3390/catal15030259",
+      "title": "Investigation of Electrocatalytic Applications of Various Advanced Nanostructured Alloys—An Overview",
+      "shortTitle": "Investigation of Electrocatalytic Applications of Various",
+      "authors": [
+        "R. Shashanka",
+        "Gireesha R. Chalageri",
+        "Rayappa Shrinivas Mahale",
+        "Emre Altaş",
+        "Yashwant Chapke",
+        "Vinayak M. Adimule"
+      ],
+      "year": 2025,
+      "journal": "Catalysts",
+      "volume": "15",
+      "issue": "3",
+      "pages": "259",
+      "doi": "10.3390/catal15030259",
+      "publisherUrl": "https://doi.org/10.3390/catal15030259",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 14,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Review Article"
+    },
+    {
+      "id": "10.1002/open.202400312",
+      "title": "Enlargement of the Surface Area of High‐Entropy Alloys with Acid Treatment as Positive Electrode for High Specific Capacitance Supercapacitors",
+      "shortTitle": "Enlargement of the Surface Area of High‐Entropy Alloys with",
+      "authors": [
+        "Mahir Gülen",
+        "Recep Taş",
+        "Hamza Dünya",
+        "R. Shashanka"
+      ],
+      "year": 2025,
+      "journal": "ChemistryOpen",
+      "volume": "14",
+      "issue": "5",
+      "pages": "e202400312-e202400312",
+      "doi": "10.1002/open.202400312",
+      "publisherUrl": "https://doi.org/10.1002/open.202400312",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 12,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors",
+        "energy-storage"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1201/9781003664093",
+      "title": "Handbook of High Entropy Alloys: Fundamentals to Applications",
+      "shortTitle": "Handbook of High Entropy Alloys: Fundamentals to Applications",
+      "authors": [
+        "R. Shashanka"
+      ],
+      "year": 2025,
+      "journal": "CRC Press eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.1201/9781003664093",
+      "publisherUrl": "https://doi.org/10.1201/9781003664093",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 5,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s11244-025-02189-7",
+      "title": "Efficient Removal of Crystal Violet Dye Using Visible-Light-Active Mixed Phase Titanium Dioxide Nanoparticles: Synthesis, Degradation Kinetics, and Reusability Assessment",
+      "shortTitle": "Efficient Removal of Crystal Violet Dye Using",
+      "authors": [
+        "J. Puneetha",
+        "Nagaraju Kottam",
+        "R. Shashanka",
+        "S. Swarna",
+        "Sagar Jalahalli Shivaram",
+        "Malinee Sriariyanun"
+      ],
+      "year": 2025,
+      "journal": "Topics in Catalysis",
+      "volume": "69",
+      "issue": "8-11",
+      "pages": "1452-1476",
+      "doi": "10.1007/s11244-025-02189-7",
+      "publisherUrl": "https://doi.org/10.1007/s11244-025-02189-7",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s13632-025-01169-3",
+      "title": "Evaluation of the Microstructural, Mechanical, and Corrosion Behavior of BN-, B4C-, and FeB-added Distaloy AE Composites Produced by High-Energy Ball Milling and Hot-Pressing",
+      "shortTitle": "Evaluation of the Microstructural, Mechanical, and Corrosion",
+      "authors": [
+        "İlker Emin Dağ",
+        "Barış Avar",
+        "Mrutyunjay Panigrahi",
+        "Alaaddin Gündeş",
+        "Tuncay Şimşek",
+        "R. Shashanka"
+      ],
+      "year": 2025,
+      "journal": "Metallography Microstructure and Analysis",
+      "volume": "14",
+      "issue": "1",
+      "pages": "210-228",
+      "doi": "10.1007/s13632-025-01169-3",
+      "publisherUrl": "https://doi.org/10.1007/s13632-025-01169-3",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "corrosion-science",
+        "mechanical-alloying",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1039/9781837675289-00241",
+      "title": "Recent Advances in Nanomaterial-based Electrochemical Sensors for Pharmaceutical and Biomedical Diagnosis",
+      "shortTitle": "Recent Advances in Nanomaterial-based Electrochemical Sensors",
+      "authors": [
+        "Akshatha R. Salian",
+        "Deepti S. Nayak",
+        "Nikhila Pai",
+        "R. Shashanka"
+      ],
+      "year": 2025,
+      "journal": "Royal Society of Chemistry eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "241-279",
+      "doi": "10.1039/9781837675289-00241",
+      "publisherUrl": "https://doi.org/10.1039/9781837675289-00241",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1201/9781003664093-18",
+      "title": "Other Advanced Applications and the Future of High Entropy Alloys",
+      "shortTitle": "Other Advanced Applications and the Future of High Entropy",
+      "authors": [
+        "Ballupete Nagaraju Sharath",
+        "Raghavendra Rao",
+        "M Hareesha",
+        "M Rajesh",
+        "R. Shashanka"
+      ],
+      "year": 2025,
+      "journal": "CRC Press eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "421-434",
+      "doi": "10.1201/9781003664093-18",
+      "publisherUrl": "https://doi.org/10.1201/9781003664093-18",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1201/9781003512639",
+      "title": "Fabrication and Advanced Applications of Nanomaterial-Based Electrochemical Sensors",
+      "shortTitle": "Fabrication and Advanced Applications of Nanomaterial-Based",
+      "authors": [
+        "R. Shashanka",
+        "Vinayak M. Adimule"
+      ],
+      "year": 2025,
+      "journal": "CRC Press eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.1201/9781003512639",
+      "publisherUrl": "https://doi.org/10.1201/9781003512639",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/b978-0-323-95126-5.00021-4",
+      "title": "Synthesis of carbon nanomaterials from leaves and other plant sources",
+      "shortTitle": "Synthesis of carbon nanomaterials from leaves and other plant",
+      "authors": [
+        "Gangadhar M. Kanaginahal",
+        "Rayappa Shrinivas Mahale",
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Nidhi Manhas"
+      ],
+      "year": 2025,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "101-124",
+      "doi": "10.1016/b978-0-323-95126-5.00021-4",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-323-95126-5.00021-4",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1201/9781003664093-17",
+      "title": "Applications of High Entropy Alloys as Catalysts and as Coating Materials",
+      "shortTitle": "Applications of High Entropy Alloys as Catalysts and as",
+      "authors": [
+        "R. Raghavendra Rao",
+        "Ballupete Nagaraju Sharath",
+        "R. Shashanka",
+        "Pradeep Shivanna"
+      ],
+      "year": 2025,
+      "journal": "CRC Press eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "409-420",
+      "doi": "10.1201/9781003664093-17",
+      "publisherUrl": "https://doi.org/10.1201/9781003664093-17",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1201/9781003512639-5",
+      "title": "Advanced Electrochemical Sensing Devices For Analysis of Pesticides, Insecticides, and Other Toxins in Food Products",
+      "shortTitle": "Advanced Electrochemical Sensing Devices For Analysis of",
+      "authors": [
+        "Nikhila Pai",
+        "R. Shashanka",
+        "Akshatha R Salian"
+      ],
+      "year": 2025,
+      "journal": "CRC Press eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "111-147",
+      "doi": "10.1201/9781003512639-5",
+      "publisherUrl": "https://doi.org/10.1201/9781003512639-5",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.3390/electrochem6020019",
+      "title": "Electrochemical Detection of Caffeic Acid on Diethyl 3,4-Dihydroxythiophene-2,5-Dicarboxylate-Modified Carbon Paste Electrode: Insights from Computational Analysis",
+      "shortTitle": "Electrochemical Detection of Caffeic Acid on Diethyl",
+      "authors": [
+        "Surya Chethana Suresh",
+        "Gururaj Kudur Jayaprakash",
+        "Sunitha Mughalihalli Shivashankar",
+        "R. Shashanka",
+        "Bhavana Rikhari"
+      ],
+      "year": 2025,
+      "journal": "Electrochem",
+      "volume": "6",
+      "issue": "2",
+      "pages": "19",
+      "doi": "10.3390/electrochem6020019",
+      "publisherUrl": "https://doi.org/10.3390/electrochem6020019",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.surfcoat.2024.131101",
+      "title": "Comprehensive analysis of mechanical properties, wear, and corrosion behavior of AA7075-T6 alloy subjected to cryogenic treatment for aviation and defense applications",
+      "shortTitle": "Comprehensive analysis of mechanical properties, wear, and",
+      "authors": [
+        "Emre Altaş",
+        "Serkan Batı",
+        "R. Shashanka",
+        "Ömer Erkan",
+        "İlker Emin Dağ",
+        "Barış Avar"
+      ],
+      "year": 2024,
+      "journal": "Surface and Coatings Technology",
+      "volume": "490",
+      "issue": null,
+      "pages": "131101-131101",
+      "doi": "10.1016/j.surfcoat.2024.131101",
+      "publisherUrl": "https://doi.org/10.1016/j.surfcoat.2024.131101",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 79,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "corrosion-science",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.inoche.2024.112826",
+      "title": "Electrochemical determination of dopamine by poly (methyl orange) shape memory alloy modified carbon paste electrode",
+      "shortTitle": "Electrochemical determination of dopamine by poly (methyl",
+      "authors": [
+        "R. Shashanka",
+        "Emre Altaş",
+        "Azmi Erdoğan",
+        "Yılmaz Küçük",
+        "Mustafa Sabri Gök",
+        "Farshıd Khosravı Malekı"
+      ],
+      "year": 2024,
+      "journal": "Inorganic Chemistry Communications",
+      "volume": "167",
+      "issue": null,
+      "pages": "112826-112826",
+      "doi": "10.1016/j.inoche.2024.112826",
+      "publisherUrl": "https://doi.org/10.1016/j.inoche.2024.112826",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 32,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/acsomega.3c09163",
+      "title": "Fabrication of Mechanically Alloyed Super Duplex Stainless Steel Powder-Modified Carbon Paste Electrode for the Determination of Methylene Blue by the Cyclic Voltammetry Technique",
+      "shortTitle": "Fabrication of Mechanically Alloyed Super Duplex Stainless",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "R. Vinaykumar",
+        "Shamanth Vasanth",
+        "P.C. Sharath",
+        "R. Shashanka",
+        "Vutukuru Mahesh"
+      ],
+      "year": 2024,
+      "journal": "ACS Omega",
+      "volume": "9",
+      "issue": "9",
+      "pages": "10660-10670",
+      "doi": "10.1021/acsomega.3c09163",
+      "publisherUrl": "https://doi.org/10.1021/acsomega.3c09163",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 29,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.inoche.2024.112428",
+      "title": "Fabrication of mechanically alloyed high entropy alloys (20-Fe-20Cr-20Ni-20Mn-20Ti) modified carbon paste electrode sensor for the cyclic voltammetric determination of methyl orange",
+      "shortTitle": "Fabrication of mechanically alloyed high entropy alloys",
+      "authors": [
+        "R. Shashanka",
+        "Rayappa Shrinivas Mahale",
+        "Vinayak M. Adimule",
+        "Mahir Gülen",
+        "Vutukuru Mahesh",
+        "Nagaraj Basavegowda"
+      ],
+      "year": 2024,
+      "journal": "Inorganic Chemistry Communications",
+      "volume": "164",
+      "issue": null,
+      "pages": "112428-112428",
+      "doi": "10.1016/j.inoche.2024.112428",
+      "publisherUrl": "https://doi.org/10.1016/j.inoche.2024.112428",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 26,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/acsomega.3c10048",
+      "title": "Quantum Chemical and Experimental Evaluation of a 4-Amino-Antipyrine Based Schiff Base as Corrosion Inhibitor for Steel Material",
+      "shortTitle": "Quantum Chemical and Experimental Evaluation of a",
+      "authors": [
+        "N Ashwini",
+        "Dileep Ramakrishna",
+        "P. V. Raja Shekar",
+        "R. Shashanka",
+        "Ranganatha Sudhakar"
+      ],
+      "year": 2024,
+      "journal": "ACS Omega",
+      "volume": "9",
+      "issue": "11",
+      "pages": "13262-13273",
+      "doi": "10.1021/acsomega.3c10048",
+      "publisherUrl": "https://doi.org/10.1021/acsomega.3c10048",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 20,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "corrosion-science"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/acsomega.4c02158",
+      "title": "Electrochemical Determination of Cyclobenzaprine Hydrochloride Muscle Relaxant Using Novel S-GCN/TiO2-Based Carbon Electrode",
+      "shortTitle": "Electrochemical Determination of Cyclobenzaprine",
+      "authors": [
+        "Yuvarajgouda N. Patil",
+        "Manjunath B. Megalamani",
+        "Santosh Nandi",
+        "Sharanappa T. Nandibewoor",
+        "Vinayak M. Adimule",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "ACS Omega",
+      "volume": "9",
+      "issue": "29",
+      "pages": "31657-31668",
+      "doi": "10.1021/acsomega.4c02158",
+      "publisherUrl": "https://doi.org/10.1021/acsomega.4c02158",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 19,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.microc.2024.112486",
+      "title": "Copper aerogel frameworks—Electrochemical detection of dopamine and catalytic reduction of 4-nitrophenol",
+      "shortTitle": "Copper aerogel frameworks—Electrochemical detection of",
+      "authors": [
+        "Ramya Ramkumar",
+        "Pitchaimani Veerakumar",
+        "R. Shashanka",
+        "Ganesh Dhakal",
+        "Jungwon Yun",
+        "Jae‐Jin Shim",
+        "Woo Kyoung Kim"
+      ],
+      "year": 2024,
+      "journal": "Microchemical Journal",
+      "volume": "208",
+      "issue": null,
+      "pages": "112486-112486",
+      "doi": "10.1016/j.microc.2024.112486",
+      "publisherUrl": "https://doi.org/10.1016/j.microc.2024.112486",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 18,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1088/2051-672x/ad880b",
+      "title": "Hot isostatic pressing of ball milled novel grade high entropy alloys at different sintering time and the investigation of their mechanical and corrosion resistance properties",
+      "shortTitle": "Hot isostatic pressing of ball milled novel grade high",
+      "authors": [
+        "R. Shashanka",
+        "Emre Altaş",
+        "Sachin S. Salunkhe",
+        "İlker Emin Dağ",
+        "Barış Avar",
+        "Debasis Chaira"
+      ],
+      "year": 2024,
+      "journal": "Surface Topography Metrology and Properties",
+      "volume": "12",
+      "issue": "4",
+      "pages": "045006-045006",
+      "doi": "10.1088/2051-672x/ad880b",
+      "publisherUrl": "https://doi.org/10.1088/2051-672x/ad880b",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 16,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "high-entropy-alloys",
+        "corrosion-science",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1088/2053-1591/ad1bff",
+      "title": "Evaluation of the role of ionic liquid as a modifier for carbon paste electrodes in the detection of anthracyclines and purine-pyrimidine-based anticancer agents",
+      "shortTitle": "Evaluation of the role of ionic liquid as a modifier for",
+      "authors": [
+        "Isha Soni",
+        "Amisha Kumari",
+        "Gururaj Kudur Jayaprakash",
+        "Praveen Naik",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "Materials Research Express",
+      "volume": "11",
+      "issue": "1",
+      "pages": "012005-012005",
+      "doi": "10.1088/2053-1591/ad1bff",
+      "publisherUrl": "https://doi.org/10.1088/2053-1591/ad1bff",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 16,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s11244-024-02020-9",
+      "title": "Cyclic Voltammetric Determination of Rhodamine B Dye Using a Gas-Atomized Duplex Stainless Steel Powder-Modified Carbon Paste Electrode",
+      "shortTitle": "Cyclic Voltammetric Determination of Rhodamine B Dye Using a",
+      "authors": [
+        "R. Shashanka",
+        "R. Vinaykumar",
+        "Ramesh H. Katti",
+        "B. G. Koujalagi",
+        "Gururaj Kudur Jayaprakash",
+        "Ramya Ramkumar"
+      ],
+      "year": 2024,
+      "journal": "Topics in Catalysis",
+      "volume": "69",
+      "issue": "1-3",
+      "pages": "307-318",
+      "doi": "10.1007/s11244-024-02020-9",
+      "publisherUrl": "https://doi.org/10.1007/s11244-024-02020-9",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 14,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.3390/jcs8010031",
+      "title": "The Behavior of Banyan (B)/Banana (Ba) Fibers Reinforced Hybrid Composites Influenced by Chemical Treatment on Tensile, Bending and Water Absorption Behavior: An Experimental and FEA Investigation",
+      "shortTitle": "The Behavior of Banyan (B)/Banana (Ba) Fibers Reinforced",
+      "authors": [
+        "C.G. Prabhakar",
+        "M Sreenivas Reddy",
+        "R. Shashanka",
+        "Rayappa Shrinivas Mahale",
+        "Vutukuru Mahesh",
+        "Anup Pandith"
+      ],
+      "year": 2024,
+      "journal": "Journal of Composites Science",
+      "volume": "8",
+      "issue": "1",
+      "pages": "31",
+      "doi": "10.3390/jcs8010031",
+      "publisherUrl": "https://doi.org/10.3390/jcs8010031",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 10,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s40033-023-00624-1",
+      "title": "Effect of Ball to Powder Ratios on the Phase Transformation of Austenite and Ferrite During Ball Milling of SAF-2507 Super Duplex Stainless Steel Powders",
+      "shortTitle": "Effect of Ball to Powder Ratios on the Phase Transformation",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Shamanth Vasanth",
+        "P.C. Sharath",
+        "R. Shashanka",
+        "Vijay Tambrallimath",
+        "Abhinandan Badari"
+      ],
+      "year": 2024,
+      "journal": "Journal of The Institution of Engineers (India) Series D",
+      "volume": "105",
+      "issue": "3",
+      "pages": "1875-1888",
+      "doi": "10.1007/s40033-023-00624-1",
+      "publisherUrl": "https://doi.org/10.1007/s40033-023-00624-1",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 7,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/b978-0-443-16151-3.00012-9",
+      "title": "Current and future applications of mechanically alloyed materials",
+      "shortTitle": "Current and future applications of mechanically alloyed",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Vasantha Kumar Shamanth",
+        "P.C. Sharath",
+        "Vaibhav Sanjay Raibole",
+        "Krishnamurthy Prahlad Goggi",
+        "Gangadhar M. Kanaginahal",
+        "Vivek G. Tiwary",
+        "R. Shashanka",
+        "Prashant P. Kakkamari"
+      ],
+      "year": 2024,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "307-364",
+      "doi": "10.1016/b978-0-443-16151-3.00012-9",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-443-16151-3.00012-9",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 7,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1002/slct.202401443",
+      "title": "Unveiling Optical Nonlinearity: Exploring Nickel‐Curcumin Complexes through Z‐Scan and Degenerate Four Wave Mixing Techniques",
+      "shortTitle": "Unveiling Optical Nonlinearity: Exploring Nickel‐Curcumin",
+      "authors": [
+        "S. Shakeel Nawaz",
+        "K.B. Manjunatha",
+        "S. Ranganatha",
+        "Subrahmanian Supriya",
+        "R. Shashanka",
+        "R. Dileep"
+      ],
+      "year": 2024,
+      "journal": "ChemistrySelect",
+      "volume": "9",
+      "issue": "27",
+      "pages": "e202401443",
+      "doi": "10.1002/slct.202401443",
+      "publisherUrl": "https://doi.org/10.1002/slct.202401443",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 6,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.31399/asm.tb.pmamfa.9781627084796",
+      "title": "Powder Metallurgy and Additive Manufacturing: Fundamentals and Advancements",
+      "shortTitle": "Powder Metallurgy and Additive Manufacturing: Fundamentals",
+      "authors": [
+        "R. Shashanka",
+        "Debasis Chaira"
+      ],
+      "year": 2024,
+      "journal": "ASM International eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.31399/asm.tb.pmamfa.9781627084796",
+      "publisherUrl": "https://doi.org/10.31399/asm.tb.pmamfa.9781627084796",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 4,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/b978-0-443-16151-3.00007-5",
+      "title": "Mechanical alloying: a catalyst for advancing tungsten heavy alloy fabrication",
+      "shortTitle": "Mechanical alloying: a catalyst for advancing tungsten heavy",
+      "authors": [
+        "P.C. Sharath",
+        "Nagaraj Patil",
+        "Rayappa Shrinivas Mahale",
+        "Shamanth",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "165-183",
+      "doi": "10.1016/b978-0-443-16151-3.00007-5",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-443-16151-3.00007-5",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.4018/978-1-6684-9385-4",
+      "title": "Advancements in Powder Metallurgy: Processing, Applications, and Properties",
+      "shortTitle": "Advancements in Powder Metallurgy: Processing, Applications",
+      "authors": [
+        "R. Shashanka",
+        "Rayappa Shrinivas Mahale"
+      ],
+      "year": 2024,
+      "journal": "Advances in chemical and materials engineering book series",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4018/978-1-6684-9385-4",
+      "publisherUrl": "https://doi.org/10.4018/978-1-6684-9385-4",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/b978-0-443-15334-1.00002-x",
+      "title": "Modern trends in carbon nanostructured material-based electrochemical biosensing systems",
+      "shortTitle": "Modern trends in carbon nanostructured material-based",
+      "authors": [
+        "J. Puneetha",
+        "Nagaraju Kottam",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "21-36",
+      "doi": "10.1016/b978-0-443-15334-1.00002-x",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-443-15334-1.00002-x",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1016/b978-0-323-95476-1.00011-3",
+      "title": "Metal oxide composite-based 1D nanomaterials and its gas-sensing characteristics",
+      "shortTitle": "Metal oxide composite-based 1D nanomaterials and its",
+      "authors": [
+        "P.C. Sharath",
+        "R. Shashanka",
+        "Vasantha Kumar Shamanth",
+        "Rayappa Shrinivas Mahale"
+      ],
+      "year": 2024,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "189-210",
+      "doi": "10.1016/b978-0-323-95476-1.00011-3",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-323-95476-1.00011-3",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors",
+        "smart-materials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1039/9781837671663-00001",
+      "title": "Biomaterials for Water Purification: Dyes, Heavy Metals, and Pharmaceuticals",
+      "shortTitle": "Biomaterials for Water Purification: Dyes, Heavy Metals, and",
+      "authors": [
+        "Vinayak M. Adimule",
+        "Nidhi Manhas",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "Royal Society of Chemistry eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "1-23",
+      "doi": "10.1039/9781837671663-00001",
+      "publisherUrl": "https://doi.org/10.1039/9781837671663-00001",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1063/5.0235825",
+      "title": "Review on 3D-printed powder metallurgy alloys with tailored corrosion resistance and surface properties for advanced technology applications",
+      "shortTitle": "Review on 3D-printed powder metallurgy alloys with tailored",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Adarsh Patil",
+        "Krishnamurthy Prahlad Goggi",
+        "Vaibhav Sanjay Raibole",
+        "Prashant P. Kakkamari",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "AIP conference proceedings",
+      "volume": "3231",
+      "issue": null,
+      "pages": "020009-020009",
+      "doi": "10.1063/5.0235825",
+      "publisherUrl": "https://doi.org/10.1063/5.0235825",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "corrosion-science"
+      ],
+      "publicationType": "Conference Paper"
+    },
+    {
+      "id": "10.31399/asm.tb.pmamfa.t59400141",
+      "title": "Comparing the Microstructure of Components Prepared by Various Powder Metallurgy and Casting Methods",
+      "shortTitle": "Comparing the Microstructure of Components Prepared by",
+      "authors": [
+        "Avinash Gore",
+        "R. Shashanka"
+      ],
+      "year": 2024,
+      "journal": "ASM International eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "141-161",
+      "doi": "10.31399/asm.tb.pmamfa.t59400141",
+      "publisherUrl": "https://doi.org/10.31399/asm.tb.pmamfa.t59400141",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.4018/978-1-6684-9385-4.ch004",
+      "title": "Mechanical Alloying of Aluminium Alloys",
+      "shortTitle": "Mechanical Alloying of Aluminium Alloys",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Krishnamurthy Prahlad Goggi",
+        "Shamanth Vasanth",
+        "Gangadhar M. Kanaginahal",
+        "Vaibhav Sanjay Raibole",
+        "P.C. Sharath",
+        "R. Shashanka",
+        "Prashant P. Kakkamari",
+        "Adarsh Patil"
+      ],
+      "year": 2024,
+      "journal": "Advances in chemical and materials engineering book series",
+      "volume": null,
+      "issue": null,
+      "pages": "89-126",
+      "doi": "10.4018/978-1-6684-9385-4.ch004",
+      "publisherUrl": "https://doi.org/10.4018/978-1-6684-9385-4.ch004",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "mechanical-alloying"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.4028/b-wjzcn2",
+      "title": "Engineering Chemistry Vol. 3",
+      "shortTitle": "Engineering Chemistry Vol. 3",
+      "authors": [
+        "Steven Y. Liang",
+        "Zongjin Li",
+        "Vinayak M. Adimule",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-wjzcn2",
+      "publisherUrl": "https://doi.org/10.4028/b-wjzcn2",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 227,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.inoche.2023.111010",
+      "title": "Electrocatalytic determination of methyl orange dye using mechanically alloyed novel metallic glass modified carbon paste electrode by cyclic voltammetry",
+      "shortTitle": "Electrocatalytic determination of methyl orange dye using",
+      "authors": [
+        "R. Shashanka",
+        "Nagaraj Basavegowda",
+        "R. Vinaykumar",
+        "Damanapeta Narsimhachary",
+        "Prathap Somu",
+        "Meng‐Jen Lee"
+      ],
+      "year": 2023,
+      "journal": "Inorganic Chemistry Communications",
+      "volume": "155",
+      "issue": null,
+      "pages": "111010-111010",
+      "doi": "10.1016/j.inoche.2023.111010",
+      "publisherUrl": "https://doi.org/10.1016/j.inoche.2023.111010",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 86,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/acsomega.3c06749",
+      "title": "Electrochemical Detection of Uric Acid Based on a Carbon Paste Electrode Modified with Ta2O5 Recovered from Ore by a Novel Method",
+      "shortTitle": "Electrochemical Detection of Uric Acid Based on a Carbon",
+      "authors": [
+        "R. Shashanka",
+        "Hasan Arslanoğlu",
+        "Ali Yaraş",
+        "Shailesh M. Golabhanvi"
+      ],
+      "year": 2023,
+      "journal": "ACS Omega",
+      "volume": "8",
+      "issue": "49",
+      "pages": "46946-46954",
+      "doi": "10.1021/acsomega.3c06749",
+      "publisherUrl": "https://doi.org/10.1021/acsomega.3c06749",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 64,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1088/2053-1591/acd3d7",
+      "title": "Electrochemical oxidation of methylene blue dye in wastewater using mechanically alloyed high entropy alloy modified carbon paste electrode using cyclic voltammetry",
+      "shortTitle": "Electrochemical oxidation of methylene blue dye in wastewater",
+      "authors": [
+        "R. Shashanka",
+        "Vinayak M. Adimule",
+        "Gururaj Kudur Jayaprakash",
+        "Anup Pandith"
+      ],
+      "year": 2023,
+      "journal": "Materials Research Express",
+      "volume": "10",
+      "issue": "5",
+      "pages": "054003-054003",
+      "doi": "10.1088/2053-1591/acd3d7",
+      "publisherUrl": "https://doi.org/10.1088/2053-1591/acd3d7",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 60,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/acsomega.3c06420",
+      "title": "TiO 2 -Decorated by Nano-γ-Fe 2 O 3 as a Catalyst for Efficient Photocatalytic Degradation of Orange G Dye under Eco-friendly White LED Irradiation",
+      "shortTitle": "TiO 2 -Decorated by Nano-γ-Fe 2 O 3 as a Catalyst for",
+      "authors": [
+        "Ahmed Halfadji",
+        "Abdelkader Chougui",
+        "Rania Djeradi",
+        "Fatima Zohra Ouabad",
+        "Hanane Aoudia",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "ACS Omega",
+      "volume": "8",
+      "issue": "42",
+      "pages": "39907-39916",
+      "doi": "10.1021/acsomega.3c06420",
+      "publisherUrl": "https://doi.org/10.1021/acsomega.3c06420",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 45,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.molstruc.2023.137318",
+      "title": "Effective investigation of electro-catalytic, photocatalytic, and antimicrobial properties of porous CuO nanoparticles green synthesized using leaves of Cupressocyparis leylandii",
+      "shortTitle": "Effective investigation of electro-catalytic, photocatalytic",
+      "authors": [
+        "Ahmed Halfadji",
+        "Mohamed Naous",
+        "R. Shashanka",
+        "Yusuf Ceylan",
+        "Kevser Betül Ceylan",
+        "P. V. Raja Shekar"
+      ],
+      "year": 2023,
+      "journal": "Journal of Molecular Structure",
+      "volume": "1301",
+      "issue": null,
+      "pages": "137318-137318",
+      "doi": "10.1016/j.molstruc.2023.137318",
+      "publisherUrl": "https://doi.org/10.1016/j.molstruc.2023.137318",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 43,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.inoche.2023.111686",
+      "title": "An ultrasonic-assisted Synthesis, Characterization, and application of Nano-Fe3O4/TiO2 as nano-catalyst for the removal of organic dye by Like-Photo-Fenton reactions",
+      "shortTitle": "An ultrasonic-assisted Synthesis, Characterization, and",
+      "authors": [
+        "Ahmed Halfadji",
+        "Mohamed Naous",
+        "Khaldia nadia Kharroubi",
+        "Fatima Belmehdi",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Inorganic Chemistry Communications",
+      "volume": "158",
+      "issue": null,
+      "pages": "111686-111686",
+      "doi": "10.1016/j.inoche.2023.111686",
+      "publisherUrl": "https://doi.org/10.1016/j.inoche.2023.111686",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 36,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s10854-023-09899-2",
+      "title": "Highly photoluminescence and wide band gap insulating metal hybrid nanoparticles array of samarium-doped SrO:CoO: synthesis, characterizations and sensor characteristics",
+      "shortTitle": "Highly photoluminescence and wide band gap insulating metal",
+      "authors": [
+        "Vinayak M. Adimule",
+        "Rangappa Sangappa Keri",
+        "R. Shashanka",
+        "Pravin S. Kendrekar",
+        "Chandrashekhar V. Kulkarni"
+      ],
+      "year": 2023,
+      "journal": "Journal of Materials Science Materials in Electronics",
+      "volume": "34",
+      "issue": "5",
+      "pages": "442",
+      "doi": "10.1007/s10854-023-09899-2",
+      "publisherUrl": "https://doi.org/10.1007/s10854-023-09899-2",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 21,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.3390/met13081430",
+      "title": "Electrochemical Determination of Ascorbic Acid by Mechanically Alloyed Super Duplex Stainless Steel Powders",
+      "shortTitle": "Electrochemical Determination of Ascorbic Acid by",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Vasantha Kumar Shamanth",
+        "Sharath Peramenahalli Chikkegouda",
+        "R. Shashanka",
+        "Damanapeta Narsimhachary",
+        "Nagaraj Basavegowda"
+      ],
+      "year": 2023,
+      "journal": "Metals",
+      "volume": "13",
+      "issue": "8",
+      "pages": "1430",
+      "doi": "10.3390/met13081430",
+      "publisherUrl": "https://doi.org/10.3390/met13081430",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 20,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.108411",
+      "title": "A Review on Cyclic Voltammetric Investigation of Toxic Heavy Metals",
+      "shortTitle": "A Review on Cyclic Voltammetric Investigation of Toxic Heavy",
+      "authors": [
+        "R. Shashanka",
+        "Kiran Kenchappa Somashekharappa",
+        "Rayappa Shrinivas Mahale",
+        "Shamanth Vasanth",
+        "Sharath Peramenahalli Chikkegouda"
+      ],
+      "year": 2023,
+      "journal": "IntechOpen eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.108411",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.108411",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 16,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.4028/p-si6964",
+      "title": "Studies on Dielectric, Super-Capacitive and Photoluminescence Properties of Metal Organic Frameworks Subjected to Varying Temperature and Frequencies",
+      "shortTitle": "Studies on Dielectric, Super-Capacitive and Photoluminescence",
+      "authors": [
+        "Gangadhar M. Kanaginahal",
+        "Rayappa Shrinivas Mahale",
+        "Vasantha Kumar Shamanth",
+        "P.C. Sharath",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Nano hybrids and composites",
+      "volume": "39",
+      "issue": null,
+      "pages": "17-25",
+      "doi": "10.4028/p-si6964",
+      "publisherUrl": "https://doi.org/10.4028/p-si6964",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 12,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4018/978-1-6684-6009-2.ch012",
+      "title": "Applications of Fused Deposition Modeling in Dentistry",
+      "shortTitle": "Applications of Fused Deposition Modeling in Dentistry",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Gangadhar M. Kanaginahal",
+        "Shamanth Vasanth",
+        "Vivek Kumar Tiwary",
+        "R. Shashanka",
+        "P.C. Sharath",
+        "Adarsh Patil"
+      ],
+      "year": 2023,
+      "journal": "Advances in chemical and materials engineering book series",
+      "volume": null,
+      "issue": null,
+      "pages": "211-219",
+      "doi": "10.4018/978-1-6684-6009-2.ch012",
+      "publisherUrl": "https://doi.org/10.4018/978-1-6684-6009-2.ch012",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 12,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.3390/computation11050088",
+      "title": "Understanding Antioxidant Abilities of Dihydroxybenzenes: Local and Global Electron Transfer Properties",
+      "shortTitle": "Understanding Antioxidant Abilities of Dihydroxybenzenes",
+      "authors": [
+        "Priyanka Chauhan",
+        "Gururaj Kudur Jayaprakash",
+        "Isha Soni",
+        "Mamta Sharma",
+        "Juan Pablo Mojica-Sánchez",
+        "R. Shashanka",
+        "Praveen Naik"
+      ],
+      "year": 2023,
+      "journal": "Computation",
+      "volume": "11",
+      "issue": "5",
+      "pages": "88",
+      "doi": "10.3390/computation11050088",
+      "publisherUrl": "https://doi.org/10.3390/computation11050088",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 9,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s10800-023-01972-2",
+      "title": "Fabrication of carbon nanospheres functionalized Sm2O3/Co3O4 novel hybrid nanocomposites for selective and sensitive amperometric detection of hydrogen peroxide",
+      "shortTitle": "Fabrication of carbon nanospheres functionalized Sm2O3/Co3O4",
+      "authors": [
+        "Vinayak M. Adimule",
+        "Kalpana Sharma",
+        "L. Parashuram",
+        "R. Shashanka",
+        "Rangappa Sangappa Keri",
+        "Fahad A. Alharthi"
+      ],
+      "year": 2023,
+      "journal": "Journal of Applied Electrochemistry",
+      "volume": "54",
+      "issue": "2",
+      "pages": "323-340",
+      "doi": "10.1007/s10800-023-01972-2",
+      "publisherUrl": "https://doi.org/10.1007/s10800-023-01972-2",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 7,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/bk-2023-1437.ch002",
+      "title": "Green Chemistry Applications in Electrochemical Sensors",
+      "shortTitle": "Green Chemistry Applications in Electrochemical Sensors",
+      "authors": [
+        "Kiran Kenchappa Somashekharappa",
+        "Ramesh Basavapattna Halappa",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "ACS symposium series",
+      "volume": "1437",
+      "issue": null,
+      "pages": "23-37",
+      "doi": "10.1021/bk-2023-1437.ch002",
+      "publisherUrl": "https://doi.org/10.1021/bk-2023-1437.ch002",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 5,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Conference Paper"
+    },
+    {
+      "id": "10.4028/p-vw2fcp",
+      "title": "An Overview of Nanocomposites with Recent Advancements",
+      "shortTitle": "An Overview of Nanocomposites with Recent Advancements",
+      "authors": [
+        "Ayşenur Oğuzyer",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Journal of Metastable and Nanocrystalline Materials",
+      "volume": "37",
+      "issue": null,
+      "pages": "45-56",
+      "doi": "10.4028/p-vw2fcp",
+      "publisherUrl": "https://doi.org/10.4028/p-vw2fcp",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 4,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1021/bk-2023-1437.ch006",
+      "title": "Electrochemical Devices for Soil Analysis",
+      "shortTitle": "Electrochemical Devices for Soil Analysis",
+      "authors": [
+        "S. Kshama Shetty",
+        "K. Swamynathan",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "ACS symposium series",
+      "volume": "1437",
+      "issue": null,
+      "pages": "121-139",
+      "doi": "10.1021/bk-2023-1437.ch006",
+      "publisherUrl": "https://doi.org/10.1021/bk-2023-1437.ch006",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Conference Paper"
+    },
+    {
+      "id": "10.4028/b-0e3hbo",
+      "title": "Dielectric, Supercapacitive, Photoluminescent Properties of Hybrid Metal Organic Frameworks",
+      "shortTitle": "Dielectric, Supercapacitive, Photoluminescent Properties of",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-0e3hbo",
+      "publisherUrl": "https://doi.org/10.4028/b-0e3hbo",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/p-dkorv2",
+      "title": "Nanotechnology and their Evaluation of Bi-Functional Applications",
+      "shortTitle": "Nanotechnology and their Evaluation of Bi-Functional",
+      "authors": [
+        "Amulya Giridasappa",
+        "Kiran Kenchappa Kiran",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Journal of Metastable and Nanocrystalline Materials",
+      "volume": "37",
+      "issue": null,
+      "pages": "33-43",
+      "doi": "10.4028/p-dkorv2",
+      "publisherUrl": "https://doi.org/10.4028/p-dkorv2",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/b-i6lkbs",
+      "title": "Properties and Technological Features of Materials",
+      "shortTitle": "Properties and Technological Features of Materials",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-i6lkbs",
+      "publisherUrl": "https://doi.org/10.4028/b-i6lkbs",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1063/5.0178634",
+      "title": "Investigation of wear behavior for three-body made of CA-40 steel and nickel hard cast iron by abrasion method",
+      "shortTitle": "Investigation of wear behavior for three-body made of CA-40",
+      "authors": [
+        "Adarsh Patil",
+        "S.K. Nithin",
+        "Hemanth Krishna",
+        "Shamanth Vasanth",
+        "Rayappa Shrinivas Mahale",
+        "P.C. Sharath",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "AIP conference proceedings",
+      "volume": "2931",
+      "issue": null,
+      "pages": "100002-100002",
+      "doi": "10.1063/5.0178634",
+      "publisherUrl": "https://doi.org/10.1063/5.0178634",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Conference Paper"
+    },
+    {
+      "id": "10.1007/978-981-99-5949-5_16",
+      "title": "General Job Opportunities for the Graduates, Post Graduates and PhD Graduates in Additive Manufacturing Industries",
+      "shortTitle": "General Job Opportunities for the Graduates, Post Graduates",
+      "authors": [
+        "Rajashree Samantray",
+        "Manisha Priyadarshinee",
+        "R. Shashanka"
+      ],
+      "year": 2023,
+      "journal": "Materials horizons",
+      "volume": null,
+      "issue": null,
+      "pages": "325-332",
+      "doi": "10.1007/978-981-99-5949-5_16",
+      "publisherUrl": "https://doi.org/10.1007/978-981-99-5949-5_16",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.4028/b-ltfmi8",
+      "title": "Journal of Metastable and Nanocrystalline Materials Vol. 37",
+      "shortTitle": "Journal of Metastable and Nanocrystalline Materials Vol. 37",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Agustinus Agung Nugroho"
+      ],
+      "year": 2023,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-ltfmi8",
+      "publisherUrl": "https://doi.org/10.4028/b-ltfmi8",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/b-t6vxub",
+      "title": "Nano Hybrids and Composites Vol. 39",
+      "shortTitle": "Nano Hybrids and Composites Vol. 39",
+      "authors": [
+        "Ramesh K. Agarwal",
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Hamada Shoukry"
+      ],
+      "year": 2023,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-t6vxub",
+      "publisherUrl": "https://doi.org/10.4028/b-t6vxub",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/b-mmcg3f",
+      "title": "Engineering Chemistry Vol. 2",
+      "shortTitle": "Engineering Chemistry Vol. 2",
+      "authors": [
+        "Angela Justina Kumalaputri",
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Kamal Kishor Dubey"
+      ],
+      "year": 2023,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-mmcg3f",
+      "publisherUrl": "https://doi.org/10.4028/b-mmcg3f",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.3390/alloys1020008",
+      "title": "An Overview of High-Entropy Alloys Prepared by Mechanical Alloying Followed by the Characterization of Their Microstructure and Various Properties",
+      "shortTitle": "High-Entropy Alloys by Mechanical Alloying",
+      "authors": [
+        "S. Rajendrachari"
+      ],
+      "year": 2022,
+      "journal": "Alloys",
+      "volume": "1",
+      "issue": "2",
+      "pages": "116-132",
+      "doi": "10.3390/alloys1020008",
+      "publisherUrl": "https://doi.org/10.3390/alloys1020008",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 112,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": "Some modern alloys, such as high-entropy alloys (HEAs), are emerging with greater acceleration due to their wide range of properties and applications. HEAs can be prepared from many metallurgical operations, but mechanical alloying is considered to be one of the most simple, economical, popular, and suitable methods due to its increased solid solubility, nano-crystalline structure, greater homogeneity, and room-temperature processing. Mechanical alloying followed by the consolidation of HEAs is crucial in determining the various surface and mechanical properties. Generally, spark plasma sintering (SPS) methods are employed to consolidate HEAs due to their significant advantages over other conventional sintering methods. This is one of the best sintering methods to achieve greater improvements in their properties. This review discusses the mechanical alloying of various HEAs followed by consolidation using SPS, and also discusses their various mechanical properties. Additionally, we present a brief idea about research publications in HEA, and the top 10 countries that have published research articles on HEAs. From 2010 to 18 April 2022, more than 7700 Scopus-indexed research articles on all the fields of HEA and 130 research articles on HEA prepared by mechanical alloying alone have been published.",
+      "researchDomains": [
+        "high-entropy-alloys",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.3390/bios12121173",
+      "title": "Assessing the Food Quality Using Carbon Nanomaterial Based Electrodes by Voltammetric Techniques",
+      "shortTitle": "Assessing the Food Quality Using Carbon Nanomaterial Based",
+      "authors": [
+        "R. Shashanka",
+        "Nagaraj Basavegowda",
+        "Vinayak M. Adimule",
+        "Barış Avar",
+        "Prathap Somu",
+        "Saravana Kumar R. M.",
+        "Kwang-Hyun Baek"
+      ],
+      "year": 2022,
+      "journal": "Biosensors",
+      "volume": "12",
+      "issue": "12",
+      "pages": "1173",
+      "doi": "10.3390/bios12121173",
+      "publisherUrl": "https://doi.org/10.3390/bios12121173",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 98,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Review Article"
+    },
+    {
+      "id": "10.3390/ma15217591",
+      "title": "Synthesis and Characterization of High Entropy Alloy 23Fe-21Cr-18Ni-20Ti-18Mn for Electrochemical Sensor Applications",
+      "shortTitle": "Synthesis and Characterization of High Entropy Alloy",
+      "authors": [
+        "R. Shashanka",
+        "Vinayak M. Adimule",
+        "Mahir Gülen",
+        "Farshıd Khosravı Malekı",
+        "Kiran Kenchappa Somashekharappa"
+      ],
+      "year": 2022,
+      "journal": "Materials",
+      "volume": "15",
+      "issue": "21",
+      "pages": "7591",
+      "doi": "10.3390/ma15217591",
+      "publisherUrl": "https://doi.org/10.3390/ma15217591",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 76,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "high-entropy-alloys",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.3390/catal12090994",
+      "title": "Electrocatalytic Investigation by Improving the Charge Kinetics between Carbon Electrodes and Dopamine Using Bio-Synthesized CuO Nanoparticles",
+      "shortTitle": "Electrocatalytic Investigation by Improving the Charge",
+      "authors": [
+        "R. Shashanka",
+        "Gururaj Kudur Jayaprakash",
+        "Anup Pandith",
+        "Abdullah Cahit Karaoğlanlı",
+        "Orhan Uzun"
+      ],
+      "year": 2022,
+      "journal": "Catalysts",
+      "volume": "12",
+      "issue": "9",
+      "pages": "994",
+      "doi": "10.3390/catal12090994",
+      "publisherUrl": "https://doi.org/10.3390/catal12090994",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 68,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors",
+        "energy-storage"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.powtec.2022.117715",
+      "title": "Investigation of microstructure and mechanical properties of microwave consolidated TiMgSr alloy prepared by high energy ball milling",
+      "shortTitle": "Investigation of microstructure and mechanical properties of",
+      "authors": [
+        "N.B. Pradeep",
+        "M. M. Rajath Hegde",
+        "R. Shashanka",
+        "Attukalathil Orongil Surendranathan"
+      ],
+      "year": 2022,
+      "journal": "Powder Technology",
+      "volume": "408",
+      "issue": null,
+      "pages": "117715-117715",
+      "doi": "10.1016/j.powtec.2022.117715",
+      "publisherUrl": "https://doi.org/10.1016/j.powtec.2022.117715",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 63,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/p-mizm85",
+      "title": "Electrochemical Sensor Applications of Nanoparticle Modified Carbon Paste Electrodes to Detect Various Neurotransmitters: A Review",
+      "shortTitle": "Electrochemical Sensor Applications of Nanoparticle Modified",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Vasantha Kumar Shamanth",
+        "Hemanth Krishna",
+        "R. Shashanka",
+        "P.C. Sharath",
+        "N.V. Sreekanth"
+      ],
+      "year": 2022,
+      "journal": "Applied Mechanics and Materials",
+      "volume": "908",
+      "issue": null,
+      "pages": "69-88",
+      "doi": "10.4028/p-mizm85",
+      "publisherUrl": "https://doi.org/10.4028/p-mizm85",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 55,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/b978-0-12-823788-5.00010-7",
+      "title": "Functionalized nanomaterial-based electrochemical sensors: A sensitive sensor platform",
+      "shortTitle": "Functionalized nanomaterial-based electrochemical sensors: A",
+      "authors": [
+        "R. Shashanka",
+        "Dileep Ramakrishna"
+      ],
+      "year": 2022,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "3-25",
+      "doi": "10.1016/b978-0-12-823788-5.00010-7",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-12-823788-5.00010-7",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 37,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1007/s11244-022-01569-7",
+      "title": "Photocatalytic Activity of Soft Magnetic Fe80−xCoxZr10Si10 (x = 0, 40, and 80) Nanocrystalline Melt-Spun Ribbons",
+      "shortTitle": "Photocatalytic Activity of Soft Magnetic Fe80−xCoxZr10Si10 (x",
+      "authors": [
+        "Barış Avar",
+        "Mrutyunjay Panigrahi",
+        "Ali Kemal Soğuksu",
+        "R. Shashanka",
+        "Alaaddin Gündeş"
+      ],
+      "year": 2022,
+      "journal": "Topics in Catalysis",
+      "volume": "68",
+      "issue": "13",
+      "pages": "1574-1583",
+      "doi": "10.1007/s11244-022-01569-7",
+      "publisherUrl": "https://doi.org/10.1007/s11244-022-01569-7",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 26,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/p-d1j831",
+      "title": "Photocatalytic Degradation of Rhodamine B Dye by Nanocomposites: A Review",
+      "shortTitle": "Photocatalytic Degradation of Rhodamine B Dye by",
+      "authors": [
+        "Kiran Kenchappa Kiran",
+        "D. Ramesh",
+        "R. Shashanka"
+      ],
+      "year": 2022,
+      "journal": "Applied Mechanics and Materials",
+      "volume": "908",
+      "issue": null,
+      "pages": "119-129",
+      "doi": "10.4028/p-d1j831",
+      "publisherUrl": "https://doi.org/10.4028/p-d1j831",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 12,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1007/s11244-021-01554-6",
+      "title": "A Palladium Complex Dispersed in Ionic Liquid as an Efficient Catalytic Combination for the Synthesis of Benzazoles",
+      "shortTitle": "A Palladium Complex Dispersed in Ionic Liquid as an Efficient",
+      "authors": [
+        "Dileep Ramakrishna",
+        "Supriya Saravu",
+        "R. Shashanka"
+      ],
+      "year": 2022,
+      "journal": "Topics in Catalysis",
+      "volume": "68",
+      "issue": "13",
+      "pages": "1232-1242",
+      "doi": "10.1007/s11244-021-01554-6",
+      "publisherUrl": "https://doi.org/10.1007/s11244-021-01554-6",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 12,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/b978-0-323-91174-0.00001-9",
+      "title": "Sustainable development information management of carbon nanomaterial-based sensors",
+      "shortTitle": "Sustainable development information management of carbon",
+      "authors": [
+        "K Kiran",
+        "R. Shashanka"
+      ],
+      "year": 2022,
+      "journal": "Elsevier eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "3-12",
+      "doi": "10.1016/b978-0-323-91174-0.00001-9",
+      "publisherUrl": "https://doi.org/10.1016/b978-0-323-91174-0.00001-9",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 12,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.1007/s12633-022-02210-8",
+      "title": "Dielectric and Mechanical Properties of Silicone Rubber Composites Reinforced by Conductive Carbon Black and Neopentyl Glycol Diglycidyl Ether",
+      "shortTitle": "Dielectric and Mechanical Properties of Silicone Rubber",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Rayappa Shrinivas Mahale",
+        "Sheetal Batakurki",
+        "Basappa C. Yallur",
+        "Santosh Nandi",
+        "Gangadhar B. Bagihalli"
+      ],
+      "year": 2022,
+      "journal": "Silicon",
+      "volume": "15",
+      "issue": "6",
+      "pages": "2811-2828",
+      "doi": "10.1007/s12633-022-02210-8",
+      "publisherUrl": "https://doi.org/10.1007/s12633-022-02210-8",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 11,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/b-d80s6s",
+      "title": "Optical and Sensor Characteristics of Nanocomposites",
+      "shortTitle": "Optical and Sensor Characteristics of Nanocomposites",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka"
+      ],
+      "year": 2022,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-d80s6s",
+      "publisherUrl": "https://doi.org/10.4028/b-d80s6s",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 7,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors",
+        "smart-materials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/b-1hfrx0",
+      "title": "Synthesis and Modifications of Materials and its Properties",
+      "shortTitle": "Synthesis and Modifications of Materials and its Properties",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Masaru Tanaka",
+        "Peng Sheng Wei",
+        "Sandip A. Kale"
+      ],
+      "year": 2022,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-1hfrx0",
+      "publisherUrl": "https://doi.org/10.4028/b-1hfrx0",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 5,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.102106",
+      "title": "New Advances in Powder Technology",
+      "shortTitle": "New Advances in Powder Technology",
+      "authors": [
+        "R. Shashanka",
+        "Volodymyr Shatokha",
+        "Barış Avar"
+      ],
+      "year": 2022,
+      "journal": "IntechOpen eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.102106",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.102106",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 4,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.4028/b-sg2xm9",
+      "title": "Materials and Production Technologies in Machinery",
+      "shortTitle": "Materials and Production Technologies in Machinery",
+      "authors": [
+        "Vinayak M. Adimule",
+        "R. Shashanka",
+        "Mosbeh R. Kaloop",
+        "Spiridon Koutsonas",
+        "Giovanni Minafò",
+        "Peng Sheng Wei",
+        "Shankar Sehgal",
+        "Velaphi Msomi"
+      ],
+      "year": 2022,
+      "journal": "Trans Tech Publications Ltd. eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.4028/b-sg2xm9",
+      "publisherUrl": "https://doi.org/10.4028/b-sg2xm9",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.arabjc.2021.103180",
+      "title": "Photocatalytic degradation of Rhodamine B (RhB) dye in waste water and enzymatic inhibition study using cauliflower shaped ZnO nanoparticles synthesized by a novel One-pot green synthesis method",
+      "shortTitle": "ZnO Nanoparticles for Dye Degradation",
+      "authors": [
+        "S. Rajendrachari",
+        "P. Taslimi",
+        "A. C. Karaoglanli",
+        "O. Uzun",
+        "E. Alp",
+        "G. K. Jayaprakash"
+      ],
+      "year": 2021,
+      "journal": "Arabian Journal of Chemistry",
+      "volume": "14",
+      "issue": "6",
+      "pages": "103180",
+      "doi": "10.1016/j.arabjc.2021.103180",
+      "publisherUrl": "https://doi.org/10.1016/j.arabjc.2021.103180",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 192,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.molliq.2021.116348",
+      "title": "Dual descriptor analysis of cetylpyridinium modified carbon paste electrodes for ascorbic acid sensing applications",
+      "shortTitle": "Dual descriptor analysis of cetylpyridinium modified carbon",
+      "authors": [
+        "Gururaj Kudur Jayaprakash",
+        "Bahaddurghatta E. Kumara Swamy",
+        "R. Shashanka",
+        "Saurabh Sharma",
+        "Roberto Flores‐Moreno"
+      ],
+      "year": 2021,
+      "journal": "Journal of Molecular Liquids",
+      "volume": "334",
+      "issue": null,
+      "pages": "116348-116348",
+      "doi": "10.1016/j.molliq.2021.116348",
+      "publisherUrl": "https://doi.org/10.1016/j.molliq.2021.116348",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 99,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1080/14328917.2021.1945795",
+      "title": "Electrocatalytic determination of ascorbic acid using a green synthesised magnetite nano-flake modified carbon paste electrode by cyclic voltammetric method",
+      "shortTitle": "Electrocatalytic determination of ascorbic acid using a green",
+      "authors": [
+        "R. Shashanka",
+        "Gururaj Kudur Jayaprakash",
+        "B. G. Prakashaiah",
+        "Mohan Kumar",
+        "Bahaddurghatta E. Kumara Swamy"
+      ],
+      "year": 2021,
+      "journal": "Materials Research Innovations",
+      "volume": "26",
+      "issue": "4",
+      "pages": "229-239",
+      "doi": "10.1080/14328917.2021.1945795",
+      "publisherUrl": "https://doi.org/10.1080/14328917.2021.1945795",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 85,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.33263/briac124.45574566",
+      "title": "Voltammetric Determination of Various Food Azo Dyes Using Different Modified Carbon Paste Electrodes",
+      "shortTitle": "Voltammetric Determination of Various Food Azo Dyes Using",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "R. Shashanka",
+        "Shamanth Vasanth",
+        "R. Vinaykumar"
+      ],
+      "year": 2021,
+      "journal": "Biointerface Research in Applied Chemistry",
+      "volume": "12",
+      "issue": "4",
+      "pages": "4557-4566",
+      "doi": "10.33263/briac124.45574566",
+      "publisherUrl": "https://doi.org/10.33263/briac124.45574566",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 53,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.33263/briac121.11101119",
+      "title": "Technology and Challenges in Additive Manufacturing of Duplex Stainless Steels",
+      "shortTitle": "Technology and Challenges in Additive Manufacturing of Duplex",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "R. Shashanka",
+        "Shamanth Vasanth",
+        "Hemanth Krishna",
+        "Nithin Somehalli Kapanigowda",
+        "Sharath Peramenahalli Chikkegowda",
+        "Adarsh Patil"
+      ],
+      "year": 2021,
+      "journal": "Biointerface Research in Applied Chemistry",
+      "volume": "12",
+      "issue": "1",
+      "pages": "1110-1119",
+      "doi": "10.33263/briac121.11101119",
+      "publisherUrl": "https://doi.org/10.33263/briac121.11101119",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 20,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.33263/briac123.35133521",
+      "title": "Sensor-Based Additive Manufacturing Technologies",
+      "shortTitle": "Sensor-Based Additive Manufacturing Technologies",
+      "authors": [
+        "Rayappa Shrinivas Mahale",
+        "Shamanth Vasanth",
+        "Hemanth Krishna",
+        "P.C. Sharath",
+        "R. Shashanka",
+        "Adarsh Patil",
+        "Babarao Sitaram Rathod"
+      ],
+      "year": 2021,
+      "journal": "Biointerface Research in Applied Chemistry",
+      "volume": "12",
+      "issue": "3",
+      "pages": "3513-3521",
+      "doi": "10.33263/briac123.35133521",
+      "publisherUrl": "https://doi.org/10.33263/briac123.35133521",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 10,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.2174/97898114892281210101",
+      "title": "Fundamentals of Materials Engineering- A Basic Guide",
+      "shortTitle": "Fundamentals of Materials Engineering- A Basic Guide",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.2174/97898114892281210101",
+      "publisherUrl": "https://doi.org/10.2174/97898114892281210101",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 7,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.2174/9789811489228121010003",
+      "title": "Introduction to Materials Engineering",
+      "shortTitle": "Introduction to Materials Engineering",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "1-6",
+      "doi": "10.2174/9789811489228121010003",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010003",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 3,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "a-review-on-metal-additive-manufacturing-process",
+      "title": "A REVIEW ON METAL ADDITIVE MANUFACTURING PROCESSES",
+      "shortTitle": "A REVIEW ON METAL ADDITIVE MANUFACTURING PROCESSES",
+      "authors": [
+        "Darshan P Shetty",
+        "Rayappa Shrinivas Mahale",
+        "Shamanth",
+        "P.C. Sharath",
+        "R. Shashanka"
+      ],
+      "year": 2021,
+      "journal": "AIJR Abstracts",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "publisherUrl": "https://books.aijr.org/index.php/press/catalog/book/108/chapter/762",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 2,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Review Article"
+    },
+    {
+      "id": "10.2174/9789811489228121010008",
+      "title": "Powder Metallurgy",
+      "shortTitle": "Powder Metallurgy",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "113-140",
+      "doi": "10.2174/9789811489228121010008",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010008",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 1,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2174/9789811489228121010006",
+      "title": "Mechanical Properties of Materials",
+      "shortTitle": "Mechanical Properties of Materials",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "56-80",
+      "doi": "10.2174/9789811489228121010006",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010006",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2174/9789811489228121010005",
+      "title": "Imperfections or Defects in Crystals",
+      "shortTitle": "Imperfections or Defects in Crystals",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "39-55",
+      "doi": "10.2174/9789811489228121010005",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010005",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2174/9789811489228121010004",
+      "title": "The Structure Of Materials",
+      "shortTitle": "The Structure Of Materials",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "7-38",
+      "doi": "10.2174/9789811489228121010004",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010004",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2174/9789811489228121010010",
+      "title": "Composites",
+      "shortTitle": "Composites",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "165-181",
+      "doi": "10.2174/9789811489228121010010",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010010",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "smart-materials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2174/9789811489228121010007",
+      "title": "Polymers",
+      "shortTitle": "Polymers",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "81-112",
+      "doi": "10.2174/9789811489228121010007",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010007",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.2174/9789811489228121010009",
+      "title": "Corrosion",
+      "shortTitle": "Corrosion",
+      "authors": [
+        "R. Shashanka",
+        "Orhan Uzun"
+      ],
+      "year": 2021,
+      "journal": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": "141-164",
+      "doi": "10.2174/9789811489228121010009",
+      "publisherUrl": "https://doi.org/10.2174/9789811489228121010009",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 0,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "corrosion-science"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.22036/pcr.2019.205211.1688",
+      "title": "Biosynthesis of Silver Nanoparticles Using Leaves of Acacia Melanoxylon and their Application as Dopamine and Hydrogen Peroxide Sensors",
+      "shortTitle": "Biosynthesis of Silver Nanoparticles Using Leaves of Acacia",
+      "authors": [
+        "R. Shashanka",
+        "Bahaddurghatta E. Kumara Swamy"
+      ],
+      "year": 2020,
+      "journal": "Physical chemistry research",
+      "volume": "8",
+      "issue": "1",
+      "pages": "1-18",
+      "doi": "10.22036/pcr.2019.205211.1688",
+      "publisherUrl": "https://doi.org/10.22036/pcr.2019.205211.1688",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 114,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials",
+        "electrochemical-sensors"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.jsamd.2020.04.005",
+      "title": "Fabrication and characterization of green synthesized ZnO nanoparticle based dye-sensitized solar cells",
+      "shortTitle": "Nanostructured Ferritic & Duplex Stainless Steels",
+      "authors": [
+        "R. Shashanka",
+        "H. Esgin",
+        "V. M. Yilmaz",
+        "Y. Caglar"
+      ],
+      "year": 2020,
+      "journal": "Journal of Science: Advanced Materials and Devices",
+      "volume": "5",
+      "issue": "2",
+      "pages": "185-191",
+      "doi": "10.1016/j.jsamd.2020.04.005",
+      "publisherUrl": "https://doi.org/10.1016/j.jsamd.2020.04.005",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 105,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.34172/ps.2020.5",
+      "title": "A Fast and Robust Approach for the Green Synthesis of Spherical Magnetite (Fe3O4) Nanoparticles by Tilia tomentosa(Ihlamur) Leaves and its Antibacterial Studies",
+      "shortTitle": "A Fast and Robust Approach for the Green Synthesis of",
+      "authors": [
+        "R. Shashanka",
+        "Abdullah Cahit Karaoğlanlı",
+        "Yusuf Ceylan",
+        "Orhan Uzun"
+      ],
+      "year": 2020,
+      "journal": "Pharmaceutical Sciences",
+      "volume": "26",
+      "issue": "2",
+      "pages": "175-183",
+      "doi": "10.34172/ps.2020.5",
+      "publisherUrl": "https://doi.org/10.34172/ps.2020.5",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 45,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.48317/imist.prsm/morjchem-v8i2.17765",
+      "title": "Investigation of activation energy and antibacterial activity of CuO nano-rods prepared by Tilia Tomentosa (Ihlamur) leaves",
+      "shortTitle": "Investigation of activation energy and antibacterial activity",
+      "authors": [
+        "R. Shashanka",
+        "Volkan Murat Yılmaz",
+        "Abdullah Cahit Karaoğlanlı",
+        "Orhan Uzun"
+      ],
+      "year": 2020,
+      "journal": "Ankara University - AVESIS",
+      "volume": "8",
+      "issue": "2",
+      "pages": null,
+      "doi": "10.48317/imist.prsm/morjchem-v8i2.17765",
+      "publisherUrl": "https://doi.org/10.48317/imist.prsm/morjchem-v8i2.17765",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 33,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.22036/pcr.2019.199338.1669",
+      "title": "Antimicrobial Investigation of CuO and ZnO Nanoparticles Prepared by a Rapid Combustion Method",
+      "shortTitle": "Antimicrobial Investigation of CuO and ZnO Nanoparticles",
+      "authors": [
+        "R. Shashanka",
+        "Yasemin Kamacı",
+        "Recep Taş",
+        "Yusuf Ceylan",
+        "Ali Savaş Bülbül",
+        "Orhan Uzun",
+        "Abdullah Cahit Karaoğlanlı"
+      ],
+      "year": 2019,
+      "journal": "Physical chemistry research",
+      "volume": "7",
+      "issue": "4",
+      "pages": "799-812",
+      "doi": "10.22036/pcr.2019.199338.1669",
+      "publisherUrl": "https://doi.org/10.22036/pcr.2019.199338.1669",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 59,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.5772/intechopen.80980",
+      "title": "Investigation of Electrochemical Pitting Corrosion by Linear Sweep Voltammetry: A Fast and Robust Approach",
+      "shortTitle": "Investigation of Electrochemical Pitting Corrosion by Linear",
+      "authors": [
+        "R. Shashanka"
+      ],
+      "year": 2019,
+      "journal": "IntechOpen eBooks",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.5772/intechopen.80980",
+      "publisherUrl": "https://doi.org/10.5772/intechopen.80980",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 16,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "electrochemical-sensors",
+        "corrosion-science"
+      ],
+      "publicationType": "Book Chapter"
+    },
+    {
+      "id": "10.17265/2161-6221/2016.5-6.001",
+      "title": "Fabrication of Nano-Yttria Dispersed Duplex and Ferritic Stainless Steels by Planetary Milling Followed by Spark Plasma Sintering and Non-Lubricated Sliding Wear Behaviour Study",
+      "shortTitle": "Fabrication of Nano-Yttria Dispersed Duplex and Ferritic",
+      "authors": [
+        "R. Shashanka",
+        "Debasis Chaira",
+        "Dibyendu Chakravarty"
+      ],
+      "year": 2016,
+      "journal": "Journal of Materials Science and Engineering B",
+      "volume": "6",
+      "issue": "3",
+      "pages": null,
+      "doi": "10.17265/2161-6221/2016.5-6.001",
+      "publisherUrl": "https://doi.org/10.17265/2161-6221/2016.5-6.001",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 22,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "nanomaterials",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "fabrication-of-nano-structured-duplex-and-ferrit",
+      "title": "Fabrication of Nano-Structured Duplex and Ferritic Stainless Steel by Planetary Milling Followed by Consolidation",
+      "shortTitle": "Fabrication of Nano-Structured Duplex and Ferritic Stainless",
+      "authors": [
+        "R. Shashanka"
+      ],
+      "year": 2016,
+      "journal": "Peer-Reviewed Journal",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "publisherUrl": "http://ethesis.nitrkl.ac.in/8043/",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 6,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "nanomaterials",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.powtec.2015.03.007",
+      "title": "Optimization of milling parameters for the synthesis of nano-structured duplex and ferritic stainless steel powders by high energy planetary milling",
+      "shortTitle": "Planetary Ball Milling of Stainless Steel Powders",
+      "authors": [
+        "R. Shashanka",
+        "D. Chaira"
+      ],
+      "year": 2015,
+      "journal": "Powder Technology",
+      "volume": "278",
+      "issue": null,
+      "pages": "35-45",
+      "doi": "10.1016/j.powtec.2015.03.007",
+      "publisherUrl": "https://doi.org/10.1016/j.powtec.2015.03.007",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 109,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "nanomaterials",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.matchar.2014.11.030",
+      "title": "Development of nano-structured duplex and ferritic stainless steels by pulverisette planetary milling followed by pressureless sintering",
+      "shortTitle": "Development of nano-structured duplex and ferritic stainless",
+      "authors": [
+        "R. Shashanka",
+        "Debasis Chaira"
+      ],
+      "year": 2014,
+      "journal": "Materials Characterization",
+      "volume": "99",
+      "issue": null,
+      "pages": "220-229",
+      "doi": "10.1016/j.matchar.2014.11.030",
+      "publisherUrl": "https://doi.org/10.1016/j.matchar.2014.11.030",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 110,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "nanomaterials",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "10.1016/j.powtec.2014.03.061",
+      "title": "Phase transformation and microstructure study of nano-structured austenitic and ferritic stainless steel powders prepared by planetary milling",
+      "shortTitle": "Phase transformation and microstructure study of",
+      "authors": [
+        "R. Shashanka",
+        "Debasis Chaira"
+      ],
+      "year": 2014,
+      "journal": "Powder Technology",
+      "volume": "259",
+      "issue": null,
+      "pages": "125-136",
+      "doi": "10.1016/j.powtec.2014.03.061",
+      "publisherUrl": "https://doi.org/10.1016/j.powtec.2014.03.061",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 93,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "powder-metallurgy",
+        "nanomaterials",
+        "mechanical-alloying"
+      ],
+      "publicationType": "Journal Article"
+    },
+    {
+      "id": "synthesis-of-silver-nanoparticles-and-their-appl",
+      "title": "Synthesis of Silver Nanoparticles and their Applications",
+      "shortTitle": "Synthesis of Silver Nanoparticles and their Applications",
+      "authors": [
+        "R. Shashanka",
+        "Bahaddurghatta E. Kumara Swamy",
+        "Sathish Reddy",
+        "Debasis Chaira"
+      ],
+      "year": 2013,
+      "journal": "Peer-Reviewed Journal",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": null,
+      "publisherUrl": "https://www.researchgate.net/profile/Shashanka_R/publication/262116441_Synthesis_of_Silver_Nanoparticles_and_their_Applications/links/0c960536b530fa0f58000000.pdf",
+      "scholarUrl": "https://scholar.google.co.in/citations?user=aSeukK0AAAAJ&hl=en",
+      "citations": 53,
+      "citationUpdatedAt": "2026-12-15",
+      "abstract": null,
+      "researchDomains": [
+        "nanomaterials"
+      ],
+      "publicationType": "Journal Article"
+    }
+  ],
+  "auditStats": {
+    "verifiedCount": 127,
+    "unverifiedCount": 10,
+    "duplicatesRemoved": 0
+  }
+}

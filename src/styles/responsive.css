@@ -1,0 +1,20 @@
+/* Responsive layout token overrides */
+@media (max-width: 1024px) {
+  :root {
+    --page-inset-x: clamp(20px, 3.8vw, 40px);
+    --nav-inset-x: clamp(20px, 3.8vw, 40px);
+    --nav-height: 72px;
+    --bottom-inset-x: clamp(20px, 3.5vw, 36px);
+    --bottom-inset-y: clamp(24px, 4vh, 40px);
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --page-inset-x: 20px;
+    --nav-inset-x: 20px;
+    --nav-height: 68px;
+    --bottom-inset-x: 20px;
+    --bottom-inset-y: 24px;
+  }
+}

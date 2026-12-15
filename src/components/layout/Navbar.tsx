@@ -1,0 +1,74 @@
+import { forwardRef, useState } from 'react'
+import { CONTACT_NAV_ITEM, PRIMARY_NAV_ITEMS } from '../../data/navigation'
+import { Logo } from '../common/Logo'
+import { TextLink } from '../common/TextLink'
+import { MobileMenu } from './MobileMenu'
+
+interface NavbarProps {
+  onNavigate?: (href: string) => void
+}
+
+export const Navbar = forwardRef<HTMLElement, NavbarProps>(function Navbar({ onNavigate }, ref) {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+
+  return (
+    <>
+      <header ref={ref} className="site-navbar" data-navbar>
+        <div className="site-navbar__inner">
+          <div className="site-navbar__left">
+            <Logo onClick={() => onNavigate?.('#top')} />
+          </div>
+
+          <nav className="site-navbar__center" aria-label="Primary">
+            <ul className="site-navbar__list">
+              {PRIMARY_NAV_ITEMS.map((item) => (
+                <li key={item.id} className="site-navbar__item">
+                  <TextLink
+                    label={item.label}
+                    href={item.href}
+                    available={item.available}
+                    dataNavItem={item.id}
+                    showUnderline
+                    className="site-navbar__link"
+                    onNavigate={onNavigate}
+                  />
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="site-navbar__right">
+            <TextLink
+              label={CONTACT_NAV_ITEM.label}
+              href={CONTACT_NAV_ITEM.href}
+              ariaLabel={CONTACT_NAV_ITEM.ariaLabel}
+              dataNavItem="contact"
+              showUnderline
+              showArrow
+              className="site-navbar__contact"
+              onNavigate={onNavigate}
+            />
+
+            <button
+              type="button"
+              className="site-navbar__menu-toggle"
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-navigation-drawer"
+              aria-label="Open navigation menu"
+              onClick={() => setMobileMenuOpen(true)}
+            >
+              <span className="site-navbar__menu-line" />
+              <span className="site-navbar__menu-line" />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <MobileMenu
+        isOpen={mobileMenuOpen}
+        onClose={() => setMobileMenuOpen(false)}
+        onNavigate={onNavigate}
+      />
+    </>
+  )
+})

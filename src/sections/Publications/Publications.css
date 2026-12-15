@@ -1,0 +1,1007 @@
+/* ==========================================================================
+   NAVBAR SOLID SURFACE WHEN PUBLICATIONS IS ACTIVE (Prevents Content Overlap)
+   ========================================================================== */
+.site-navbar[data-surface='solid'] {
+  background-color: var(--background);
+}
+
+html {
+  scroll-padding-top: var(--nav-height);
+}
+
+/* ==========================================================================
+   SECTION 04 — CURATED PUBLICATION EXPLORER (1-Viewport Desktop Composition)
+   ========================================================================== */
+.pub-section {
+  position: relative;
+  z-index: 60;
+  width: 100%;
+  min-height: 100svh;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+@media (min-width: 960px) {
+  .books-contact-stage .pub-section {
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+    height: 100%;
+    margin-top: 0;
+    background-color: transparent;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .books-contact-stage .pub-section[data-live='true'] {
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .books-contact-stage .pub-section[data-transition-exited='true'] {
+    pointer-events: none;
+  }
+}
+
+.pub-inner {
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--nav-height) + clamp(24px, 3.8svh, 46px)) 3.7vw clamp(32px, 4.5svh, 52px);
+}
+
+/* ==========================================================================
+   HEADER ROW
+   ========================================================================== */
+.pub-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(24px, 4.2svh, 44px);
+}
+
+.pub-heading-mask {
+  overflow: hidden;
+  padding-top: 0.04em;
+  padding-bottom: 0.08em;
+}
+
+.pub-heading {
+  margin: 0;
+  display: block;
+  font-family: var(--font-sans);
+  font-size: clamp(40px, 3.6vw, 68px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--foreground);
+}
+
+.pub-heading__visual {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.pub-heading__char {
+  display: inline-block;
+}
+
+.pub-secondary-mask {
+  overflow: hidden;
+}
+
+.pub-row-mask {
+  overflow: hidden;
+}
+
+.pub-row-exit {
+  display: block;
+}
+
+.pub-digit-exit {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+}
+
+.pub-header-controls {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 40px);
+  flex-wrap: wrap;
+}
+
+.pub-search-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pub-control-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 2px 0;
+  background: transparent;
+  border: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.3vw, 22px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--foreground);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pub-control-btn--active {
+  color: var(--accent);
+}
+
+.pub-search-icon {
+  width: 0.9em;
+  height: 0.9em;
+  flex-shrink: 0;
+}
+
+.pub-search-input {
+  width: clamp(160px, 15vw, 240px);
+  padding: 4px 2px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1.5px solid var(--accent);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  color: var(--foreground);
+  outline: none;
+}
+
+/* Active filter status strip */
+.pub-active-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  color: var(--secondary-text);
+}
+
+.pub-clear-filter-btn {
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+/* Minimal typographic filter panel */
+.pub-filter-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 0 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.12);
+}
+
+.pub-filter-row-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.pub-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pub-filter-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #686663;
+}
+
+.pub-filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+
+.pub-filter-opt {
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  color: #686663;
+  cursor: pointer;
+  transition: color 180ms var(--ease-editorial);
+}
+
+.pub-filter-opt:hover,
+.pub-filter-opt--active {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   CURATED 2-COLUMN EXPLORER GRID
+   Left column: 33% | Gap: 4.5% | Right column: 62.5%
+   ========================================================================== */
+.pub-grid {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 33% minmax(0, 1fr);
+  column-gap: 4.5%;
+  align-items: stretch;
+}
+
+.pub-col-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-left-stable {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Active Year Display (fits comfortably inside 33% column) */
+.pub-year-display,
+.pub-year-anchor {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  padding-left: clamp(14px, 1.3vw, 22px);
+  user-select: none;
+}
+
+.pub-year-indicator {
+  position: absolute;
+  left: 0;
+  top: 0.06em;
+  width: 2.5px;
+  height: clamp(58px, 10svh, 96px);
+  background-color: var(--accent);
+  transform-origin: top center;
+}
+
+.pub-year-digits,
+.pub-year-placeholder-box {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-display);
+  font-size: clamp(112px, 14vw, 240px);
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  color: var(--foreground);
+}
+
+.pub-year-placeholder-box {
+  visibility: hidden;
+}
+
+.pub-digit-mask {
+  display: inline-block;
+  height: 0.88em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.pub-digit-reel {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+}
+
+.pub-digit-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 0.88em;
+  line-height: 0.88;
+}
+
+/* Neighbouring years & All years control */
+.pub-left-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(12px, 1.8svh, 18px);
+  margin-top: clamp(16px, 2.8svh, 28px);
+}
+
+.pub-neighbour-years {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(14px, 1.8vw, 28px);
+}
+
+.pub-year-chip {
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-family: var(--font-sans);
+  font-size: clamp(16px, 1.35vw, 22px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: #686663;
+  cursor: pointer;
+  transition: color 200ms var(--ease-editorial);
+}
+
+.pub-year-chip:hover,
+.pub-year-chip--active {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.pub-all-years-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-family: var(--font-sans);
+  font-size: clamp(16px, 1.35vw, 22px);
+  font-weight: 400;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.pub-small-arrow {
+  width: 0.72em;
+  height: 0.72em;
+  color: var(--foreground);
+}
+
+.pub-all-years-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  max-width: 28vw;
+  padding-top: 4px;
+}
+
+.pub-view-all-wrap {
+  margin-top: auto;
+  padding-top: clamp(20px, 3.5svh, 40px);
+}
+
+.pub-view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  font-family: var(--font-sans);
+  font-size: clamp(16px, 1.35vw, 22px);
+  font-weight: 400;
+  color: var(--foreground);
+}
+
+/* ==========================================================================
+   RIGHT COLUMN — EXACTLY 3 CURATED PUBLICATIONS + PAGINATION
+   ========================================================================== */
+.pub-col-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pub-curated-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3svh, 32px);
+}
+
+.pub-entry {
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-journal,
+.pub-meta-line {
+  margin: 0 0 6px;
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.05vw, 18px);
+  font-weight: 400;
+  line-height: 1.3;
+  color: #686663;
+}
+
+.pub-meta-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.pub-meta-sep {
+  opacity: 0.6;
+}
+
+.pub-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.pub-title-trigger {
+  flex: 1 1 auto;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pub-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--foreground);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color 220ms var(--ease-editorial);
+}
+
+.pub-title--selected {
+  font-size: clamp(25px, 1.85vw, 36px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.pub-title--secondary {
+  font-size: clamp(20px, 1.45vw, 28px);
+  font-weight: 500;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+}
+
+.pub-title-trigger:hover .pub-title,
+.pub-title-trigger:focus-visible .pub-title {
+  color: var(--accent);
+}
+
+.pub-external-arrow-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
+  margin: -4px;
+  flex-shrink: 0;
+}
+
+.pub-entry-arrow {
+  width: clamp(18px, 1.45vw, 24px);
+  height: clamp(18px, 1.45vw, 24px);
+  margin-top: 0.2em;
+  color: var(--accent);
+  transform: translate3d(0, 0, 0);
+  transition: transform 220ms var(--ease-editorial);
+}
+
+.pub-external-arrow-link:hover .pub-entry-arrow,
+.pub-external-arrow-link:focus-visible .pub-entry-arrow,
+.pub-title-row:hover .pub-entry-arrow {
+  transform: translate3d(4px, -4px, 0);
+}
+
+/* Smooth CSS-Grid-Row Height Transition (380ms, zero layout jump) */
+.pub-expandable {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 380ms var(--ease-editorial),
+    opacity 300ms var(--ease-editorial);
+}
+
+.pub-expandable--open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.pub-expandable__inner {
+  overflow: hidden;
+}
+
+.pub-authors {
+  margin: 10px 0 10px;
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1vw, 17px);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--foreground);
+}
+
+.pub-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.pub-action-link,
+.pub-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1vw, 17px);
+  font-weight: 400;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.pub-action-arrow {
+  width: 0.78em;
+  height: 0.78em;
+  color: var(--accent);
+}
+
+/* Inline Citation Panel */
+.pub-cite-panel {
+  margin-top: 12px;
+  padding: 12px 0 4px;
+  border-top: 1px solid rgba(5, 5, 5, 0.14);
+}
+
+.pub-cite-tabs {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.pub-cite-tab,
+.pub-cite-copy {
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #686663;
+  cursor: pointer;
+}
+
+.pub-cite-tab--active {
+  color: var(--foreground);
+}
+
+.pub-cite-copy {
+  margin-left: auto;
+  color: var(--accent);
+}
+
+.pub-cite-code {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--secondary-text);
+}
+
+/* Minimal Pagination Beneath the 3 Publications */
+.pub-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: clamp(20px, 3svh, 36px);
+}
+
+.pub-page-counter {
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.15vw, 19px);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--foreground);
+}
+
+.pub-page-arrows {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pub-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  background: transparent;
+  border: 0;
+  color: var(--foreground);
+  cursor: pointer;
+  transition:
+    transform 220ms var(--ease-editorial),
+    opacity 200ms var(--ease-editorial);
+}
+
+.pub-page-btn:disabled {
+  opacity: 0.28;
+  cursor: default;
+}
+
+.pub-page-btn--prev:not(:disabled):hover {
+  transform: translate3d(-4px, 0, 0);
+}
+
+.pub-page-btn--next:not(:disabled):hover {
+  transform: translate3d(4px, 0, 0);
+}
+
+.pub-page-svg {
+  width: 22px;
+  height: 22px;
+}
+
+.pub-empty-state {
+  padding: 24px 0;
+}
+
+.pub-empty-title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.pub-empty-desc {
+  margin: 0 0 14px;
+  color: #686663;
+}
+
+/* ==========================================================================
+   IN-STAGE COUNTER-TO-CALENDAR TRANSITION OVERLAY (Preserved Unchanged)
+   ========================================================================== */
+.pub-stage-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.pub-stage-bg {
+  position: absolute;
+  inset: 0;
+  background-color: var(--background);
+}
+
+.pub-inner--stage {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+}
+
+.pub-flying-counter {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-display);
+  font-size: clamp(112px, 14vw, 240px);
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  color: var(--foreground);
+  transform-origin: top left;
+  will-change: transform;
+}
+
+.pub-flying-digit-mask {
+  display: inline-block;
+  height: 0.88em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.pub-flying-reel {
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-flying-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 0.88em;
+  line-height: 0.88;
+}
+
+.pub-flying-slash-mask {
+  display: inline-block;
+  overflow: hidden;
+  width: 0.42em;
+  text-align: center;
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   DEDICATED /publications ARCHIVE ROUTE
+   ========================================================================== */
+.pub-archive-page {
+  min-height: 100svh;
+  background-color: var(--background);
+  color: var(--foreground);
+  padding: calc(var(--nav-height) + 28px) 3.7vw 80px;
+}
+
+.pub-archive-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.pub-archive-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.pub-archive-back,
+.pub-archive-export {
+  background: transparent;
+  border: 0;
+  padding: 4px 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.pub-archive-export {
+  color: var(--accent);
+}
+
+.pub-archive-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.pub-archive-scholar {
+  font-size: 15px;
+}
+
+.pub-archive-header {
+  margin-bottom: 28px;
+}
+
+.pub-archive-title {
+  margin: 0 0 6px;
+  font-family: var(--font-sans);
+  font-size: clamp(32px, 3vw, 48px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.pub-archive-subtitle {
+  margin: 0;
+  font-size: 16px;
+  color: #686663;
+}
+
+.pub-archive-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.12);
+}
+
+.pub-archive-search {
+  flex: 1 1 260px;
+  padding: 8px 2px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.25);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--foreground);
+  outline: none;
+}
+
+.pub-archive-search:focus {
+  border-bottom-color: var(--accent);
+}
+
+.pub-archive-select {
+  padding: 6px 8px 6px 2px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.2);
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.pub-archive-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.pub-archive-item {
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(5, 5, 5, 0.08);
+}
+
+.pub-archive-item-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(19px, 1.45vw, 24px);
+  font-weight: 500;
+  line-height: 1.28;
+  color: var(--foreground);
+  transition: color 200ms var(--ease-editorial);
+}
+
+.pub-archive-title-row:hover .pub-archive-item-title {
+  color: var(--accent);
+}
+
+.pub-archive-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+}
+
+.pub-archive-page-btn,
+.pub-archive-page-num {
+  background: transparent;
+  border: 0;
+  padding: 6px 10px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.pub-archive-page-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.pub-archive-page-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pub-archive-page-num--active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   14-INCH LAPTOP GUARD (1280×720 / 1366×768 / 1536×864 short viewports)
+   ========================================================================== */
+@media (min-width: 960px) and (max-height: 780px) {
+  .pub-inner {
+    padding: calc(var(--nav-height) + 12px) 3.5vw 20px;
+  }
+
+  .pub-header {
+    margin-bottom: 16px;
+  }
+
+  .pub-heading {
+    font-size: clamp(36px, 3.2vw, 52px);
+  }
+
+  .pub-year-display {
+    font-size: clamp(130px, 14vw, 220px);
+  }
+
+  .pub-curated-list {
+    gap: clamp(12px, 1.8svh, 20px);
+  }
+
+  .pub-title--selected {
+    font-size: clamp(21px, 1.65vw, 30px);
+  }
+
+  .pub-title--secondary {
+    font-size: clamp(18px, 1.35vw, 24px);
+  }
+
+  .pub-pagination {
+    margin-top: 14px;
+  }
+}
+
+/* ==========================================================================
+   MOBILE & TABLET PORTRAIT (< 960px)
+   ========================================================================== */
+@media (max-width: 959px) {
+  .pub-stage-layer {
+    display: none;
+  }
+
+  .pub-section {
+    margin-top: 0;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .pub-inner {
+    min-height: auto;
+    padding: calc(var(--nav-height) + 20px) var(--page-inset-x) 56px;
+  }
+
+  .pub-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .pub-header-controls {
+    gap: 16px;
+  }
+
+  .pub-filter-row-split {
+    grid-template-columns: 1fr;
+  }
+
+  .pub-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .pub-year-digits {
+    font-size: clamp(72px, 22vw, 120px);
+  }
+
+  .pub-year-indicator {
+    height: clamp(44px, 12vw, 68px);
+  }
+
+  .pub-all-years-menu {
+    max-width: 100%;
+  }
+
+  .pub-view-all-wrap {
+    padding-top: 16px;
+  }
+
+  .pub-title--selected {
+    font-size: clamp(22px, 5.6vw, 28px);
+  }
+
+  .pub-title--secondary {
+    font-size: clamp(18px, 4.6vw, 22px);
+  }
+}

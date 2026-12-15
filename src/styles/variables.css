@@ -1,0 +1,32 @@
+:root {
+  /* Core Palette — Approved Reference Authority */
+  --background: #F7F6F4;
+  --foreground: #050505;
+  --accent: #1647EF;
+  --secondary-text: #292929;
+  --white: #FFFFFF;
+
+  /* Typography Families */
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Layout Metrics */
+  --page-inset-x: clamp(20px, 3.6vw, 68px);
+  --nav-inset-x: clamp(20px, 3.65vw, 68px);
+  --nav-height: clamp(68px, 5.2vw, 92px);
+  --bottom-inset-x: clamp(20px, 3.05vw, 56px);
+  --bottom-inset-y: clamp(24px, 4.8vh, 52px);
+
+  /* Controlled Stacking Context */
+  --z-bg: 0;
+  --z-heading: 10;
+  --z-portrait: 20;
+  --z-surname: 30;
+  --z-info: 40;
+  --z-navbar: 100;
+  --z-mobile-menu: 120;
+
+  /* Motion Timing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-hover: 220ms;
+}
