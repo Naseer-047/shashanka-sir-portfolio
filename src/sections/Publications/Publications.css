@@ -680,6 +680,8 @@ html {
   z-index: 50;
   pointer-events: none;
   overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
 }
 
 .pub-stage-bg {
@@ -709,6 +711,8 @@ html {
   color: var(--foreground);
   transform-origin: top left;
   will-change: transform;
+  opacity: 0;
+  visibility: hidden;
 }
 
 .pub-flying-digit-mask {

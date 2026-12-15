@@ -117,6 +117,10 @@ export function useHeroAboutTransition({
         const researchPubTl = buildResearchPublicationsTimeline(stage, publicationsTargetYear)
         researchPubTl.duration(PUB_DURATION)
 
+        // Safe to expose wrappers now that GSAP has hidden all child states
+        if (aboutSection) gsap.set(aboutSection, { autoAlpha: 1 })
+        if (researchSection) gsap.set(researchSection, { autoAlpha: 1 })
+
         masterTl = gsap.timeline({ defaults: { ease: 'none' } })
         masterTl.addLabel('hero-settled', 0)
         masterTl.add(heroAboutHandle.timeline, 0)

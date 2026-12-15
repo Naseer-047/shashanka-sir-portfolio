@@ -35,6 +35,8 @@
     z-index: 45;
     background-color: transparent;
     pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
   }
 
   .hero-about-stage .atlas-section[data-settled='true'] {

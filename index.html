@@ -10,8 +10,11 @@
           var isPubRoute = /\/publications\/?$/.test(window.location.pathname);
           var navEntries = performance.getEntriesByType ? performance.getEntriesByType('navigation') : [];
           var isBackForward = navEntries[0] && navEntries[0].type === 'back_forward';
-          var isScrolled = (window.scrollY || 0) > 10;
-          if (!hasHash && !isPubRoute && !isBackForward && !isScrolled) {
+          if (!hasHash && !isPubRoute && !isBackForward) {
+            if ('scrollRestoration' in history) {
+              history.scrollRestoration = 'manual';
+            }
+            window.scrollTo(0, 0);
             document.documentElement.classList.add('intro-pending');
             window.setTimeout(function () {
               document.documentElement.classList.remove('intro-pending');
