@@ -93,7 +93,15 @@ export function Hero({ navRef, parallaxEnabledRef, onNavigate }: HeroProps) {
           <div className="hero-surname__scroll-wrapper" data-scroll-layer="surname">
             <div ref={surnameParallaxRef} className="hero-surname__parallax-wrapper">
               <div ref={surnameEntranceRef} className="hero-surname__entrance-wrapper">
-                <span className="hero-surname__text">{PROFESSOR.surnameDisplay}</span>
+                <span className="hero-surname__mask">
+                  <span className="hero-surname__text">
+                    {Array.from(PROFESSOR.surnameDisplay).map((ch, idx) => (
+                      <span key={`${ch}-${idx}`} className="hero-surname__char" data-surname-char>
+                        {ch}
+                      </span>
+                    ))}
+                  </span>
+                </span>
               </div>
             </div>
           </div>

@@ -16,38 +16,50 @@ export const Navbar = forwardRef<HTMLElement, NavbarProps>(function Navbar({ onN
       <header ref={ref} className="site-navbar" data-navbar>
         <div className="site-navbar__inner">
           <div className="site-navbar__left">
-            <Logo onClick={() => onNavigate?.('#top')} />
+            <span className="nav-reveal-mask">
+              <span className="nav-reveal-item" data-nav-reveal>
+                <Logo onClick={() => onNavigate?.('#top')} />
+              </span>
+            </span>
           </div>
 
           <nav className="site-navbar__center" aria-label="Primary">
             <ul className="site-navbar__list">
               {PRIMARY_NAV_ITEMS.map((item) => (
                 <li key={item.id} className="site-navbar__item">
-                  <TextLink
-                    label={item.label}
-                    href={item.href}
-                    available={item.available}
-                    dataNavItem={item.id}
-                    showUnderline
-                    className="site-navbar__link"
-                    onNavigate={onNavigate}
-                  />
+                  <span className="nav-reveal-mask">
+                    <span className="nav-reveal-item" data-nav-reveal>
+                      <TextLink
+                        label={item.label}
+                        href={item.href}
+                        available={item.available}
+                        dataNavItem={item.id}
+                        showUnderline
+                        className="site-navbar__link"
+                        onNavigate={onNavigate}
+                      />
+                    </span>
+                  </span>
                 </li>
               ))}
             </ul>
           </nav>
 
           <div className="site-navbar__right">
-            <TextLink
-              label={CONTACT_NAV_ITEM.label}
-              href={CONTACT_NAV_ITEM.href}
-              ariaLabel={CONTACT_NAV_ITEM.ariaLabel}
-              dataNavItem="contact"
-              showUnderline
-              showArrow
-              className="site-navbar__contact"
-              onNavigate={onNavigate}
-            />
+            <span className="nav-reveal-mask">
+              <span className="nav-reveal-item" data-nav-reveal>
+                <TextLink
+                  label={CONTACT_NAV_ITEM.label}
+                  href={CONTACT_NAV_ITEM.href}
+                  ariaLabel={CONTACT_NAV_ITEM.ariaLabel}
+                  dataNavItem="contact"
+                  showUnderline
+                  showArrow
+                  className="site-navbar__contact"
+                  onNavigate={onNavigate}
+                />
+              </span>
+            </span>
 
             <button
               type="button"

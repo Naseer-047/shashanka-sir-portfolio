@@ -26,12 +26,12 @@ export interface ArchivePhoto {
 export const ARCHIVE_PHOTOS: readonly ArchivePhoto[] = [
   {
     id: 'laboratory',
-    caption: 'In the laboratory',
+    caption: 'Research seminar',
     src: assetUrl('/images/archive/laboratory.webp'),
-    width: 858,
-    height: 542,
-    objectPosition: '50% 42%',
-    alt: 'Prof. Dr. Shashanka Rajendrachari working at a microscope in the chemistry laboratory',
+    width: 1024,
+    height: 768,
+    objectPosition: '48% 36%',
+    alt: 'Prof. Dr. Shashanka Rajendrachari presenting electrochemical sensor and alloy research at a university seminar',
     travelOrder: 0,
     curveOffset: { x: -24, y: -32 },
     desktop: {

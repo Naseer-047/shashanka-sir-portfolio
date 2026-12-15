@@ -15,8 +15,16 @@ export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformati
       <div className="hero-info-block" data-hero-information>
         <div className="hero-info__scroll-wrapper" data-scroll-layer="information">
           <div ref={infoRef} className="hero-info__entrance-wrapper">
-            <p className="hero-info__designation">{PROFESSOR.designation}</p>
-            <p className="hero-info__institution">{PROFESSOR.institution}</p>
+            <span className="hero-line-mask">
+              <p className="hero-info__designation" data-hero-info-line>
+                {PROFESSOR.designation}
+              </p>
+            </span>
+            <span className="hero-line-mask">
+              <p className="hero-info__institution" data-hero-info-line>
+                {PROFESSOR.institution}
+              </p>
+            </span>
           </div>
         </div>
       </div>
@@ -26,15 +34,18 @@ export function HeroInformation({ infoRef, linksRef, onNavigate }: HeroInformati
           <div ref={linksRef} className="hero-links__entrance-wrapper">
             <nav aria-label="Featured academic sections" className="hero-links__nav">
               {HERO_QUICK_LINKS.map((item) => (
-                <TextLink
-                  key={item.id}
-                  label={item.label}
-                  href={item.href}
-                  available={item.available}
-                  showArrow
-                  className="hero-links__item"
-                  onNavigate={onNavigate}
-                />
+                <span key={item.id} className="hero-line-mask hero-line-mask--link">
+                  <span className="hero-link-reveal" data-hero-link-item>
+                    <TextLink
+                      label={item.label}
+                      href={item.href}
+                      available={item.available}
+                      showArrow
+                      className="hero-links__item"
+                      onNavigate={onNavigate}
+                    />
+                  </span>
+                </span>
               ))}
             </nav>
           </div>

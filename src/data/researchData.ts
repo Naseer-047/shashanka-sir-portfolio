@@ -22,8 +22,8 @@ export interface ResearchTopic {
  * object-fit: cover cropping during the fullscreen zoom handoff.
  */
 export const MICROSCOPE_LENS_CONFIG = {
-  lensX: 0.67,
-  lensY: 0.44,
+  lensX: 0.52,
+  lensY: 0.34,
   zoomScale: 2.8,
 } as const
 

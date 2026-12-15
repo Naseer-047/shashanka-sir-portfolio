@@ -290,6 +290,7 @@
 .hero-heading__mask {
   overflow: hidden;
   padding-inline: 0.02em;
+  padding-top: 0.04em;
   padding-bottom: 0.04em;
 }
 
@@ -299,7 +300,7 @@
   white-space: nowrap;
   font-family: var(--font-display);
   font-weight: 400;
-  line-height: 0.86;
+  line-height: 1.02;
   letter-spacing: -0.008em;
   color: var(--foreground);
   text-transform: uppercase;
@@ -307,6 +308,59 @@
 
 .hero-heading__char {
   display: inline-block;
+}
+
+/* ==========================================================================
+   THE IDENTITY REVEAL — PRE-PAINT MASKS & FOUC PREVENTION
+   ========================================================================== */
+.nav-reveal-mask {
+  display: inline-flex;
+  overflow: hidden;
+  padding-bottom: 3px;
+  margin-bottom: -3px;
+}
+
+.nav-reveal-item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.hero-surname__mask {
+  display: inline-flex;
+  overflow: hidden;
+  padding-inline: 0.04em;
+}
+
+.hero-surname__char {
+  display: inline-block;
+}
+
+.hero-line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.hero-line-mask--link {
+  display: inline-flex;
+  justify-content: flex-end;
+}
+
+.hero-link-reveal {
+  display: inline-flex;
+}
+
+/* Prevent flash of resting content before GSAP initializes on first session load */
+html[data-identity-reveal='pending'] [data-nav-reveal],
+html[data-identity-reveal='pending'] .hero-portrait__entrance-wrapper,
+html[data-identity-reveal='pending'] .hero-surname__entrance-wrapper,
+html[data-identity-reveal='pending'] [data-hero-info-line],
+html[data-identity-reveal='pending'] [data-hero-link-item] {
+  opacity: 0;
+  visibility: hidden;
+}
+
+html[data-identity-reveal='pending'] .hero-heading__char {
+  transform: translate3d(0, 110%, 0);
 }
 
 /* ==========================================================================
